@@ -2363,6 +2363,18 @@
    "media_id": "18174025438475535",
    "permalink": "https://www.instagram.com/reel/DgTaq3iusRq/",
    "host": "release"
+  },
+  {
+   "slot": "2026-11-29#1",
+   "at": "2026-11-29T05:33:09+05:30",
+   "song": "Radha",
+   "deity": "radha",
+   "photo": "photos/radha/radha-15.jpg",
+   "mantra": "जय श्री राधे",
+   "audio": "mp3",
+   "media_id": "17959937157272449",
+   "permalink": "https://www.instagram.com/reel/DgTfxWFx1ZJ/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2389,7 +2401,7 @@
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 103,
   "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 195,
-  "song:Radha": 177,
+  "song:Radha": 198,
   "photo:photos/radha/radha-10.jpg": 157,
   "mantra:radha:राधे कृष्ण": 192,
   "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 197,
@@ -2400,7 +2412,7 @@
   "song:Dil Se Tujhe Bulau Shyam Baba": 195,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 168,
-  "bottom:कमेंट में लिखें — {jaikara}": 193,
+  "bottom:कमेंट में लिखें — {jaikara}": 198,
   "song:Thodi Der Sanwariya": 188,
   "photo:photos/sanwariya/sanwariya-02.jpg": 154,
   "mantra:sanwariya:सांवरिया सेठ की जय": 182,
@@ -2421,14 +2433,14 @@
   "mantra:shiv:बम बम भोले": 180,
   "bottom:कमेंट में लिखें — हर हर महादेव": 186,
   "song:Bas Radhe Radhe": 184,
-  "photo:photos/radha/radha-15.jpg": 155,
+  "photo:photos/radha/radha-15.jpg": 198,
   "mantra:radha:श्री राधा रानी की जय": 197,
   "song:Sanwariya Muskura Dena": 183,
   "photo:photos/sanwariya/sanwariya-04.jpg": 142,
   "mantra:sanwariya:जय श्री कृष्ण": 188,
   "song:Radhe Tere Dar Se": 193,
   "photo:photos/radha/radha-17.jpg": 116,
-  "mantra:radha:जय श्री राधे": 189,
+  "mantra:radha:जय श्री राधे": 198,
   "song:Tere Bharose Sanwariya": 154,
   "photo:photos/sanwariya/sanwariya-03.jpg": 182,
   "mantra:sanwariya:जय श्री सांवलिया सेठ": 190,
@@ -2532,9 +2544,8 @@
   "photo:photos/radha/radha-01.jpg": 181,
   "photo:photos/khatushyam/khatushyam-12.jpg": 195
  },
- "counter": 197,
+ "counter": 198,
  "captions": [
-  "बम बम भोले 🔱\n🎵 Shambu Ki Sawari\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "राधे राधे 🙏\nमंगलवार की शुरुआत करें इस भजन के साथ — Radhe Radhe Gau Mai 🎵\nकमेंट में लिखें: राधे राधे",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Jai Shambu\nकमेंट में लिखें: हर हर महादेव",
   "राधे राधे 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Rom Rom Mai Radhe 🎵\nकमेंट में लिखें: राधे राधे",
@@ -2553,7 +2564,8 @@
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Om Uchharan",
   "जय श्री श्याम 🙏\nशनिवार की शुरुआत करें इस भजन के साथ — Dil Se Tujhe Bulau Shyam Baba 🎵\nकमेंट में लिखें: जय श्री श्याम",
   "आज शनिवार — कुछ पल महादेव के साथ 🕉️\n🎵 Saanjh Ki Aarti\nमन शांत हो तो अपनों को भी भेजें 🙏",
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nAao Radha Ko Pukare\nराधे राधे 🙏"
+  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nAao Radha Ko Pukare\nराधे राधे 🙏",
+  "आज रविवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radha\nराधे राधे 🙏"
  ],
  "errors": [
   {
