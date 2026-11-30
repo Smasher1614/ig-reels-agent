@@ -2423,6 +2423,18 @@
    "media_id": "18081890093561197",
    "permalink": "https://www.instagram.com/reel/DgWGLw5BcV8/",
    "host": "release"
+  },
+  {
+   "slot": "2026-11-30#2",
+   "at": "2026-11-30T18:17:52+05:30",
+   "song": "Tere Bharose Sanwariya",
+   "deity": "sanwariya",
+   "photo": "photos/sanwariya/sanwariya-02.jpg",
+   "mantra": "मेरे सांवरिया",
+   "audio": "mp3",
+   "media_id": "18227019967342801",
+   "permalink": "https://www.instagram.com/reel/DgXcGGiB_Q2/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2448,7 +2460,7 @@
   "song:Radha Naam Jap": 170,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 103,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 199,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 203,
   "song:Radha": 198,
   "photo:photos/radha/radha-10.jpg": 157,
   "mantra:radha:राधे कृष्ण": 192,
@@ -2462,7 +2474,7 @@
   "mantra:khatushyam:जय खाटू श्याम": 168,
   "bottom:कमेंट में लिखें — {jaikara}": 202,
   "song:Thodi Der Sanwariya": 188,
-  "photo:photos/sanwariya/sanwariya-02.jpg": 154,
+  "photo:photos/sanwariya/sanwariya-02.jpg": 203,
   "mantra:sanwariya:सांवरिया सेठ की जय": 199,
   "song:Kon Aaya": 186,
   "photo:photos/shiv/shiv-05.jpg": 196,
@@ -2475,7 +2487,7 @@
   "mantra:radha:बरसाने वाली राधे": 193,
   "song:Sanwariya Mai Aa Gaya": 199,
   "photo:photos/sanwariya/sanwariya-06.jpg": 183,
-  "mantra:sanwariya:मेरे सांवरिया": 183,
+  "mantra:sanwariya:मेरे सांवरिया": 203,
   "song:Jai Shambu": 180,
   "photo:photos/shiv/shiv-15.jpg": 186,
   "mantra:shiv:बम बम भोले": 180,
@@ -2489,7 +2501,7 @@
   "song:Radhe Tere Dar Se": 193,
   "photo:photos/radha/radha-17.jpg": 116,
   "mantra:radha:जय श्री राधे": 198,
-  "song:Tere Bharose Sanwariya": 154,
+  "song:Tere Bharose Sanwariya": 203,
   "photo:photos/sanwariya/sanwariya-03.jpg": 182,
   "mantra:sanwariya:जय श्री सांवलिया सेठ": 190,
   "song:Mere Shyaam": 202,
@@ -2592,9 +2604,8 @@
   "photo:photos/radha/radha-01.jpg": 181,
   "photo:photos/khatushyam/khatushyam-12.jpg": 195
  },
- "counter": 202,
+ "counter": 203,
  "captions": [
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nSanwariya Muskura Dena\nजय श्री सांवलिया सेठ 🙏",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nBas Radhe Radhe\nराधे राधे 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kafila Mahdev Ka\nकमेंट में लिखें: हर हर महादेव",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kon Aaya\nकमेंट में लिखें: हर हर महादेव",
@@ -2613,7 +2624,8 @@
   "भक्ति में ही शक्ति है 🙏\n🎵 Sanwariya Mai Aa Gaya\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "भक्ति में ही शक्ति है 🙏\n🎵 Radha Naam\nकमेंट में लिखें: राधे राधे",
   "बम बम भोले 🔱\n🎵 Jhanda Uncha Rahe\nपूरा भजन सुनें और अपनों को भेजें 🙏",
-  "मन को शांति देने वाला भजन 🎶 Mere Shyaam\nखाटू श्याम जी की कृपा आप पर सदा बनी रहे 🙏\nजय श्री श्याम"
+  "मन को शांति देने वाला भजन 🎶 Mere Shyaam\nखाटू श्याम जी की कृपा आप पर सदा बनी रहे 🙏\nजय श्री श्याम",
+  "आज सोमवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Tere Bharose Sanwariya\nजय श्री सांवलिया सेठ 🙏"
  ],
  "errors": [
   {
