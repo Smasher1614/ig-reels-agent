@@ -2435,6 +2435,18 @@
    "media_id": "18227019967342801",
    "permalink": "https://www.instagram.com/reel/DgXcGGiB_Q2/",
    "host": "release"
+  },
+  {
+   "slot": "2026-11-30#3",
+   "at": "2026-11-30T18:48:06+05:30",
+   "song": "Badal Bole",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-12.jpg",
+   "mantra": "ॐ नमः शिवाय",
+   "audio": "mp3",
+   "media_id": "18360957259170361",
+   "permalink": "https://www.instagram.com/reel/DgXfg68sNzV/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2466,7 +2478,7 @@
   "mantra:radha:राधे कृष्ण": 192,
   "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 200,
   "song:Pahli Chai Shiv Ka Naam": 176,
-  "photo:photos/shiv/shiv-12.jpg": 145,
+  "photo:photos/shiv/shiv-12.jpg": 204,
   "mantra:shiv:शिव शम्भो": 187,
   "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 194,
   "song:Dil Se Tujhe Bulau Shyam Baba": 195,
@@ -2528,12 +2540,12 @@
   "song:Om Uchharan": 194,
   "photo:photos/shiv/shiv-06.jpg": 176,
   "mantra:shiv:ॐ महादेवाय नमः": 196,
-  "bottom:मन को शांति दे — अपनों को भेजें": 187,
+  "bottom:मन को शांति दे — अपनों को भेजें": 204,
   "song:Saawan Aaya": 139,
-  "mantra:shiv:ॐ नमः शिवाय": 176,
+  "mantra:shiv:ॐ नमः शिवाय": 204,
   "photo:photos/premanand/premanand-08.jpg": 26,
   "mantra:premanand:राधा नाम जप": 170,
-  "song:Badal Bole": 151,
+  "song:Badal Bole": 204,
   "photo:photos/shiv/shiv-10.jpg": 166,
   "song:Saavan Aaya Bhole Aaye": 169,
   "photo:photos/shiv/shiv-09.jpg": 151,
@@ -2604,9 +2616,8 @@
   "photo:photos/radha/radha-01.jpg": 181,
   "photo:photos/khatushyam/khatushyam-12.jpg": 195
  },
- "counter": 203,
+ "counter": 204,
  "captions": [
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nBas Radhe Radhe\nराधे राधे 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kafila Mahdev Ka\nकमेंट में लिखें: हर हर महादेव",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kon Aaya\nकमेंट में लिखें: हर हर महादेव",
   "शिव में ही शांति है 🌙\n🎵 Badalo Mai Shambu\nकमेंट में लिखें: ॐ नमः शिवाय",
@@ -2625,7 +2636,8 @@
   "भक्ति में ही शक्ति है 🙏\n🎵 Radha Naam\nकमेंट में लिखें: राधे राधे",
   "बम बम भोले 🔱\n🎵 Jhanda Uncha Rahe\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "मन को शांति देने वाला भजन 🎶 Mere Shyaam\nखाटू श्याम जी की कृपा आप पर सदा बनी रहे 🙏\nजय श्री श्याम",
-  "आज सोमवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Tere Bharose Sanwariya\nजय श्री सांवलिया सेठ 🙏"
+  "आज सोमवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Tere Bharose Sanwariya\nजय श्री सांवलिया सेठ 🙏",
+  "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Badal Bole"
  ],
  "errors": [
   {
