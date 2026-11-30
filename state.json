@@ -2411,6 +2411,18 @@
    "media_id": "17999215347063018",
    "permalink": "https://www.instagram.com/reel/DgV9sUayQvi/",
    "host": "release"
+  },
+  {
+   "slot": "2026-11-30#1",
+   "at": "2026-11-30T05:47:07+05:30",
+   "song": "Mere Shyaam",
+   "deity": "khatushyam",
+   "photo": "photos/khatushyam/khatushyam-01.jpg",
+   "mantra": "लखदातार की जय",
+   "audio": "mp3",
+   "media_id": "18081890093561197",
+   "permalink": "https://www.instagram.com/reel/DgWGLw5BcV8/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2448,7 +2460,7 @@
   "song:Dil Se Tujhe Bulau Shyam Baba": 195,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 168,
-  "bottom:कमेंट में लिखें — {jaikara}": 198,
+  "bottom:कमेंट में लिखें — {jaikara}": 202,
   "song:Thodi Der Sanwariya": 188,
   "photo:photos/sanwariya/sanwariya-02.jpg": 154,
   "mantra:sanwariya:सांवरिया सेठ की जय": 199,
@@ -2480,7 +2492,7 @@
   "song:Tere Bharose Sanwariya": 154,
   "photo:photos/sanwariya/sanwariya-03.jpg": 182,
   "mantra:sanwariya:जय श्री सांवलिया सेठ": 190,
-  "song:Mere Shyaam": 172,
+  "song:Mere Shyaam": 202,
   "photo:photos/khatushyam/khatushyam-04.jpg": 168,
   "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 172,
   "song:Radhe Radhe Bol": 155,
@@ -2498,7 +2510,7 @@
   "song:Ghar Jesa Lagta Hai": 182,
   "photo:photos/sanwariya/sanwariya-05.jpg": 190,
   "photo:photos/khatushyam/khatushyam-18.jpg": 162,
-  "mantra:khatushyam:लखदातार की जय": 161,
+  "mantra:khatushyam:लखदातार की जय": 202,
   "song:Rom Rom Mai Radhe": 181,
   "photo:photos/radha/radha-14.jpg": 189,
   "song:Om Uchharan": 194,
@@ -2543,7 +2555,7 @@
   "photo:photos/radha/radha-16.jpg": 159,
   "song:Shambu Ka Naam": 171,
   "photo:photos/radha/radha-07.jpg": 193,
-  "photo:photos/khatushyam/khatushyam-01.jpg": 47,
+  "photo:photos/khatushyam/khatushyam-01.jpg": 202,
   "mantra:khatushyam:जय श्री श्याम": 162,
   "photo:photos/sanwariya/sanwariya-07.jpg": 188,
   "photo:photos/khatushyam/khatushyam-09.jpg": 172,
@@ -2580,9 +2592,8 @@
   "photo:photos/radha/radha-01.jpg": 181,
   "photo:photos/khatushyam/khatushyam-12.jpg": 195
  },
- "counter": 201,
+ "counter": 202,
  "captions": [
-  "जय श्री सांवलिया सेठ 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Ghar Jesa Lagta Hai 🎵\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nSanwariya Muskura Dena\nजय श्री सांवलिया सेठ 🙏",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nBas Radhe Radhe\nराधे राधे 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kafila Mahdev Ka\nकमेंट में लिखें: हर हर महादेव",
@@ -2601,7 +2612,8 @@
   "आज रविवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radha\nराधे राधे 🙏",
   "भक्ति में ही शक्ति है 🙏\n🎵 Sanwariya Mai Aa Gaya\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "भक्ति में ही शक्ति है 🙏\n🎵 Radha Naam\nकमेंट में लिखें: राधे राधे",
-  "बम बम भोले 🔱\n🎵 Jhanda Uncha Rahe\nपूरा भजन सुनें और अपनों को भेजें 🙏"
+  "बम बम भोले 🔱\n🎵 Jhanda Uncha Rahe\nपूरा भजन सुनें और अपनों को भेजें 🙏",
+  "मन को शांति देने वाला भजन 🎶 Mere Shyaam\nखाटू श्याम जी की कृपा आप पर सदा बनी रहे 🙏\nजय श्री श्याम"
  ],
  "errors": [
   {
