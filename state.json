@@ -2519,6 +2519,18 @@
    "media_id": "18126984352931171",
    "permalink": "https://www.instagram.com/reel/DgbOalLzzF9/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-02#2",
+   "at": "2026-12-02T18:31:13+05:30",
+   "song": "Thodi Der Sanwariya",
+   "deity": "sanwariya",
+   "photo": "photos/sanwariya/sanwariya-01.jpg",
+   "mantra": "सांवरिया सेठ की जय",
+   "audio": "mp3",
+   "media_id": "18614186626064192",
+   "permalink": "https://www.instagram.com/reel/DgcnK2AKZx-/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2544,7 +2556,7 @@
   "song:Radha Naam Jap": 206,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 206,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 207,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 211,
   "song:Radha": 198,
   "photo:photos/radha/radha-10.jpg": 210,
   "mantra:radha:राधे कृष्ण": 207,
@@ -2557,9 +2569,9 @@
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 168,
   "bottom:कमेंट में लिखें — {jaikara}": 210,
-  "song:Thodi Der Sanwariya": 188,
+  "song:Thodi Der Sanwariya": 211,
   "photo:photos/sanwariya/sanwariya-02.jpg": 203,
-  "mantra:sanwariya:सांवरिया सेठ की जय": 199,
+  "mantra:sanwariya:सांवरिया सेठ की जय": 211,
   "song:Kon Aaya": 186,
   "photo:photos/shiv/shiv-05.jpg": 196,
   "mantra:shiv:हर हर महादेव": 208,
@@ -2631,7 +2643,7 @@
   "photo:photos/shiv/shiv-07.jpg": 174,
   "song:Saavan Ka Rang": 166,
   "photo:photos/shiv/shiv-17.jpg": 201,
-  "photo:photos/sanwariya/sanwariya-01.jpg": 173,
+  "photo:photos/sanwariya/sanwariya-01.jpg": 211,
   "song:Kafila Mahdev Ka": 185,
   "photo:photos/shiv/shiv-11.jpg": 163,
   "song:Teri Yaad Mai Radhe": 189,
@@ -2689,9 +2701,8 @@
   "photo:photos/khatushyam/khatushyam-12.jpg": 195,
   "photo:photos/premanand/premanand-18.jpg": 206
  },
- "counter": 210,
+ "counter": 211,
  "captions": [
-  "मन को शांति देने वाला भजन 🎶 Radha Naam Kirtan\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
   "भक्ति में ही शक्ति है 🙏\n🎵 Radha Naam Tera\nकमेंट में लिखें: राधे राधे",
   "आज शनिवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radhe Tere Dar Se\nराधे राधे 🙏",
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Om Uchharan",
@@ -2710,7 +2721,8 @@
   "आज मंगलवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radhe Radhe Bol\nराधे राधे 🙏",
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Mandir Wali Subah",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nSanwariya Muskura Dena\nजय श्री सांवलिया सेठ 🙏",
-  "राधे राधे 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Radhe Radhe Gau Mai 🎵\nकमेंट में लिखें: राधे राधे"
+  "राधे राधे 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Radhe Radhe Gau Mai 🎵\nकमेंट में लिखें: राधे राधे",
+  "आज बुधवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Thodi Der Sanwariya\nजय श्री सांवलिया सेठ 🙏"
  ],
  "errors": [
   {
