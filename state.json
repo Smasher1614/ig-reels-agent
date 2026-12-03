@@ -2567,6 +2567,18 @@
    "media_id": "18218879467361455",
    "permalink": "https://www.instagram.com/reel/DgdzSEEus83/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-03#2",
+   "at": "2026-12-03T18:20:55+05:30",
+   "song": "Bas Radhe Radhe",
+   "deity": "radha",
+   "photo": "photos/radha/radha-13.jpg",
+   "mantra": "श्री राधा रानी की जय",
+   "audio": "mp3",
+   "media_id": "17935859916162122",
+   "permalink": "https://www.instagram.com/reel/DgfKyUztf-y/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2592,7 +2604,7 @@
   "song:Radha Naam Jap": 206,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 206,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 211,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 215,
   "song:Radha": 198,
   "photo:photos/radha/radha-10.jpg": 210,
   "mantra:radha:राधे कृष्ण": 207,
@@ -2624,9 +2636,9 @@
   "photo:photos/shiv/shiv-15.jpg": 186,
   "mantra:shiv:बम बम भोले": 180,
   "bottom:कमेंट में लिखें — हर हर महादेव": 186,
-  "song:Bas Radhe Radhe": 184,
+  "song:Bas Radhe Radhe": 215,
   "photo:photos/radha/radha-15.jpg": 198,
-  "mantra:radha:श्री राधा रानी की जय": 197,
+  "mantra:radha:श्री राधा रानी की जय": 215,
   "song:Sanwariya Muskura Dena": 209,
   "photo:photos/sanwariya/sanwariya-04.jpg": 199,
   "mantra:sanwariya:जय श्री कृष्ण": 205,
@@ -2715,7 +2727,7 @@
   "photo:photos/khatushyam/khatushyam-06.jpg": 61,
   "photo:photos/radha/radha-18.jpg": 184,
   "photo:photos/radha/radha-12.jpg": 192,
-  "photo:photos/radha/radha-13.jpg": 140,
+  "photo:photos/radha/radha-13.jpg": 215,
   "photo:photos/radha/radha-04.jpg": 72,
   "photo:photos/premanand/premanand-12.jpg": 77,
   "photo:photos/khatushyam/khatushyam-03.jpg": 79,
@@ -2738,9 +2750,8 @@
   "photo:photos/premanand/premanand-18.jpg": 206,
   "photo:photos/khatushyam/khatushyam-08.jpg": 214
  },
- "counter": 214,
+ "counter": 215,
  "captions": [
-  "जय श्री श्याम 🙏\nशनिवार की शुरुआत करें इस भजन के साथ — Dil Se Tujhe Bulau Shyam Baba 🎵\nकमेंट में लिखें: जय श्री श्याम",
   "आज शनिवार — कुछ पल महादेव के साथ 🕉️\n🎵 Saanjh Ki Aarti\nमन शांत हो तो अपनों को भी भेजें 🙏",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nAao Radha Ko Pukare\nराधे राधे 🙏",
   "आज रविवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radha\nराधे राधे 🙏",
@@ -2759,7 +2770,8 @@
   "आज बुधवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Thodi Der Sanwariya\nजय श्री सांवलिया सेठ 🙏",
   "आज बुधवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Milne Aya Hu Sanwriya\nजय श्री सांवलिया सेठ 🙏",
   "आज गुरुवार — कुछ पल महादेव के साथ 🕉️\n🎵 Saawan Aaya\nमन शांत हो तो अपनों को भी भेजें 🙏",
-  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏"
+  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
+  "राधे राधे 🙏\nगुरुवार की शुरुआत करें इस भजन के साथ — Bas Radhe Radhe 🎵\nकमेंट में लिखें: राधे राधे"
  ],
  "errors": [
   {
