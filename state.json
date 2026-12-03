@@ -2555,6 +2555,18 @@
    "media_id": "18032220761866216",
    "permalink": "https://www.instagram.com/reel/Dgds-4-hMHr/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-03#1",
+   "at": "2026-12-03T05:35:55+05:30",
+   "song": "Dil Se Tujhe Bulau Shyam Baba",
+   "deity": "khatushyam",
+   "photo": "photos/khatushyam/khatushyam-08.jpg",
+   "mantra": "जय श्री श्याम",
+   "audio": "mp3",
+   "media_id": "18218879467361455",
+   "permalink": "https://www.instagram.com/reel/DgdzSEEus83/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2589,10 +2601,10 @@
   "photo:photos/shiv/shiv-12.jpg": 204,
   "mantra:shiv:शिव शम्भो": 213,
   "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 208,
-  "song:Dil Se Tujhe Bulau Shyam Baba": 195,
+  "song:Dil Se Tujhe Bulau Shyam Baba": 214,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 168,
-  "bottom:कमेंट में लिखें — {jaikara}": 210,
+  "bottom:कमेंट में लिखें — {jaikara}": 214,
   "song:Thodi Der Sanwariya": 211,
   "photo:photos/sanwariya/sanwariya-02.jpg": 203,
   "mantra:sanwariya:सांवरिया सेठ की जय": 211,
@@ -2688,7 +2700,7 @@
   "song:Shambu Ka Naam": 171,
   "photo:photos/radha/radha-07.jpg": 193,
   "photo:photos/khatushyam/khatushyam-01.jpg": 202,
-  "mantra:khatushyam:जय श्री श्याम": 162,
+  "mantra:khatushyam:जय श्री श्याम": 214,
   "photo:photos/sanwariya/sanwariya-07.jpg": 212,
   "photo:photos/khatushyam/khatushyam-09.jpg": 172,
   "photo:photos/shiv/shiv-03.jpg": 185,
@@ -2723,11 +2735,11 @@
   "photo:photos/premanand/premanand-03.jpg": 170,
   "photo:photos/radha/radha-01.jpg": 181,
   "photo:photos/khatushyam/khatushyam-12.jpg": 195,
-  "photo:photos/premanand/premanand-18.jpg": 206
+  "photo:photos/premanand/premanand-18.jpg": 206,
+  "photo:photos/khatushyam/khatushyam-08.jpg": 214
  },
- "counter": 213,
+ "counter": 214,
  "captions": [
-  "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Om Uchharan",
   "जय श्री श्याम 🙏\nशनिवार की शुरुआत करें इस भजन के साथ — Dil Se Tujhe Bulau Shyam Baba 🎵\nकमेंट में लिखें: जय श्री श्याम",
   "आज शनिवार — कुछ पल महादेव के साथ 🕉️\n🎵 Saanjh Ki Aarti\nमन शांत हो तो अपनों को भी भेजें 🙏",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nAao Radha Ko Pukare\nराधे राधे 🙏",
@@ -2746,7 +2758,8 @@
   "राधे राधे 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Radhe Radhe Gau Mai 🎵\nकमेंट में लिखें: राधे राधे",
   "आज बुधवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Thodi Der Sanwariya\nजय श्री सांवलिया सेठ 🙏",
   "आज बुधवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Milne Aya Hu Sanwriya\nजय श्री सांवलिया सेठ 🙏",
-  "आज गुरुवार — कुछ पल महादेव के साथ 🕉️\n🎵 Saawan Aaya\nमन शांत हो तो अपनों को भी भेजें 🙏"
+  "आज गुरुवार — कुछ पल महादेव के साथ 🕉️\n🎵 Saawan Aaya\nमन शांत हो तो अपनों को भी भेजें 🙏",
+  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏"
  ],
  "errors": [
   {
