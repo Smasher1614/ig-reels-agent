@@ -2639,6 +2639,18 @@
    "media_id": "17917539843482428",
    "permalink": "https://www.instagram.com/reel/DghzAKtRTB3/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-05#0",
+   "at": "2026-12-05T04:49:45+05:30",
+   "song": "Kawad Chale",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-18.jpg",
+   "mantra": "बम बम भोले",
+   "audio": "mp3",
+   "media_id": "18111061958252103",
+   "permalink": "https://www.instagram.com/reel/Dgi3kw_ovgY/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2694,8 +2706,8 @@
   "mantra:sanwariya:मेरे सांवरिया": 212,
   "song:Jai Shambu": 180,
   "photo:photos/shiv/shiv-15.jpg": 186,
-  "mantra:shiv:बम बम भोले": 180,
-  "bottom:कमेंट में लिखें — हर हर महादेव": 186,
+  "mantra:shiv:बम बम भोले": 221,
+  "bottom:कमेंट में लिखें — हर हर महादेव": 221,
   "song:Bas Radhe Radhe": 215,
   "photo:photos/radha/radha-15.jpg": 198,
   "mantra:radha:श्री राधा रानी की जय": 215,
@@ -2716,7 +2728,7 @@
   "mantra:radha:राधे राधे": 200,
   "song:Milne Aya Hu Sanwriya": 212,
   "song:Saanjh Ki Aarti": 196,
-  "photo:photos/shiv/shiv-18.jpg": 158,
+  "photo:photos/shiv/shiv-18.jpg": 221,
   "mantra:shiv:शिवोहम्": 194,
   "bottom:आँखें बंद करें और बस सुनें": 213,
   "photo:photos/khatushyam/khatushyam-20.jpg": 19,
@@ -2744,7 +2756,7 @@
   "mantra:shiv:जय शिव शंकर": 185,
   "song:Radha Naam Kirtan": 191,
   "photo:photos/radha/radha-03.jpg": 179,
-  "song:Kawad Chale": 148,
+  "song:Kawad Chale": 221,
   "photo:photos/shiv/shiv-14.jpg": 194,
   "mantra:shiv:जय भोलेनाथ": 201,
   "song:Jhanda Uncha Rahe": 201,
@@ -2811,9 +2823,8 @@
   "photo:photos/khatushyam/khatushyam-08.jpg": 214,
   "photo:photos/premanand/premanand-17.jpg": 216
  },
- "counter": 220,
+ "counter": 221,
  "captions": [
-  "बम बम भोले 🔱\n🎵 Jhanda Uncha Rahe\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "मन को शांति देने वाला भजन 🎶 Mere Shyaam\nखाटू श्याम जी की कृपा आप पर सदा बनी रहे 🙏\nजय श्री श्याम",
   "आज सोमवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Tere Bharose Sanwariya\nजय श्री सांवलिया सेठ 🙏",
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Badal Bole",
@@ -2832,7 +2843,8 @@
   "आज शुक्रवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Tere Bharose Sanwariya\nजय श्री सांवलिया सेठ 🙏",
   "आज शुक्रवार है — खाटू श्याम जी को याद करें 🌼\n🎵 Mere Shyaam\nजय श्री श्याम 🙏",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nDil Se Tujhe Bulau Shyam Baba\nजय श्री श्याम 🙏",
-  "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Sanwariya Mai Aa Gaya\nअपनों के साथ ज़रूर शेयर करें 🙏"
+  "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Sanwariya Mai Aa Gaya\nअपनों के साथ ज़रूर शेयर करें 🙏",
+  "बम बम भोले 🔱\n🎵 Kawad Chale\nपूरा भजन सुनें और अपनों को भेजें 🙏"
  ],
  "errors": [
   {
