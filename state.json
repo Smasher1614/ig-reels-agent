@@ -2615,6 +2615,18 @@
    "media_id": "18092805965279850",
    "permalink": "https://www.instagram.com/reel/DggYB_MMapa/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-04#2",
+   "at": "2026-12-04T18:20:45+05:30",
+   "song": "Dil Se Tujhe Bulau Shyam Baba",
+   "deity": "khatushyam",
+   "photo": "photos/khatushyam/khatushyam-03.jpg",
+   "mantra": "हारे का सहारा बाबा श्याम हमारा",
+   "audio": "mp3",
+   "media_id": "18105855812383052",
+   "permalink": "https://www.instagram.com/reel/DghvlEVNKyE/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2644,12 +2656,12 @@
   "song:Radha": 198,
   "photo:photos/radha/radha-10.jpg": 210,
   "mantra:radha:राधे कृष्ण": 207,
-  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 216,
+  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 219,
   "song:Pahli Chai Shiv Ka Naam": 176,
   "photo:photos/shiv/shiv-12.jpg": 204,
   "mantra:shiv:शिव शम्भो": 213,
   "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 208,
-  "song:Dil Se Tujhe Bulau Shyam Baba": 214,
+  "song:Dil Se Tujhe Bulau Shyam Baba": 219,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 218,
   "bottom:कमेंट में लिखें — {jaikara}": 217,
@@ -2686,7 +2698,7 @@
   "mantra:sanwariya:जय श्री सांवलिया सेठ": 209,
   "song:Mere Shyaam": 218,
   "photo:photos/khatushyam/khatushyam-04.jpg": 168,
-  "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 172,
+  "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 219,
   "song:Radhe Radhe Bol": 207,
   "photo:photos/radha/radha-08.jpg": 167,
   "mantra:radha:राधे राधे": 200,
@@ -2766,7 +2778,7 @@
   "photo:photos/radha/radha-13.jpg": 215,
   "photo:photos/radha/radha-04.jpg": 72,
   "photo:photos/premanand/premanand-12.jpg": 77,
-  "photo:photos/khatushyam/khatushyam-03.jpg": 79,
+  "photo:photos/khatushyam/khatushyam-03.jpg": 219,
   "photo:photos/radha/radha-06.jpg": 207,
   "photo:photos/khatushyam/khatushyam-15.jpg": 82,
   "song:Mandir Wali Subah": 208,
@@ -2787,9 +2799,8 @@
   "photo:photos/khatushyam/khatushyam-08.jpg": 214,
   "photo:photos/premanand/premanand-17.jpg": 216
  },
- "counter": 218,
+ "counter": 219,
  "captions": [
-  "भक्ति में ही शक्ति है 🙏\n🎵 Sanwariya Mai Aa Gaya\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "भक्ति में ही शक्ति है 🙏\n🎵 Radha Naam\nकमेंट में लिखें: राधे राधे",
   "बम बम भोले 🔱\n🎵 Jhanda Uncha Rahe\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "मन को शांति देने वाला भजन 🎶 Mere Shyaam\nखाटू श्याम जी की कृपा आप पर सदा बनी रहे 🙏\nजय श्री श्याम",
@@ -2808,7 +2819,8 @@
   "राधे राधे 🙏\nगुरुवार की शुरुआत करें इस भजन के साथ — Bas Radhe Radhe 🎵\nकमेंट में लिखें: राधे राधे",
   "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
   "आज शुक्रवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Tere Bharose Sanwariya\nजय श्री सांवलिया सेठ 🙏",
-  "आज शुक्रवार है — खाटू श्याम जी को याद करें 🌼\n🎵 Mere Shyaam\nजय श्री श्याम 🙏"
+  "आज शुक्रवार है — खाटू श्याम जी को याद करें 🌼\n🎵 Mere Shyaam\nजय श्री श्याम 🙏",
+  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nDil Se Tujhe Bulau Shyam Baba\nजय श्री श्याम 🙏"
  ],
  "errors": [
   {
