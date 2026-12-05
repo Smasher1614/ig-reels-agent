@@ -2675,6 +2675,18 @@
    "media_id": "17898925779654316",
    "permalink": "https://www.instagram.com/reel/DgkUfL4BGD0/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-05#3",
+   "at": "2026-12-05T18:53:42+05:30",
+   "song": "Saavan Ka Rang",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-13.jpg",
+   "mantra": "जय भोलेनाथ",
+   "audio": "mp3",
+   "media_id": "18156312283476733",
+   "permalink": "https://www.instagram.com/reel/DgkYKTTBdJe/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2704,7 +2716,7 @@
   "song:Radha": 198,
   "photo:photos/radha/radha-10.jpg": 210,
   "mantra:radha:राधे कृष्ण": 207,
-  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 219,
+  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 224,
   "song:Pahli Chai Shiv Ka Naam": 176,
   "photo:photos/shiv/shiv-12.jpg": 204,
   "mantra:shiv:शिव शम्भो": 213,
@@ -2782,10 +2794,10 @@
   "photo:photos/radha/radha-03.jpg": 179,
   "song:Kawad Chale": 221,
   "photo:photos/shiv/shiv-14.jpg": 194,
-  "mantra:shiv:जय भोलेनाथ": 201,
+  "mantra:shiv:जय भोलेनाथ": 224,
   "song:Jhanda Uncha Rahe": 201,
   "photo:photos/shiv/shiv-07.jpg": 174,
-  "song:Saavan Ka Rang": 166,
+  "song:Saavan Ka Rang": 224,
   "photo:photos/shiv/shiv-17.jpg": 201,
   "photo:photos/sanwariya/sanwariya-01.jpg": 211,
   "song:Kafila Mahdev Ka": 185,
@@ -2799,7 +2811,7 @@
   "photo:photos/shiv/shiv-01.jpg": 178,
   "song:Aao Radha Ko Pukare": 197,
   "photo:photos/radha/radha-02.jpg": 200,
-  "photo:photos/shiv/shiv-13.jpg": 152,
+  "photo:photos/shiv/shiv-13.jpg": 224,
   "song:Radhe Radhe Gau Mai": 210,
   "photo:photos/radha/radha-19.jpg": 175,
   "photo:photos/shiv/shiv-02.jpg": 208,
@@ -2847,9 +2859,8 @@
   "photo:photos/khatushyam/khatushyam-08.jpg": 214,
   "photo:photos/premanand/premanand-17.jpg": 216
  },
- "counter": 223,
+ "counter": 224,
  "captions": [
-  "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Badal Bole",
   "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Ghar Jesa Lagta Hai\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "आज मंगलवार है — राधा नाम जप से दिन की शुरुआत करें 🌸\n🎵 Radha Naam Jap\nअपनों को भेजें 🙏",
   "आज मंगलवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radhe Radhe Bol\nराधे राधे 🙏",
@@ -2868,7 +2879,8 @@
   "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Sanwariya Mai Aa Gaya\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "बम बम भोले 🔱\n🎵 Kawad Chale\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "बम बम भोले 🔱\n🎵 Saavan Aa Gaya\nपूरा भजन सुनें और अपनों को भेजें 🙏",
-  "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Ghar Jesa Lagta Hai\nअपनों के साथ ज़रूर शेयर करें 🙏"
+  "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Ghar Jesa Lagta Hai\nअपनों के साथ ज़रूर शेयर करें 🙏",
+  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Saavan Ka Rang\nकमेंट में लिखें: हर हर महादेव"
  ],
  "errors": [
   {
