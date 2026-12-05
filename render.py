@@ -29,6 +29,10 @@ attach hota hai. "mp3" mode mein tumhari MP3 ka hissa video mein jud jaata hai.
     Film grain ffmpeg mein jodta hai (frame ke andar nahi) — theme["grain"] (default 2; 0 = band).
   * Audio: loudnorm (~ -14 LUFS), optional soft bell SFX (theme["sfx"]=True).
   * QA: qa_report(mp4) (loudness, black frames, loop error) aur contact_sheet().
+  * v3 (motion): beat-punch band (theme["hits"] default False). Ab MoviePic jaisa organic
+    camera: dheema push + anuniform (par loop-safe) drift, halka rotation aur saans jaisa
+    zoom; subject aur background alag speed pe (halka parallax, theme["depth"]); ghoomti
+    sunehri light-leak (theme["leak"]). theme["organic"]=False se purana motion.
   Purane arguments aur theme keys waise hi kaam karte hain. theme["loop"]=False,
   theme["grade"]=0, theme["bloom"]=0, theme["grain"]=0 se purana look wapas.
 """
@@ -288,7 +292,7 @@ class KenBurns:
     """Photo ke andar dheere zoom + pan (subpixel smooth)."""
 
     def __init__(self, img: Image.Image, out_w: int, out_h: int, rng: random.Random, zoom=0.13,
-                 loop: bool = False):
+                 loop: bool = False, orng: random.Random | None = None, depth: bool = False):
         aspect = out_w / out_h
         iw, ih = img.size
         if iw / ih > aspect:
@@ -310,6 +314,34 @@ class KenBurns:
         # pan: thoda sa kisi disha mein (chehra beech mein rahe isliye halka)
         self.p0 = (rng.uniform(-0.25, 0.25), rng.uniform(-0.35, 0.05))
         self.p1 = (rng.uniform(-0.25, 0.25), rng.uniform(-0.35, 0.05))
+        # --- v3: organic (insaani) camera — alag Random se, taaki purana seed behaviour na toote
+        self.org = None
+        self.depth_mask = None
+        if orng is not None:
+            ph = lambda: orng.uniform(0, 2 * math.pi)  # noqa: E731
+            self.org = dict(
+                kx=(2, 3, 5), ax=(0.55, 0.30, 0.15), phx=[ph() for _ in range(3)],
+                ky=(3, 2, 4), ay=(0.50, 0.30, 0.20), phy=[ph() for _ in range(3)],
+                kr=(3, 5), phr=[ph(), ph()], kz=4, phz=ph(),
+                amp_x=orng.uniform(0.016, 0.024), amp_y=orng.uniform(0.010, 0.016),
+                amp_r=orng.uniform(0.40, 0.65), amp_z=orng.uniform(0.004, 0.008))
+            self.margin = 1.018      # rotation/drift ke liye extra overscan (kone khaali na dikhein)
+            if depth:
+                mw, mh = 270, 480
+                yy, xx = np.mgrid[0:mh, 0:mw].astype(np.float32)
+                r = np.sqrt(((xx / mw - 0.5) / 0.34) ** 2 + ((yy / mh - 0.44) / 0.42) ** 2)
+                t = np.clip((r - 0.55) / 0.6, 0, 1)
+                m = 1.0 - t * t * (3 - 2 * t)                    # subject = andar, background = bahar (naram kinara)
+                self.depth_mask = Image.fromarray((m * 255).astype(np.uint8))
+                self.mask_scale = (mw / self.iw, mh / self.ih)
+
+    def _aff(self, cx, cy, s, th, ow, oh, k=(1.0, 1.0)):
+        c, sn = math.cos(th), math.sin(th)
+        a, b = s * c, -s * sn
+        d, e = s * sn, s * c
+        cc = cx - (a * ow / 2 + b * oh / 2)
+        ff = cy - (d * ow / 2 + e * oh / 2)
+        return (a * k[0], b * k[0], cc * k[0], d * k[1], e * k[1], ff * k[1])
 
     def frame(self, u: float, punch: float = 0.0) -> np.ndarray:
         if self.loop:
@@ -320,18 +352,45 @@ class KenBurns:
             e = _ease(u)
             z = self.z0 * (self.z1 / self.z0) ** e      # log interpolation: har frame same multiple
         z *= 1.0 + punch
+        ox = oy = th = 0.0
+        if self.org:
+            o = self.org
+            tau = 2 * math.pi
+            ox = o["amp_x"] * sum(a * math.sin(tau * k * u + p) for a, k, p in zip(o["ax"], o["kx"], o["phx"]))
+            oy = o["amp_y"] * sum(a * math.sin(tau * k * u + p) for a, k, p in zip(o["ay"], o["ky"], o["phy"]))
+            th = math.radians(o["amp_r"] * (0.6 * math.sin(tau * o["kr"][0] * u + o["phr"][0])
+                                            + 0.4 * math.sin(tau * o["kr"][1] * u + o["phr"][1])))
+            z *= self.margin * (1.0 + o["amp_z"] * math.sin(tau * o["kz"] * u + o["phz"]))
         ww, wh = self.win_w / z, self.win_h / z
         pe = e if not self.loop else (0.5 - 0.5 * math.cos(2 * math.pi * u))
         px = self.p0[0] + (self.p1[0] - self.p0[0]) * pe
         py = self.p0[1] + (self.p1[1] - self.p0[1]) * pe
-        cx = self.iw / 2 + px * (self.iw - ww) / 2
-        cy = self.ih / 2 + py * (self.ih - wh) / 2
+        cx = self.iw / 2 + px * (self.iw - ww) / 2 + ox * ww
+        cy = self.ih / 2 + py * (self.ih - wh) / 2 + oy * wh
         cx = min(max(cx, ww / 2), self.iw - ww / 2)
         cy = min(max(cy, wh / 2), self.ih - wh / 2)
         ow, oh = self.out
-        data = (ww / ow, 0, cx - ww / 2, 0, wh / oh, cy - wh / 2)
-        im = self.img.transform(self.out, Image.AFFINE, data, resample=Image.BILINEAR)
-        return np.asarray(im, dtype=np.float32)
+        if not self.org:     # purana (v1/v2) motion — bilkul waisa hi
+            data = (ww / ow, 0, cx - ww / 2, 0, wh / oh, cy - wh / 2)
+            im = self.img.transform(self.out, Image.AFFINE, data, resample=Image.BILINEAR)
+            return np.asarray(im, dtype=np.float32)
+        s = ww / ow
+        fg = self.img.transform(self.out, Image.AFFINE, self._aff(cx, cy, s, th, ow, oh), resample=Image.BILINEAR)
+        if self.depth_mask is None:
+            return np.asarray(fg, dtype=np.float32)
+        # background: zyada zoom + zyada hilna (parallax) — subject kam hilta hai
+        zb = 1.045
+        wwb, whb = ww / zb, wh / zb
+        cxb = self.iw / 2 + px * 1.8 * (self.iw - wwb) / 2 + ox * 2.0 * wwb
+        cyb = self.ih / 2 + py * 1.8 * (self.ih - whb) / 2 + oy * 2.0 * whb
+        cxb = min(max(cxb, wwb / 2), self.iw - wwb / 2)
+        cyb = min(max(cyb, whb / 2), self.ih - whb / 2)
+        bg = self.img.transform(self.out, Image.AFFINE, self._aff(cxb, cyb, wwb / ow, th * 1.3, ow, oh),
+                                resample=Image.BILINEAR)
+        mk = self.depth_mask.transform(self.out, Image.AFFINE,
+                                       self._aff(cx, cy, s, th, ow, oh, self.mask_scale), resample=Image.BILINEAR)
+        m = (np.asarray(mk, dtype=np.float32) / 255.0)[..., None]
+        return np.asarray(bg, dtype=np.float32) * (1 - m) + np.asarray(fg, dtype=np.float32) * m
 
 
 def _mandala(size: int, rng: random.Random) -> np.ndarray:
@@ -445,6 +504,11 @@ class Reel:
         self.loop = bool(theme.get("loop", True))
         self.grade_amt = float(theme.get("grade", 0.6))
         self.bloom_amt = float(theme.get("bloom", 0.28))
+        self.organic = bool(theme.get("organic", True))
+        self.leak_amt = float(theme.get("leak", 0.10)) if self.organic else 0.0
+        orng = random.Random(seed * 104729 + 7)
+        self.lk = [orng.uniform(0, 6.283) for _ in range(3)]
+        okb = random.Random(seed * 104729 + 11) if self.organic else None
         self.glow_col = np.array(hex_rgb(theme.get("glow", "#ffb347")), np.float32)
         pcols = theme.get("particles", ["#ffd27a", "#ffb04a", "#fff1c9"])
         self.vig = _vignette()
@@ -455,7 +519,7 @@ class Reel:
         self.punch_zoom = 0.016 if calm else 0.045
         self.punch_flash = 0.03 if calm else 0.08
         self.hits = _plan_hits(random.Random(seed * 7919 + 13), self.seconds, calm, beat_times, self.loop) \
-            if theme.get("hits", True) else []
+            if theme.get("hits", False) else []
         self.kb = None
         self.card = None
         self.mandala = None
@@ -470,7 +534,8 @@ class Reel:
             iw, ih = img.size
             if iw / ih <= 0.72:
                 self.mode = "full"
-                self.kb = KenBurns(img, W, H, self.rng, zoom=0.08 if calm else 0.13, loop=self.loop)
+                self.kb = KenBurns(img, W, H, self.rng, zoom=0.08 if calm else 0.13, loop=self.loop,
+                                   orng=okb, depth=bool(theme.get("depth", True)))
                 self.static = None
                 glow_y = 700
             else:
@@ -483,7 +548,8 @@ class Reel:
                 ch = max(540, min(CARD_MAX_H, ch, lim_bot - lim_top))
                 cy = min(max(CARD_CENTER_Y, lim_top + ch / 2), lim_bot - ch / 2)
                 self.card_box = (60, int(cy - ch / 2), cw, ch)
-                self.kb = KenBurns(img, cw, ch, self.rng, zoom=0.05 if calm else 0.07, loop=self.loop)
+                self.kb = KenBurns(img, cw, ch, self.rng, zoom=0.05 if calm else 0.07, loop=self.loop,
+                                   orng=okb, depth=False)
                 self.card_mask = np.asarray(_rounded_mask(cw, ch, 34), np.float32)[..., None] / 255.0
                 bg = _cover(img, W // 4, H // 4).filter(ImageFilter.GaussianBlur(10)).resize((W, H), Image.BILINEAR)
                 bg = np.asarray(bg, np.float32) * 0.42
@@ -536,6 +602,20 @@ class Reel:
         strength = floor + (1.0 - floor) * a
         return strength, int(round((1.0 - a) * TEXT_RISE))
 
+    def _leak(self, f: np.ndarray, u: float) -> None:
+        """Ghoomti hui sunehri light-leak (loop-safe): badi naram roshni jo frame mein tairti hai."""
+        if self.leak_amt <= 0:
+            return
+        mw, mh = W // 4, H // 4
+        tau = 2 * math.pi
+        cx = mw * (0.5 + 0.45 * math.sin(tau * u + self.lk[0]))
+        cy = mh * (0.40 + 0.30 * math.sin(tau * 2 * u + self.lk[1]))
+        yy, xx = np.mgrid[0:mh, 0:mw].astype(np.float32)
+        blob = np.exp(-(((xx - cx) / (mw * 0.55)) ** 2 + ((yy - cy) / (mh * 0.30)) ** 2))
+        im = Image.fromarray((blob * 255).astype(np.uint8)).resize((W, H), Image.BILINEAR)
+        k = self.leak_amt * (0.75 + 0.25 * math.sin(tau * 3 * u + self.lk[2])) / 255.0
+        f += (np.asarray(im, np.float32) * k)[..., None] * np.array([255, 185, 105], np.float32)
+
     def frame(self, t: float) -> np.ndarray:
         u = t / self.seconds
         punch = _punch_at(self.hits, t)
@@ -560,6 +640,7 @@ class Reel:
 
         pulse = 0.20 + 0.09 * math.sin(2 * math.pi * t / self.glow_period) + self.punch_flash * punch
         f += self.glow * pulse
+        self._leak(f, u)
         if self.mode == "card":
             f *= self.border_mul
             f += self.border_add * (0.85 + 0.15 * math.sin(2 * math.pi * t / self.glow_period) + 0.5 * punch)
@@ -676,7 +757,7 @@ def _render_reel_impl(out_path: str, photo: str | None, top_text: str, bottom_te
     """Poori reel MP4 banao (v2). Return: info dict (mode, seconds, size, bpm, hits, loop)."""
     theme = dict(theme or {})
     beats, bpm = None, None
-    if audio_mp3 and theme.get("hits", True):
+    if audio_mp3 and theme.get("hits", False):
         try:
             bi = estimate_beats(audio_mp3, audio_start, seconds)
             if bi:
@@ -732,7 +813,8 @@ def _render_reel_impl(out_path: str, photo: str | None, top_text: str, bottom_te
             "loop": reel.loop, "bpm": bpm, "hits": [round(h[0], 2) for h in reel.hits]}
 
 
-LEGACY_THEME = {"loop": False, "grade": 0, "bloom": 0, "grain": 0, "hits": False, "sfx": False}
+LEGACY_THEME = {"loop": False, "grade": 0, "bloom": 0, "grain": 0, "hits": False, "sfx": False,
+                "organic": False, "depth": False, "leak": 0}
 
 
 def render_reel(out_path: str, photo: str | None, top_text: str, bottom_text: str = "",
