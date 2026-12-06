@@ -2699,6 +2699,18 @@
    "media_id": "18027381116715873",
    "permalink": "https://www.instagram.com/reel/DglcmFbB6yf/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-06#1",
+   "at": "2026-12-06T05:36:21+05:30",
+   "song": "Mere Shyaam",
+   "deity": "khatushyam",
+   "photo": "photos/khatushyam/khatushyam-11.jpg",
+   "mantra": "श्याम बाबा की जय",
+   "audio": "mp3",
+   "media_id": "18127137820930259",
+   "permalink": "https://www.instagram.com/reel/Dglht68ThrJ/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2724,7 +2736,7 @@
   "song:Radha Naam Jap": 216,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 206,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 223,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 226,
   "song:Radha": 198,
   "photo:photos/radha/radha-10.jpg": 210,
   "mantra:radha:राधे कृष्ण": 207,
@@ -2768,7 +2780,7 @@
   "song:Tere Bharose Sanwariya": 217,
   "photo:photos/sanwariya/sanwariya-03.jpg": 225,
   "mantra:sanwariya:जय श्री सांवलिया सेठ": 220,
-  "song:Mere Shyaam": 218,
+  "song:Mere Shyaam": 226,
   "photo:photos/khatushyam/khatushyam-04.jpg": 168,
   "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 219,
   "song:Radhe Radhe Bol": 207,
@@ -2780,7 +2792,7 @@
   "mantra:shiv:शिवोहम्": 194,
   "bottom:आँखें बंद करें और बस सुनें": 213,
   "photo:photos/khatushyam/khatushyam-20.jpg": 19,
-  "mantra:khatushyam:श्याम बाबा की जय": 195,
+  "mantra:khatushyam:श्याम बाबा की जय": 226,
   "photo:photos/premanand/premanand-09.jpg": 20,
   "mantra:premanand:श्री राधा": 131,
   "song:Ghar Jesa Lagta Hai": 223,
@@ -2836,7 +2848,7 @@
   "photo:photos/sanwariya/sanwariya-07.jpg": 212,
   "photo:photos/khatushyam/khatushyam-09.jpg": 172,
   "photo:photos/shiv/shiv-03.jpg": 185,
-  "photo:photos/khatushyam/khatushyam-11.jpg": 52,
+  "photo:photos/khatushyam/khatushyam-11.jpg": 226,
   "song:Saavan Aa Gaya": 222,
   "photo:photos/shiv/shiv-04.jpg": 187,
   "song:Radha Naam": 200,
@@ -2871,9 +2883,8 @@
   "photo:photos/khatushyam/khatushyam-08.jpg": 214,
   "photo:photos/premanand/premanand-17.jpg": 216
  },
- "counter": 225,
+ "counter": 226,
  "captions": [
-  "आज मंगलवार है — राधा नाम जप से दिन की शुरुआत करें 🌸\n🎵 Radha Naam Jap\nअपनों को भेजें 🙏",
   "आज मंगलवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radhe Radhe Bol\nराधे राधे 🙏",
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Mandir Wali Subah",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nSanwariya Muskura Dena\nजय श्री सांवलिया सेठ 🙏",
@@ -2892,7 +2903,8 @@
   "बम बम भोले 🔱\n🎵 Saavan Aa Gaya\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Ghar Jesa Lagta Hai\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Saavan Ka Rang\nकमेंट में लिखें: हर हर महादेव",
-  "जय श्री सांवलिया सेठ 🙏\nरविवार की शुरुआत करें इस भजन के साथ — Sanwariya Muskura Dena 🎵\nकमेंट में लिखें: जय श्री सांवलिया सेठ"
+  "जय श्री सांवलिया सेठ 🙏\nरविवार की शुरुआत करें इस भजन के साथ — Sanwariya Muskura Dena 🎵\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
+  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Mere Shyaam\nअपनों के साथ ज़रूर शेयर करें 🙏"
  ],
  "errors": [
   {
