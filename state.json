@@ -2759,6 +2759,18 @@
    "media_id": "18120855440120068",
    "permalink": "https://www.instagram.com/reel/DgoGvDZMeKZ/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-07#2",
+   "at": "2026-12-07T18:21:15+05:30",
+   "song": "Dil Se Tujhe Bulau Shyam Baba",
+   "deity": "khatushyam",
+   "photo": "photos/khatushyam/khatushyam-13.jpg",
+   "mantra": "लखदातार की जय",
+   "audio": "mp3",
+   "media_id": "17994463866096254",
+   "permalink": "https://www.instagram.com/reel/DgpeCnNqJG-/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2784,7 +2796,7 @@
   "song:Radha Naam Jap": 216,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 206,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 226,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 231,
   "song:Radha": 198,
   "photo:photos/radha/radha-10.jpg": 210,
   "mantra:radha:राधे कृष्ण": 207,
@@ -2793,7 +2805,7 @@
   "photo:photos/shiv/shiv-12.jpg": 204,
   "mantra:shiv:शिव शम्भो": 213,
   "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 208,
-  "song:Dil Se Tujhe Bulau Shyam Baba": 219,
+  "song:Dil Se Tujhe Bulau Shyam Baba": 231,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 218,
   "bottom:कमेंट में लिखें — {jaikara}": 229,
@@ -2846,7 +2858,7 @@
   "song:Ghar Jesa Lagta Hai": 223,
   "photo:photos/sanwariya/sanwariya-05.jpg": 217,
   "photo:photos/khatushyam/khatushyam-18.jpg": 162,
-  "mantra:khatushyam:लखदातार की जय": 202,
+  "mantra:khatushyam:लखदातार की जय": 231,
   "song:Rom Rom Mai Radhe": 181,
   "photo:photos/radha/radha-14.jpg": 189,
   "song:Om Uchharan": 194,
@@ -2929,11 +2941,11 @@
   "photo:photos/khatushyam/khatushyam-12.jpg": 195,
   "photo:photos/premanand/premanand-18.jpg": 206,
   "photo:photos/khatushyam/khatushyam-08.jpg": 214,
-  "photo:photos/premanand/premanand-17.jpg": 216
+  "photo:photos/premanand/premanand-17.jpg": 216,
+  "photo:photos/khatushyam/khatushyam-13.jpg": 231
  },
- "counter": 230,
+ "counter": 231,
  "captions": [
-  "आज बुधवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Thodi Der Sanwariya\nजय श्री सांवलिया सेठ 🙏",
   "आज बुधवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Milne Aya Hu Sanwriya\nजय श्री सांवलिया सेठ 🙏",
   "आज गुरुवार — कुछ पल महादेव के साथ 🕉️\n🎵 Saawan Aaya\nमन शांत हो तो अपनों को भी भेजें 🙏",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
@@ -2952,7 +2964,8 @@
   "भक्ति में ही शक्ति है 🙏\n🎵 Thodi Der Sanwariya\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "शिव में ही शांति है 🌙\n🎵 Pahli Chai Shiv Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय",
   "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
-  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kafila Mahdev Ka\nकमेंट में लिखें: हर हर महादेव"
+  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kafila Mahdev Ka\nकमेंट में लिखें: हर हर महादेव",
+  "जय श्री श्याम 🙏\nसोमवार की शुरुआत करें इस भजन के साथ — Dil Se Tujhe Bulau Shyam Baba 🎵\nकमेंट में लिखें: जय श्री श्याम"
  ],
  "errors": [
   {
