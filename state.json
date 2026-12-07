@@ -2783,6 +2783,18 @@
    "media_id": "18134317522864513",
    "permalink": "https://www.instagram.com/reel/DgphsGZTfCA/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-08#0",
+   "at": "2026-12-08T04:38:16+05:30",
+   "song": "Teri Yaad Mai Radhe",
+   "deity": "radha",
+   "photo": "photos/radha/radha-04.jpg",
+   "mantra": "राधे राधे",
+   "audio": "mp3",
+   "media_id": "18105195020451777",
+   "permalink": "https://www.instagram.com/reel/DgqkqIsPG2B/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2820,7 +2832,7 @@
   "song:Dil Se Tujhe Bulau Shyam Baba": 231,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 218,
-  "bottom:कमेंट में लिखें — {jaikara}": 229,
+  "bottom:कमेंट में लिखें — {jaikara}": 233,
   "song:Thodi Der Sanwariya": 227,
   "photo:photos/sanwariya/sanwariya-02.jpg": 220,
   "mantra:sanwariya:सांवरिया सेठ की जय": 223,
@@ -2857,7 +2869,7 @@
   "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 219,
   "song:Radhe Radhe Bol": 207,
   "photo:photos/radha/radha-08.jpg": 167,
-  "mantra:radha:राधे राधे": 200,
+  "mantra:radha:राधे राधे": 233,
   "song:Milne Aya Hu Sanwriya": 229,
   "song:Saanjh Ki Aarti": 196,
   "photo:photos/shiv/shiv-18.jpg": 221,
@@ -2898,7 +2910,7 @@
   "photo:photos/sanwariya/sanwariya-01.jpg": 211,
   "song:Kafila Mahdev Ka": 230,
   "photo:photos/shiv/shiv-11.jpg": 228,
-  "song:Teri Yaad Mai Radhe": 189,
+  "song:Teri Yaad Mai Radhe": 233,
   "photo:photos/radha/radha-20.jpg": 160,
   "song:Shambu Ki Sawari": 178,
   "photo:photos/shiv/shiv-16.jpg": 213,
@@ -2932,7 +2944,7 @@
   "photo:photos/radha/radha-18.jpg": 184,
   "photo:photos/radha/radha-12.jpg": 192,
   "photo:photos/radha/radha-13.jpg": 215,
-  "photo:photos/radha/radha-04.jpg": 72,
+  "photo:photos/radha/radha-04.jpg": 233,
   "photo:photos/premanand/premanand-12.jpg": 77,
   "photo:photos/khatushyam/khatushyam-03.jpg": 219,
   "photo:photos/radha/radha-06.jpg": 207,
@@ -2956,9 +2968,8 @@
   "photo:photos/premanand/premanand-17.jpg": 216,
   "photo:photos/khatushyam/khatushyam-13.jpg": 231
  },
- "counter": 232,
+ "counter": 233,
  "captions": [
-  "आज गुरुवार — कुछ पल महादेव के साथ 🕉️\n🎵 Saawan Aaya\nमन शांत हो तो अपनों को भी भेजें 🙏",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "राधे राधे 🙏\nगुरुवार की शुरुआत करें इस भजन के साथ — Bas Radhe Radhe 🎵\nकमेंट में लिखें: राधे राधे",
   "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
@@ -2977,7 +2988,8 @@
   "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kafila Mahdev Ka\nकमेंट में लिखें: हर हर महादेव",
   "जय श्री श्याम 🙏\nसोमवार की शुरुआत करें इस भजन के साथ — Dil Se Tujhe Bulau Shyam Baba 🎵\nकमेंट में लिखें: जय श्री श्याम",
-  "मन को शांति देने वाला भजन 🎶 Radha Naam Kirtan\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे"
+  "मन को शांति देने वाला भजन 🎶 Radha Naam Kirtan\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
+  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nTeri Yaad Mai Radhe\nराधे राधे 🙏"
  ],
  "errors": [
   {
