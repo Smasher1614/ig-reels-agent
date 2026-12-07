@@ -2771,6 +2771,18 @@
    "media_id": "17994463866096254",
    "permalink": "https://www.instagram.com/reel/DgpeCnNqJG-/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-07#3",
+   "at": "2026-12-07T18:53:07+05:30",
+   "song": "Radha Naam Kirtan",
+   "deity": "radha",
+   "photo": "photos/radha/radha-16.jpg",
+   "mantra": "जय श्री राधे",
+   "audio": "mp3",
+   "media_id": "18134317522864513",
+   "permalink": "https://www.instagram.com/reel/DgphsGZTfCA/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2800,7 +2812,7 @@
   "song:Radha": 198,
   "photo:photos/radha/radha-10.jpg": 210,
   "mantra:radha:राधे कृष्ण": 207,
-  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 227,
+  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 232,
   "song:Pahli Chai Shiv Ka Naam": 228,
   "photo:photos/shiv/shiv-12.jpg": 204,
   "mantra:shiv:शिव शम्भो": 213,
@@ -2836,7 +2848,7 @@
   "mantra:sanwariya:जय श्री कृष्ण": 227,
   "song:Radhe Tere Dar Se": 193,
   "photo:photos/radha/radha-17.jpg": 116,
-  "mantra:radha:जय श्री राधे": 198,
+  "mantra:radha:जय श्री राधे": 232,
   "song:Tere Bharose Sanwariya": 217,
   "photo:photos/sanwariya/sanwariya-03.jpg": 225,
   "mantra:sanwariya:जय श्री सांवलिया सेठ": 229,
@@ -2874,7 +2886,7 @@
   "song:Saavan Aaya Bhole Aaye": 169,
   "photo:photos/shiv/shiv-09.jpg": 222,
   "mantra:shiv:जय शिव शंकर": 222,
-  "song:Radha Naam Kirtan": 191,
+  "song:Radha Naam Kirtan": 232,
   "photo:photos/radha/radha-03.jpg": 179,
   "song:Kawad Chale": 221,
   "photo:photos/shiv/shiv-14.jpg": 194,
@@ -2900,7 +2912,7 @@
   "photo:photos/radha/radha-19.jpg": 175,
   "photo:photos/shiv/shiv-02.jpg": 208,
   "photo:photos/shiv/shiv-08.jpg": 180,
-  "photo:photos/radha/radha-16.jpg": 159,
+  "photo:photos/radha/radha-16.jpg": 232,
   "song:Shambu Ka Naam": 171,
   "photo:photos/radha/radha-07.jpg": 193,
   "photo:photos/khatushyam/khatushyam-01.jpg": 202,
@@ -2944,9 +2956,8 @@
   "photo:photos/premanand/premanand-17.jpg": 216,
   "photo:photos/khatushyam/khatushyam-13.jpg": 231
  },
- "counter": 231,
+ "counter": 232,
  "captions": [
-  "आज बुधवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Milne Aya Hu Sanwriya\nजय श्री सांवलिया सेठ 🙏",
   "आज गुरुवार — कुछ पल महादेव के साथ 🕉️\n🎵 Saawan Aaya\nमन शांत हो तो अपनों को भी भेजें 🙏",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "राधे राधे 🙏\nगुरुवार की शुरुआत करें इस भजन के साथ — Bas Radhe Radhe 🎵\nकमेंट में लिखें: राधे राधे",
@@ -2965,7 +2976,8 @@
   "शिव में ही शांति है 🌙\n🎵 Pahli Chai Shiv Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय",
   "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kafila Mahdev Ka\nकमेंट में लिखें: हर हर महादेव",
-  "जय श्री श्याम 🙏\nसोमवार की शुरुआत करें इस भजन के साथ — Dil Se Tujhe Bulau Shyam Baba 🎵\nकमेंट में लिखें: जय श्री श्याम"
+  "जय श्री श्याम 🙏\nसोमवार की शुरुआत करें इस भजन के साथ — Dil Se Tujhe Bulau Shyam Baba 🎵\nकमेंट में लिखें: जय श्री श्याम",
+  "मन को शांति देने वाला भजन 🎶 Radha Naam Kirtan\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे"
  ],
  "errors": [
   {
