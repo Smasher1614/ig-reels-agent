@@ -2747,6 +2747,18 @@
    "media_id": "18130098859671579",
    "permalink": "https://www.instagram.com/reel/Dgn_gawqVyL/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-07#1",
+   "at": "2026-12-07T05:38:21+05:30",
+   "song": "Kafila Mahdev Ka",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-03.jpg",
+   "mantra": "हर हर महादेव",
+   "audio": "mp3",
+   "media_id": "18120855440120068",
+   "permalink": "https://www.instagram.com/reel/DgoGvDZMeKZ/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2790,7 +2802,7 @@
   "mantra:sanwariya:सांवरिया सेठ की जय": 223,
   "song:Kon Aaya": 186,
   "photo:photos/shiv/shiv-05.jpg": 196,
-  "mantra:shiv:हर हर महादेव": 208,
+  "mantra:shiv:हर हर महादेव": 230,
   "bottom:भोले के भक्तों को भेजें": 222,
   "photo:photos/premanand/premanand-11.jpg": 7,
   "mantra:premanand:जय जय श्री राधे": 216,
@@ -2803,7 +2815,7 @@
   "song:Jai Shambu": 180,
   "photo:photos/shiv/shiv-15.jpg": 186,
   "mantra:shiv:बम बम भोले": 221,
-  "bottom:कमेंट में लिखें — हर हर महादेव": 221,
+  "bottom:कमेंट में लिखें — हर हर महादेव": 230,
   "song:Bas Radhe Radhe": 215,
   "photo:photos/radha/radha-15.jpg": 198,
   "mantra:radha:श्री राधा रानी की जय": 215,
@@ -2860,7 +2872,7 @@
   "song:Saavan Ka Rang": 224,
   "photo:photos/shiv/shiv-17.jpg": 201,
   "photo:photos/sanwariya/sanwariya-01.jpg": 211,
-  "song:Kafila Mahdev Ka": 185,
+  "song:Kafila Mahdev Ka": 230,
   "photo:photos/shiv/shiv-11.jpg": 228,
   "song:Teri Yaad Mai Radhe": 189,
   "photo:photos/radha/radha-20.jpg": 160,
@@ -2883,7 +2895,7 @@
   "mantra:khatushyam:जय श्री श्याम": 214,
   "photo:photos/sanwariya/sanwariya-07.jpg": 229,
   "photo:photos/khatushyam/khatushyam-09.jpg": 172,
-  "photo:photos/shiv/shiv-03.jpg": 185,
+  "photo:photos/shiv/shiv-03.jpg": 230,
   "photo:photos/khatushyam/khatushyam-11.jpg": 226,
   "song:Saavan Aa Gaya": 222,
   "photo:photos/shiv/shiv-04.jpg": 187,
@@ -2919,9 +2931,8 @@
   "photo:photos/khatushyam/khatushyam-08.jpg": 214,
   "photo:photos/premanand/premanand-17.jpg": 216
  },
- "counter": 229,
+ "counter": 230,
  "captions": [
-  "राधे राधे 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Radhe Radhe Gau Mai 🎵\nकमेंट में लिखें: राधे राधे",
   "आज बुधवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Thodi Der Sanwariya\nजय श्री सांवलिया सेठ 🙏",
   "आज बुधवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Milne Aya Hu Sanwriya\nजय श्री सांवलिया सेठ 🙏",
   "आज गुरुवार — कुछ पल महादेव के साथ 🕉️\n🎵 Saawan Aaya\nमन शांत हो तो अपनों को भी भेजें 🙏",
@@ -2940,7 +2951,8 @@
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Mere Shyaam\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "भक्ति में ही शक्ति है 🙏\n🎵 Thodi Der Sanwariya\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "शिव में ही शांति है 🌙\n🎵 Pahli Chai Shiv Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय",
-  "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ"
+  "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
+  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kafila Mahdev Ka\nकमेंट में लिखें: हर हर महादेव"
  ],
  "errors": [
   {
