@@ -2819,6 +2819,18 @@
    "media_id": "18106260932383181",
    "permalink": "https://www.instagram.com/reel/DgsC9M2JIbz/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-08#3",
+   "at": "2026-12-08T18:51:14+05:30",
+   "song": "Badalo Mai Shambu",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-04.jpg",
+   "mantra": "ॐ महादेवाय नमः",
+   "audio": "mp3",
+   "media_id": "18138205372665153",
+   "permalink": "https://www.instagram.com/reel/DgsGRfWspip/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2852,7 +2864,7 @@
   "song:Pahli Chai Shiv Ka Naam": 228,
   "photo:photos/shiv/shiv-12.jpg": 204,
   "mantra:shiv:शिव शम्भो": 213,
-  "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 208,
+  "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 236,
   "song:Dil Se Tujhe Bulau Shyam Baba": 231,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 218,
@@ -2911,7 +2923,7 @@
   "photo:photos/radha/radha-14.jpg": 189,
   "song:Om Uchharan": 194,
   "photo:photos/shiv/shiv-06.jpg": 234,
-  "mantra:shiv:ॐ महादेवाय नमः": 196,
+  "mantra:shiv:ॐ महादेवाय नमः": 236,
   "bottom:मन को शांति दे — अपनों को भेजें": 228,
   "song:Saawan Aaya": 213,
   "mantra:shiv:ॐ नमः शिवाय": 204,
@@ -2939,7 +2951,7 @@
   "song:Shambu Ki Sawari": 234,
   "photo:photos/shiv/shiv-16.jpg": 213,
   "photo:photos/premanand/premanand-13.jpg": 37,
-  "song:Badalo Mai Shambu": 187,
+  "song:Badalo Mai Shambu": 236,
   "photo:photos/shiv/shiv-01.jpg": 178,
   "song:Aao Radha Ko Pukare": 197,
   "photo:photos/radha/radha-02.jpg": 200,
@@ -2958,7 +2970,7 @@
   "photo:photos/shiv/shiv-03.jpg": 230,
   "photo:photos/khatushyam/khatushyam-11.jpg": 226,
   "song:Saavan Aa Gaya": 222,
-  "photo:photos/shiv/shiv-04.jpg": 187,
+  "photo:photos/shiv/shiv-04.jpg": 236,
   "song:Radha Naam": 200,
   "photo:photos/radha/radha-09.jpg": 197,
   "photo:photos/premanand/premanand-02.jpg": 58,
@@ -2992,9 +3004,8 @@
   "photo:photos/premanand/premanand-17.jpg": 216,
   "photo:photos/khatushyam/khatushyam-13.jpg": 231
  },
- "counter": 235,
+ "counter": 236,
  "captions": [
-  "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
   "आज शुक्रवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Tere Bharose Sanwariya\nजय श्री सांवलिया सेठ 🙏",
   "आज शुक्रवार है — खाटू श्याम जी को याद करें 🌼\n🎵 Mere Shyaam\nजय श्री श्याम 🙏",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nDil Se Tujhe Bulau Shyam Baba\nजय श्री श्याम 🙏",
@@ -3013,7 +3024,8 @@
   "मन को शांति देने वाला भजन 🎶 Radha Naam Kirtan\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nTeri Yaad Mai Radhe\nराधे राधे 🙏",
   "बम बम भोले 🔱\n🎵 Shambu Ki Sawari\nपूरा भजन सुनें और अपनों को भेजें 🙏",
-  "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Jai Shambu\nजय भोलेनाथ 🙏"
+  "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Jai Shambu\nजय भोलेनाथ 🙏",
+  "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Badalo Mai Shambu"
  ],
  "errors": [
   {
