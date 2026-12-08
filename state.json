@@ -2795,6 +2795,18 @@
    "media_id": "18105195020451777",
    "permalink": "https://www.instagram.com/reel/DgqkqIsPG2B/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-08#1",
+   "at": "2026-12-08T05:51:27+05:30",
+   "song": "Shambu Ki Sawari",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-06.jpg",
+   "mantra": "बम बम भोले",
+   "audio": "mp3",
+   "media_id": "17941164984403862",
+   "permalink": "https://www.instagram.com/reel/DgqtBo4Apon/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2839,7 +2851,7 @@
   "song:Kon Aaya": 186,
   "photo:photos/shiv/shiv-05.jpg": 196,
   "mantra:shiv:हर हर महादेव": 230,
-  "bottom:भोले के भक्तों को भेजें": 222,
+  "bottom:भोले के भक्तों को भेजें": 234,
   "photo:photos/premanand/premanand-11.jpg": 7,
   "mantra:premanand:जय जय श्री राधे": 216,
   "song:Radha Naam Tera": 192,
@@ -2850,7 +2862,7 @@
   "mantra:sanwariya:मेरे सांवरिया": 225,
   "song:Jai Shambu": 180,
   "photo:photos/shiv/shiv-15.jpg": 186,
-  "mantra:shiv:बम बम भोले": 221,
+  "mantra:shiv:बम बम भोले": 234,
   "bottom:कमेंट में लिखें — हर हर महादेव": 230,
   "song:Bas Radhe Radhe": 215,
   "photo:photos/radha/radha-15.jpg": 198,
@@ -2886,7 +2898,7 @@
   "song:Rom Rom Mai Radhe": 181,
   "photo:photos/radha/radha-14.jpg": 189,
   "song:Om Uchharan": 194,
-  "photo:photos/shiv/shiv-06.jpg": 176,
+  "photo:photos/shiv/shiv-06.jpg": 234,
   "mantra:shiv:ॐ महादेवाय नमः": 196,
   "bottom:मन को शांति दे — अपनों को भेजें": 228,
   "song:Saawan Aaya": 213,
@@ -2912,7 +2924,7 @@
   "photo:photos/shiv/shiv-11.jpg": 228,
   "song:Teri Yaad Mai Radhe": 233,
   "photo:photos/radha/radha-20.jpg": 160,
-  "song:Shambu Ki Sawari": 178,
+  "song:Shambu Ki Sawari": 234,
   "photo:photos/shiv/shiv-16.jpg": 213,
   "photo:photos/premanand/premanand-13.jpg": 37,
   "song:Badalo Mai Shambu": 187,
@@ -2968,9 +2980,8 @@
   "photo:photos/premanand/premanand-17.jpg": 216,
   "photo:photos/khatushyam/khatushyam-13.jpg": 231
  },
- "counter": 233,
+ "counter": 234,
  "captions": [
-  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "राधे राधे 🙏\nगुरुवार की शुरुआत करें इस भजन के साथ — Bas Radhe Radhe 🎵\nकमेंट में लिखें: राधे राधे",
   "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
   "आज शुक्रवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Tere Bharose Sanwariya\nजय श्री सांवलिया सेठ 🙏",
@@ -2989,7 +3000,8 @@
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kafila Mahdev Ka\nकमेंट में लिखें: हर हर महादेव",
   "जय श्री श्याम 🙏\nसोमवार की शुरुआत करें इस भजन के साथ — Dil Se Tujhe Bulau Shyam Baba 🎵\nकमेंट में लिखें: जय श्री श्याम",
   "मन को शांति देने वाला भजन 🎶 Radha Naam Kirtan\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nTeri Yaad Mai Radhe\nराधे राधे 🙏"
+  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nTeri Yaad Mai Radhe\nराधे राधे 🙏",
+  "बम बम भोले 🔱\n🎵 Shambu Ki Sawari\nपूरा भजन सुनें और अपनों को भेजें 🙏"
  ],
  "errors": [
   {
