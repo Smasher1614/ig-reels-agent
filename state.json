@@ -2807,6 +2807,18 @@
    "media_id": "17941164984403862",
    "permalink": "https://www.instagram.com/reel/DgqtBo4Apon/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-08#2",
+   "at": "2026-12-08T18:22:15+05:30",
+   "song": "Jai Shambu",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-15.jpg",
+   "mantra": "जय शिव शंकर",
+   "audio": "mp3",
+   "media_id": "18106260932383181",
+   "permalink": "https://www.instagram.com/reel/DgsC9M2JIbz/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2860,10 +2872,10 @@
   "song:Sanwariya Mai Aa Gaya": 220,
   "photo:photos/sanwariya/sanwariya-06.jpg": 227,
   "mantra:sanwariya:मेरे सांवरिया": 225,
-  "song:Jai Shambu": 180,
-  "photo:photos/shiv/shiv-15.jpg": 186,
+  "song:Jai Shambu": 235,
+  "photo:photos/shiv/shiv-15.jpg": 235,
   "mantra:shiv:बम बम भोले": 234,
-  "bottom:कमेंट में लिखें — हर हर महादेव": 230,
+  "bottom:कमेंट में लिखें — हर हर महादेव": 235,
   "song:Bas Radhe Radhe": 215,
   "photo:photos/radha/radha-15.jpg": 198,
   "mantra:radha:श्री राधा रानी की जय": 215,
@@ -2909,7 +2921,7 @@
   "photo:photos/shiv/shiv-10.jpg": 166,
   "song:Saavan Aaya Bhole Aaye": 169,
   "photo:photos/shiv/shiv-09.jpg": 222,
-  "mantra:shiv:जय शिव शंकर": 222,
+  "mantra:shiv:जय शिव शंकर": 235,
   "song:Radha Naam Kirtan": 232,
   "photo:photos/radha/radha-03.jpg": 179,
   "song:Kawad Chale": 221,
@@ -2980,9 +2992,8 @@
   "photo:photos/premanand/premanand-17.jpg": 216,
   "photo:photos/khatushyam/khatushyam-13.jpg": 231
  },
- "counter": 234,
+ "counter": 235,
  "captions": [
-  "राधे राधे 🙏\nगुरुवार की शुरुआत करें इस भजन के साथ — Bas Radhe Radhe 🎵\nकमेंट में लिखें: राधे राधे",
   "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
   "आज शुक्रवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Tere Bharose Sanwariya\nजय श्री सांवलिया सेठ 🙏",
   "आज शुक्रवार है — खाटू श्याम जी को याद करें 🌼\n🎵 Mere Shyaam\nजय श्री श्याम 🙏",
@@ -3001,7 +3012,8 @@
   "जय श्री श्याम 🙏\nसोमवार की शुरुआत करें इस भजन के साथ — Dil Se Tujhe Bulau Shyam Baba 🎵\nकमेंट में लिखें: जय श्री श्याम",
   "मन को शांति देने वाला भजन 🎶 Radha Naam Kirtan\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nTeri Yaad Mai Radhe\nराधे राधे 🙏",
-  "बम बम भोले 🔱\n🎵 Shambu Ki Sawari\nपूरा भजन सुनें और अपनों को भेजें 🙏"
+  "बम बम भोले 🔱\n🎵 Shambu Ki Sawari\nपूरा भजन सुनें और अपनों को भेजें 🙏",
+  "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Jai Shambu\nजय भोलेनाथ 🙏"
  ],
  "errors": [
   {
