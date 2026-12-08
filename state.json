@@ -2831,6 +2831,18 @@
    "media_id": "18138205372665153",
    "permalink": "https://www.instagram.com/reel/DgsGRfWspip/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-09#0",
+   "at": "2026-12-09T04:38:03+05:30",
+   "song": "Rom Rom Mai Radhe",
+   "deity": "radha",
+   "photo": "photos/radha/radha-19.jpg",
+   "mantra": "राधे कृष्ण",
+   "audio": "mp3",
+   "media_id": "17933282457186571",
+   "permalink": "https://www.instagram.com/reel/DgtJZTRy6zl/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2856,10 +2868,10 @@
   "song:Radha Naam Jap": 216,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 206,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 231,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 237,
   "song:Radha": 198,
   "photo:photos/radha/radha-10.jpg": 210,
-  "mantra:radha:राधे कृष्ण": 207,
+  "mantra:radha:राधे कृष्ण": 237,
   "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 232,
   "song:Pahli Chai Shiv Ka Naam": 228,
   "photo:photos/shiv/shiv-12.jpg": 204,
@@ -2919,7 +2931,7 @@
   "photo:photos/sanwariya/sanwariya-05.jpg": 217,
   "photo:photos/khatushyam/khatushyam-18.jpg": 162,
   "mantra:khatushyam:लखदातार की जय": 231,
-  "song:Rom Rom Mai Radhe": 181,
+  "song:Rom Rom Mai Radhe": 237,
   "photo:photos/radha/radha-14.jpg": 189,
   "song:Om Uchharan": 194,
   "photo:photos/shiv/shiv-06.jpg": 234,
@@ -2957,7 +2969,7 @@
   "photo:photos/radha/radha-02.jpg": 200,
   "photo:photos/shiv/shiv-13.jpg": 224,
   "song:Radhe Radhe Gau Mai": 210,
-  "photo:photos/radha/radha-19.jpg": 175,
+  "photo:photos/radha/radha-19.jpg": 237,
   "photo:photos/shiv/shiv-02.jpg": 208,
   "photo:photos/shiv/shiv-08.jpg": 180,
   "photo:photos/radha/radha-16.jpg": 232,
@@ -3004,9 +3016,8 @@
   "photo:photos/premanand/premanand-17.jpg": 216,
   "photo:photos/khatushyam/khatushyam-13.jpg": 231
  },
- "counter": 236,
+ "counter": 237,
  "captions": [
-  "आज शुक्रवार है — श्री सांवलिया सेठ को याद करें 🌼\n🎵 Tere Bharose Sanwariya\nजय श्री सांवलिया सेठ 🙏",
   "आज शुक्रवार है — खाटू श्याम जी को याद करें 🌼\n🎵 Mere Shyaam\nजय श्री श्याम 🙏",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nDil Se Tujhe Bulau Shyam Baba\nजय श्री श्याम 🙏",
   "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Sanwariya Mai Aa Gaya\nअपनों के साथ ज़रूर शेयर करें 🙏",
@@ -3025,7 +3036,8 @@
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nTeri Yaad Mai Radhe\nराधे राधे 🙏",
   "बम बम भोले 🔱\n🎵 Shambu Ki Sawari\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Jai Shambu\nजय भोलेनाथ 🙏",
-  "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Badalo Mai Shambu"
+  "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Badalo Mai Shambu",
+  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRom Rom Mai Radhe\nराधे राधे 🙏"
  ],
  "errors": [
   {
