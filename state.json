@@ -2855,6 +2855,18 @@
    "media_id": "18106563521545241",
    "permalink": "https://www.instagram.com/reel/DgtQF02sCay/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-09#2",
+   "at": "2026-12-09T18:22:25+05:30",
+   "song": "Radha Naam Tera",
+   "deity": "radha",
+   "photo": "photos/radha/radha-20.jpg",
+   "mantra": "बरसाने वाली राधे",
+   "audio": "mp3",
+   "media_id": "18141795268710519",
+   "permalink": "https://www.instagram.com/reel/DgunxfQzgtS/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2892,7 +2904,7 @@
   "song:Dil Se Tujhe Bulau Shyam Baba": 231,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 218,
-  "bottom:कमेंट में लिखें — {jaikara}": 233,
+  "bottom:कमेंट में लिखें — {jaikara}": 239,
   "song:Thodi Der Sanwariya": 227,
   "photo:photos/sanwariya/sanwariya-02.jpg": 220,
   "mantra:sanwariya:सांवरिया सेठ की जय": 238,
@@ -2902,9 +2914,9 @@
   "bottom:भोले के भक्तों को भेजें": 234,
   "photo:photos/premanand/premanand-11.jpg": 7,
   "mantra:premanand:जय जय श्री राधे": 216,
-  "song:Radha Naam Tera": 192,
+  "song:Radha Naam Tera": 239,
   "photo:photos/radha/radha-05.jpg": 177,
-  "mantra:radha:बरसाने वाली राधे": 210,
+  "mantra:radha:बरसाने वाली राधे": 239,
   "song:Sanwariya Mai Aa Gaya": 238,
   "photo:photos/sanwariya/sanwariya-06.jpg": 227,
   "mantra:sanwariya:मेरे सांवरिया": 225,
@@ -2971,7 +2983,7 @@
   "song:Kafila Mahdev Ka": 230,
   "photo:photos/shiv/shiv-11.jpg": 228,
   "song:Teri Yaad Mai Radhe": 233,
-  "photo:photos/radha/radha-20.jpg": 160,
+  "photo:photos/radha/radha-20.jpg": 239,
   "song:Shambu Ki Sawari": 234,
   "photo:photos/shiv/shiv-16.jpg": 213,
   "photo:photos/premanand/premanand-13.jpg": 37,
@@ -3028,9 +3040,8 @@
   "photo:photos/premanand/premanand-17.jpg": 216,
   "photo:photos/khatushyam/khatushyam-13.jpg": 231
  },
- "counter": 238,
+ "counter": 239,
  "captions": [
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nDil Se Tujhe Bulau Shyam Baba\nजय श्री श्याम 🙏",
   "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Sanwariya Mai Aa Gaya\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "बम बम भोले 🔱\n🎵 Kawad Chale\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "बम बम भोले 🔱\n🎵 Saavan Aa Gaya\nपूरा भजन सुनें और अपनों को भेजें 🙏",
@@ -3049,7 +3060,8 @@
   "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Jai Shambu\nजय भोलेनाथ 🙏",
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Badalo Mai Shambu",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRom Rom Mai Radhe\nराधे राधे 🙏",
-  "भक्ति में ही शक्ति है 🙏\n🎵 Sanwariya Mai Aa Gaya\nकमेंट में लिखें: जय श्री सांवलिया सेठ"
+  "भक्ति में ही शक्ति है 🙏\n🎵 Sanwariya Mai Aa Gaya\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
+  "राधे राधे 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Radha Naam Tera 🎵\nकमेंट में लिखें: राधे राधे"
  ],
  "errors": [
   {
