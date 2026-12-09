@@ -2867,6 +2867,18 @@
    "media_id": "18141795268710519",
    "permalink": "https://www.instagram.com/reel/DgunxfQzgtS/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-09#3",
+   "at": "2026-12-09T18:53:11+05:30",
+   "song": "Radha Naam Jap",
+   "deity": "premanand",
+   "photo": "photos/premanand/premanand-07.jpg",
+   "mantra": "श्री राधा",
+   "audio": "mp3",
+   "media_id": "17958358659317333",
+   "permalink": "https://www.instagram.com/reel/DgurS02BWKF/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2889,10 +2901,10 @@
   "2026-10-13#3": 2
  },
  "last_used": {
-  "song:Radha Naam Jap": 216,
+  "song:Radha Naam Jap": 240,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 206,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 237,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 240,
   "song:Radha": 198,
   "photo:photos/radha/radha-10.jpg": 210,
   "mantra:radha:राधे कृष्ण": 237,
@@ -2950,7 +2962,7 @@
   "photo:photos/khatushyam/khatushyam-20.jpg": 19,
   "mantra:khatushyam:श्याम बाबा की जय": 226,
   "photo:photos/premanand/premanand-09.jpg": 20,
-  "mantra:premanand:श्री राधा": 131,
+  "mantra:premanand:श्री राधा": 240,
   "song:Ghar Jesa Lagta Hai": 223,
   "photo:photos/sanwariya/sanwariya-05.jpg": 238,
   "photo:photos/khatushyam/khatushyam-18.jpg": 162,
@@ -3038,11 +3050,11 @@
   "photo:photos/premanand/premanand-18.jpg": 206,
   "photo:photos/khatushyam/khatushyam-08.jpg": 214,
   "photo:photos/premanand/premanand-17.jpg": 216,
-  "photo:photos/khatushyam/khatushyam-13.jpg": 231
+  "photo:photos/khatushyam/khatushyam-13.jpg": 231,
+  "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 239,
+ "counter": 240,
  "captions": [
-  "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Sanwariya Mai Aa Gaya\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "बम बम भोले 🔱\n🎵 Kawad Chale\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "बम बम भोले 🔱\n🎵 Saavan Aa Gaya\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Ghar Jesa Lagta Hai\nअपनों के साथ ज़रूर शेयर करें 🙏",
@@ -3061,7 +3073,8 @@
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Badalo Mai Shambu",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRom Rom Mai Radhe\nराधे राधे 🙏",
   "भक्ति में ही शक्ति है 🙏\n🎵 Sanwariya Mai Aa Gaya\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
-  "राधे राधे 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Radha Naam Tera 🎵\nकमेंट में लिखें: राधे राधे"
+  "राधे राधे 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Radha Naam Tera 🎵\nकमेंट में लिखें: राधे राधे",
+  "राधा राधा 🙏\nपूज्य महाराज जी के चरणों में कोटि-कोटि प्रणाम 🌼\n🎵 Radha Naam Jap\nकमेंट में लिखें: राधा राधा"
  ],
  "errors": [
   {
