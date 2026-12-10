@@ -2915,6 +2915,18 @@
    "media_id": "18123708868751508",
    "permalink": "https://www.instagram.com/reel/DgxOSqjN2QJ/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-10#3",
+   "at": "2026-12-10T19:07:07+05:30",
+   "song": "Radhe Tere Dar Se",
+   "deity": "radha",
+   "photo": "photos/radha/radha-18.jpg",
+   "mantra": "श्री राधा रानी की जय",
+   "audio": "mp3",
+   "media_id": "17999713956113315",
+   "permalink": "https://www.instagram.com/reel/DgxRr9xADB8/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2952,7 +2964,7 @@
   "song:Dil Se Tujhe Bulau Shyam Baba": 231,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 218,
-  "bottom:कमेंट में लिखें — {jaikara}": 239,
+  "bottom:कमेंट में लिखें — {jaikara}": 244,
   "song:Thodi Der Sanwariya": 227,
   "photo:photos/sanwariya/sanwariya-02.jpg": 220,
   "mantra:sanwariya:सांवरिया सेठ की जय": 238,
@@ -2974,11 +2986,11 @@
   "bottom:कमेंट में लिखें — हर हर महादेव": 235,
   "song:Bas Radhe Radhe": 215,
   "photo:photos/radha/radha-15.jpg": 198,
-  "mantra:radha:श्री राधा रानी की जय": 215,
+  "mantra:radha:श्री राधा रानी की जय": 244,
   "song:Sanwariya Muskura Dena": 225,
   "photo:photos/sanwariya/sanwariya-04.jpg": 223,
   "mantra:sanwariya:जय श्री कृष्ण": 227,
-  "song:Radhe Tere Dar Se": 193,
+  "song:Radhe Tere Dar Se": 244,
   "photo:photos/radha/radha-17.jpg": 116,
   "mantra:radha:जय श्री राधे": 232,
   "song:Tere Bharose Sanwariya": 217,
@@ -3061,7 +3073,7 @@
   "photo:photos/radha/radha-11.jpg": 191,
   "photo:photos/khatushyam/khatushyam-02.jpg": 60,
   "photo:photos/khatushyam/khatushyam-06.jpg": 218,
-  "photo:photos/radha/radha-18.jpg": 184,
+  "photo:photos/radha/radha-18.jpg": 244,
   "photo:photos/radha/radha-12.jpg": 192,
   "photo:photos/radha/radha-13.jpg": 215,
   "photo:photos/radha/radha-04.jpg": 233,
@@ -3089,9 +3101,8 @@
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 243,
+ "counter": 244,
  "captions": [
-  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Saavan Ka Rang\nकमेंट में लिखें: हर हर महादेव",
   "जय श्री सांवलिया सेठ 🙏\nरविवार की शुरुआत करें इस भजन के साथ — Sanwariya Muskura Dena 🎵\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Mere Shyaam\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "भक्ति में ही शक्ति है 🙏\n🎵 Thodi Der Sanwariya\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
@@ -3110,7 +3121,8 @@
   "राधा राधा 🙏\nपूज्य महाराज जी के चरणों में कोटि-कोटि प्रणाम 🌼\n🎵 Radha Naam Jap\nकमेंट में लिखें: राधा राधा",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nMere Shyaam\nजय श्री श्याम 🙏",
   "शिव में ही शांति है 🌙\n🎵 Om Uchharan\nकमेंट में लिखें: ॐ नमः शिवाय",
-  "बम बम भोले 🔱\n🎵 Kon Aaya\nपूरा भजन सुनें और अपनों को भेजें 🙏"
+  "बम बम भोले 🔱\n🎵 Kon Aaya\nपूरा भजन सुनें और अपनों को भेजें 🙏",
+  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏"
  ],
  "errors": [
   {
