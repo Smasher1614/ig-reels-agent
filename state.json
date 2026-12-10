@@ -2891,6 +2891,18 @@
    "media_id": "18081706796429568",
    "permalink": "https://www.instagram.com/reel/Dgvvo6iTVMh/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-10#1",
+   "at": "2026-12-10T05:36:01+05:30",
+   "song": "Om Uchharan",
+   "deity": "shiv",
+   "photo": null,
+   "mantra": "ॐ नमः शिवाय",
+   "audio": "mp3",
+   "media_id": "18118432661599766",
+   "permalink": "https://www.instagram.com/reel/Dgv02_AzKvR/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2970,7 +2982,7 @@
   "song:Saanjh Ki Aarti": 196,
   "photo:photos/shiv/shiv-18.jpg": 221,
   "mantra:shiv:शिवोहम्": 228,
-  "bottom:आँखें बंद करें और बस सुनें": 213,
+  "bottom:आँखें बंद करें और बस सुनें": 242,
   "photo:photos/khatushyam/khatushyam-20.jpg": 19,
   "mantra:khatushyam:श्याम बाबा की जय": 226,
   "photo:photos/premanand/premanand-09.jpg": 20,
@@ -2981,12 +2993,12 @@
   "mantra:khatushyam:लखदातार की जय": 231,
   "song:Rom Rom Mai Radhe": 237,
   "photo:photos/radha/radha-14.jpg": 189,
-  "song:Om Uchharan": 194,
+  "song:Om Uchharan": 242,
   "photo:photos/shiv/shiv-06.jpg": 234,
   "mantra:shiv:ॐ महादेवाय नमः": 236,
   "bottom:मन को शांति दे — अपनों को भेजें": 228,
   "song:Saawan Aaya": 213,
-  "mantra:shiv:ॐ नमः शिवाय": 204,
+  "mantra:shiv:ॐ नमः शिवाय": 242,
   "photo:photos/premanand/premanand-08.jpg": 26,
   "mantra:premanand:राधा नाम जप": 170,
   "song:Badal Bole": 204,
@@ -3065,9 +3077,8 @@
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 241,
+ "counter": 242,
  "captions": [
-  "बम बम भोले 🔱\n🎵 Saavan Aa Gaya\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Ghar Jesa Lagta Hai\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Saavan Ka Rang\nकमेंट में लिखें: हर हर महादेव",
   "जय श्री सांवलिया सेठ 🙏\nरविवार की शुरुआत करें इस भजन के साथ — Sanwariya Muskura Dena 🎵\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
@@ -3086,7 +3097,8 @@
   "भक्ति में ही शक्ति है 🙏\n🎵 Sanwariya Mai Aa Gaya\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "राधे राधे 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Radha Naam Tera 🎵\nकमेंट में लिखें: राधे राधे",
   "राधा राधा 🙏\nपूज्य महाराज जी के चरणों में कोटि-कोटि प्रणाम 🌼\n🎵 Radha Naam Jap\nकमेंट में लिखें: राधा राधा",
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nMere Shyaam\nजय श्री श्याम 🙏"
+  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nMere Shyaam\nजय श्री श्याम 🙏",
+  "शिव में ही शांति है 🌙\n🎵 Om Uchharan\nकमेंट में लिखें: ॐ नमः शिवाय"
  ],
  "errors": [
   {
