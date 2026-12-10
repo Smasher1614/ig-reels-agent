@@ -2903,6 +2903,18 @@
    "media_id": "18118432661599766",
    "permalink": "https://www.instagram.com/reel/Dgv02_AzKvR/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-10#2",
+   "at": "2026-12-10T18:37:29+05:30",
+   "song": "Kon Aaya",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-14.jpg",
+   "mantra": "जय भोलेनाथ",
+   "audio": "mp3",
+   "media_id": "18123708868751508",
+   "permalink": "https://www.instagram.com/reel/DgxOSqjN2QJ/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2944,10 +2956,10 @@
   "song:Thodi Der Sanwariya": 227,
   "photo:photos/sanwariya/sanwariya-02.jpg": 220,
   "mantra:sanwariya:सांवरिया सेठ की जय": 238,
-  "song:Kon Aaya": 186,
+  "song:Kon Aaya": 243,
   "photo:photos/shiv/shiv-05.jpg": 196,
   "mantra:shiv:हर हर महादेव": 230,
-  "bottom:भोले के भक्तों को भेजें": 234,
+  "bottom:भोले के भक्तों को भेजें": 243,
   "photo:photos/premanand/premanand-11.jpg": 7,
   "mantra:premanand:जय जय श्री राधे": 216,
   "song:Radha Naam Tera": 239,
@@ -3009,8 +3021,8 @@
   "song:Radha Naam Kirtan": 232,
   "photo:photos/radha/radha-03.jpg": 179,
   "song:Kawad Chale": 221,
-  "photo:photos/shiv/shiv-14.jpg": 194,
-  "mantra:shiv:जय भोलेनाथ": 224,
+  "photo:photos/shiv/shiv-14.jpg": 243,
+  "mantra:shiv:जय भोलेनाथ": 243,
   "song:Jhanda Uncha Rahe": 201,
   "photo:photos/shiv/shiv-07.jpg": 174,
   "song:Saavan Ka Rang": 224,
@@ -3077,9 +3089,8 @@
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 242,
+ "counter": 243,
  "captions": [
-  "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Ghar Jesa Lagta Hai\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Saavan Ka Rang\nकमेंट में लिखें: हर हर महादेव",
   "जय श्री सांवलिया सेठ 🙏\nरविवार की शुरुआत करें इस भजन के साथ — Sanwariya Muskura Dena 🎵\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Mere Shyaam\nअपनों के साथ ज़रूर शेयर करें 🙏",
@@ -3098,7 +3109,8 @@
   "राधे राधे 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Radha Naam Tera 🎵\nकमेंट में लिखें: राधे राधे",
   "राधा राधा 🙏\nपूज्य महाराज जी के चरणों में कोटि-कोटि प्रणाम 🌼\n🎵 Radha Naam Jap\nकमेंट में लिखें: राधा राधा",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nMere Shyaam\nजय श्री श्याम 🙏",
-  "शिव में ही शांति है 🌙\n🎵 Om Uchharan\nकमेंट में लिखें: ॐ नमः शिवाय"
+  "शिव में ही शांति है 🌙\n🎵 Om Uchharan\nकमेंट में लिखें: ॐ नमः शिवाय",
+  "बम बम भोले 🔱\n🎵 Kon Aaya\nपूरा भजन सुनें और अपनों को भेजें 🙏"
  ],
  "errors": [
   {
