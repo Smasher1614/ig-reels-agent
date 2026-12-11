@@ -2963,6 +2963,18 @@
    "media_id": "18140763052636509",
    "permalink": "https://www.instagram.com/reel/Dgzxdk7RbCw/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-11#3",
+   "at": "2026-12-11T18:50:33+05:30",
+   "song": "Ghar Jesa Lagta Hai",
+   "deity": "sanwariya",
+   "photo": "photos/sanwariya/sanwariya-02.jpg",
+   "mantra": "मेरे सांवरिया",
+   "audio": "mp3",
+   "media_id": "17876154699640671",
+   "permalink": "https://www.instagram.com/reel/Dgz0klsIM-G/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3000,9 +3012,9 @@
   "song:Dil Se Tujhe Bulau Shyam Baba": 245,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 245,
-  "bottom:कमेंट में लिखें — {jaikara}": 244,
+  "bottom:कमेंट में लिखें — {jaikara}": 248,
   "song:Thodi Der Sanwariya": 227,
-  "photo:photos/sanwariya/sanwariya-02.jpg": 220,
+  "photo:photos/sanwariya/sanwariya-02.jpg": 248,
   "mantra:sanwariya:सांवरिया सेठ की जय": 238,
   "song:Kon Aaya": 243,
   "photo:photos/shiv/shiv-05.jpg": 196,
@@ -3015,7 +3027,7 @@
   "mantra:radha:बरसाने वाली राधे": 239,
   "song:Sanwariya Mai Aa Gaya": 238,
   "photo:photos/sanwariya/sanwariya-06.jpg": 227,
-  "mantra:sanwariya:मेरे सांवरिया": 225,
+  "mantra:sanwariya:मेरे सांवरिया": 248,
   "song:Jai Shambu": 235,
   "photo:photos/shiv/shiv-15.jpg": 235,
   "mantra:shiv:बम बम भोले": 234,
@@ -3047,7 +3059,7 @@
   "mantra:khatushyam:श्याम बाबा की जय": 226,
   "photo:photos/premanand/premanand-09.jpg": 20,
   "mantra:premanand:श्री राधा": 240,
-  "song:Ghar Jesa Lagta Hai": 223,
+  "song:Ghar Jesa Lagta Hai": 248,
   "photo:photos/sanwariya/sanwariya-05.jpg": 238,
   "photo:photos/khatushyam/khatushyam-18.jpg": 162,
   "mantra:khatushyam:लखदातार की जय": 231,
@@ -3137,9 +3149,8 @@
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 247,
+ "counter": 248,
  "captions": [
-  "शिव में ही शांति है 🌙\n🎵 Pahli Chai Shiv Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय",
   "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kafila Mahdev Ka\nकमेंट में लिखें: हर हर महादेव",
   "जय श्री श्याम 🙏\nसोमवार की शुरुआत करें इस भजन के साथ — Dil Se Tujhe Bulau Shyam Baba 🎵\nकमेंट में लिखें: जय श्री श्याम",
@@ -3158,7 +3169,8 @@
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "आज शुक्रवार है — खाटू श्याम जी को याद करें 🌼\n🎵 Mere Shyaam\nजय श्री श्याम 🙏",
-  "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Badal Bole"
+  "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Badal Bole",
+  "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Ghar Jesa Lagta Hai\nअपनों के साथ ज़रूर शेयर करें 🙏"
  ],
  "errors": [
   {
