@@ -2939,6 +2939,18 @@
    "media_id": "18002314929047451",
    "permalink": "https://www.instagram.com/reel/DgyUpoWhCjz/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-11#1",
+   "at": "2026-12-11T05:37:41+05:30",
+   "song": "Mere Shyaam",
+   "deity": "khatushyam",
+   "photo": "photos/khatushyam/khatushyam-15.jpg",
+   "mantra": "हारे का सहारा बाबा श्याम हमारा",
+   "audio": "mp3",
+   "media_id": "17912227497333532",
+   "permalink": "https://www.instagram.com/reel/DgyZ1uxifAh/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2968,7 +2980,7 @@
   "song:Radha": 198,
   "photo:photos/radha/radha-10.jpg": 210,
   "mantra:radha:राधे कृष्ण": 237,
-  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 241,
+  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 246,
   "song:Pahli Chai Shiv Ka Naam": 228,
   "photo:photos/shiv/shiv-12.jpg": 204,
   "mantra:shiv:शिव शम्भो": 213,
@@ -3008,9 +3020,9 @@
   "song:Tere Bharose Sanwariya": 217,
   "photo:photos/sanwariya/sanwariya-03.jpg": 225,
   "mantra:sanwariya:जय श्री सांवलिया सेठ": 229,
-  "song:Mere Shyaam": 241,
+  "song:Mere Shyaam": 246,
   "photo:photos/khatushyam/khatushyam-04.jpg": 168,
-  "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 219,
+  "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 246,
   "song:Radhe Radhe Bol": 207,
   "photo:photos/radha/radha-08.jpg": 167,
   "mantra:radha:राधे राधे": 233,
@@ -3092,7 +3104,7 @@
   "photo:photos/premanand/premanand-12.jpg": 77,
   "photo:photos/khatushyam/khatushyam-03.jpg": 219,
   "photo:photos/radha/radha-06.jpg": 207,
-  "photo:photos/khatushyam/khatushyam-15.jpg": 82,
+  "photo:photos/khatushyam/khatushyam-15.jpg": 246,
   "song:Mandir Wali Subah": 208,
   "photo:photos/khatushyam/khatushyam-07.jpg": 86,
   "photo:photos/premanand/premanand-05.jpg": 90,
@@ -3113,9 +3125,8 @@
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 245,
+ "counter": 246,
  "captions": [
-  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Mere Shyaam\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "भक्ति में ही शक्ति है 🙏\n🎵 Thodi Der Sanwariya\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "शिव में ही शांति है 🌙\n🎵 Pahli Chai Shiv Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय",
   "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
@@ -3134,7 +3145,8 @@
   "शिव में ही शांति है 🌙\n🎵 Om Uchharan\nकमेंट में लिखें: ॐ नमः शिवाय",
   "बम बम भोले 🔱\n🎵 Kon Aaya\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏",
-  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏"
+  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
+  "आज शुक्रवार है — खाटू श्याम जी को याद करें 🌼\n🎵 Mere Shyaam\nजय श्री श्याम 🙏"
  ],
  "errors": [
   {
