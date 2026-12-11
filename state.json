@@ -2951,6 +2951,18 @@
    "media_id": "17912227497333532",
    "permalink": "https://www.instagram.com/reel/DgyZ1uxifAh/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-11#2",
+   "at": "2026-12-11T18:23:19+05:30",
+   "song": "Badal Bole",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-17.jpg",
+   "mantra": "शिव शम्भो",
+   "audio": "mp3",
+   "media_id": "18140763052636509",
+   "permalink": "https://www.instagram.com/reel/Dgzxdk7RbCw/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -2983,7 +2995,7 @@
   "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 246,
   "song:Pahli Chai Shiv Ka Naam": 228,
   "photo:photos/shiv/shiv-12.jpg": 204,
-  "mantra:shiv:शिव शम्भो": 213,
+  "mantra:shiv:शिव शम्भो": 247,
   "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 236,
   "song:Dil Se Tujhe Bulau Shyam Baba": 245,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
@@ -3044,12 +3056,12 @@
   "song:Om Uchharan": 242,
   "photo:photos/shiv/shiv-06.jpg": 234,
   "mantra:shiv:ॐ महादेवाय नमः": 236,
-  "bottom:मन को शांति दे — अपनों को भेजें": 228,
+  "bottom:मन को शांति दे — अपनों को भेजें": 247,
   "song:Saawan Aaya": 213,
   "mantra:shiv:ॐ नमः शिवाय": 242,
   "photo:photos/premanand/premanand-08.jpg": 26,
   "mantra:premanand:राधा नाम जप": 170,
-  "song:Badal Bole": 204,
+  "song:Badal Bole": 247,
   "photo:photos/shiv/shiv-10.jpg": 166,
   "song:Saavan Aaya Bhole Aaye": 169,
   "photo:photos/shiv/shiv-09.jpg": 222,
@@ -3062,7 +3074,7 @@
   "song:Jhanda Uncha Rahe": 201,
   "photo:photos/shiv/shiv-07.jpg": 174,
   "song:Saavan Ka Rang": 224,
-  "photo:photos/shiv/shiv-17.jpg": 201,
+  "photo:photos/shiv/shiv-17.jpg": 247,
   "photo:photos/sanwariya/sanwariya-01.jpg": 211,
   "song:Kafila Mahdev Ka": 230,
   "photo:photos/shiv/shiv-11.jpg": 228,
@@ -3125,9 +3137,8 @@
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 246,
+ "counter": 247,
  "captions": [
-  "भक्ति में ही शक्ति है 🙏\n🎵 Thodi Der Sanwariya\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "शिव में ही शांति है 🌙\n🎵 Pahli Chai Shiv Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय",
   "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kafila Mahdev Ka\nकमेंट में लिखें: हर हर महादेव",
@@ -3146,7 +3157,8 @@
   "बम बम भोले 🔱\n🎵 Kon Aaya\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
-  "आज शुक्रवार है — खाटू श्याम जी को याद करें 🌼\n🎵 Mere Shyaam\nजय श्री श्याम 🙏"
+  "आज शुक्रवार है — खाटू श्याम जी को याद करें 🌼\n🎵 Mere Shyaam\nजय श्री श्याम 🙏",
+  "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Badal Bole"
  ],
  "errors": [
   {
