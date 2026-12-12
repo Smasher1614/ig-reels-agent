@@ -49,6 +49,11 @@ import wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps, features
 
+try:                       # v4: "living photo" — sirf kapde/baal hawa mein (windfx.py, OpenCV chahiye)
+    import windfx as _windfx
+except Exception:          # noqa: BLE001  (opencv na ho to purana motion chalega)
+    _windfx = None
+
 W, H = 1080, 1920
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 FONT_DIR = os.path.join(BASE_DIR, "assets", "fonts")
@@ -122,14 +127,16 @@ def _radial(cx, cy, rx, ry) -> np.ndarray:
     return np.exp(-(((xx - cx) / rx) ** 2 + ((yy - cy) / ry) ** 2)).astype(np.float32)
 
 
-def _vignette() -> np.ndarray:
+def _vignette(strength: float = 1.0, bands: bool = True) -> np.ndarray:
     xx, yy = _grid()
     r = np.sqrt(((xx - W / 2) / (W * 0.78)) ** 2 + ((yy - H / 2) / (H * 0.62)) ** 2)
     s = np.clip((r - 0.55) / 0.75, 0, 1)
-    v = 1.0 - 0.62 * (s * s * (3 - 2 * s))
+    v = 1.0 - 0.62 * strength * (s * s * (3 - 2 * s))
     # text padhne layak rahe isliye upar/neeche halki dark band
     top = 1.0 - 0.42 * np.clip(1.0 - yy / 560.0, 0, 1) ** 1.6
     bot = 1.0 - 0.50 * np.clip((yy - 1250.0) / 670.0, 0, 1) ** 1.4
+    if not bands:               # text nahi hai to upar/neeche andhera nahi
+        return v.astype(np.float32)
     return (v * top * bot).astype(np.float32)
 
 
@@ -505,6 +512,8 @@ class Reel:
         self.grade_amt = float(theme.get("grade", 0.6))
         self.bloom_amt = float(theme.get("bloom", 0.28))
         self.organic = bool(theme.get("organic", True))
+        want_live = bool(theme.get("live", True)) and _windfx is not None
+        self.lw = None
         self.leak_amt = float(theme.get("leak", 0.10)) if self.organic else 0.0
         orng = random.Random(seed * 104729 + 7)
         self.lk = [orng.uniform(0, 6.283) for _ in range(3)]
@@ -536,6 +545,14 @@ class Reel:
                 self.mode = "full"
                 self.kb = KenBurns(img, W, H, self.rng, zoom=0.08 if calm else 0.13, loop=self.loop,
                                    orng=okb, depth=bool(theme.get("depth", True)))
+                if want_live:
+                    try:
+                        self.lw = _windfx.LiveWind(img, W, H, self.seconds, seed=seed,
+                                                   strength=float(theme.get("wind", 1.0)),
+                                                   amp=float(theme.get("wind_amp", 0.016)))
+                    except Exception as e:      # noqa: BLE001
+                        print(f"[render] live wind fail ({type(e).__name__}: {str(e)[:120]}) — purana motion")
+                        self.lw = None
                 self.static = None
                 glow_y = 700
             else:
@@ -550,6 +567,14 @@ class Reel:
                 self.card_box = (60, int(cy - ch / 2), cw, ch)
                 self.kb = KenBurns(img, cw, ch, self.rng, zoom=0.05 if calm else 0.07, loop=self.loop,
                                    orng=okb, depth=False)
+                if want_live:
+                    try:
+                        self.lw = _windfx.LiveWind(img, cw, ch, self.seconds, seed=seed,
+                                                   strength=float(theme.get("wind", 1.0)),
+                                                   amp=float(theme.get("wind_amp", 0.016)))
+                    except Exception as e:      # noqa: BLE001
+                        print(f"[render] live wind fail ({type(e).__name__}: {str(e)[:120]}) — purana motion")
+                        self.lw = None
                 self.card_mask = np.asarray(_rounded_mask(cw, ch, 34), np.float32)[..., None] / 255.0
                 bg = _cover(img, W // 4, H // 4).filter(ImageFilter.GaussianBlur(10)).resize((W, H), Image.BILINEAR)
                 bg = np.asarray(bg, np.float32) * 0.42
@@ -584,6 +609,12 @@ class Reel:
                 self.mandala_speed = math.copysign(steps * LOOP_STEP_DEG / self.seconds, self.mandala_speed)
             glow_y = CARD_CENTER_Y
 
+        if self.lw is not None:      # living photo: photo ko jaisi hai waisi rakho (glow/bloom band, halka grade+vignette)
+            self.bloom_amt = float(theme.get("bloom", 0.0))
+            self.grade_amt = float(theme.get("grade", 0.15))
+            self.vig = _vignette(0.30, bands=bool(top_text or bottom_text))
+        if self.lw is None and not (top_text or bottom_text):
+            self.vig = _vignette(0.6, bands=False)      # text nahi => bina text-band wala vignette
         self.glow = _radial(W / 2, glow_y, W * 0.55, H * 0.30)[..., None] * self.glow_col
         self.glow_period = self.rng.uniform(6.0, 8.0) if calm else self.rng.uniform(3.5, 5.5)
         if self.loop:   # glow ki saans poore integer baar => seamless
@@ -619,13 +650,16 @@ class Reel:
     def frame(self, t: float) -> np.ndarray:
         u = t / self.seconds
         punch = _punch_at(self.hits, t)
+        live = self.lw is not None
+        if live:
+            punch = 0.0
         if self.mode == "full":
-            f = self.kb.frame(u, punch * self.punch_zoom)
+            f = self.lw.frame(t) if live else self.kb.frame(u, punch * self.punch_zoom)
         else:
             f = self.static.copy()
             if self.mode == "card":
                 x, y, cw, ch = self.card_box
-                card = self.kb.frame(u, punch * self.punch_zoom)
+                card = self.lw.frame(t) if live else self.kb.frame(u, punch * self.punch_zoom)
                 reg = f[y:y + ch, x:x + cw]
                 reg *= (1 - self.card_mask)
                 reg += card * self.card_mask
@@ -638,15 +672,18 @@ class Reel:
                 f[y0:y0 + s, xa:xb] += m[:, xa - x0:xb - x0, None] * (np.array([255, 196, 110], np.float32)
                                                                       * 0.7 * (1.0 + 0.5 * punch))
 
-        pulse = 0.20 + 0.09 * math.sin(2 * math.pi * t / self.glow_period) + self.punch_flash * punch
-        f += self.glow * pulse
-        self._leak(f, u)
+        pulse = 0.20 if live else 0.20 + 0.09 * math.sin(2 * math.pi * t / self.glow_period) + self.punch_flash * punch
+        if not live:
+            f += self.glow * pulse
+        if not live:
+            self._leak(f, u)
         if self.mode == "card":
             f *= self.border_mul
             f += self.border_add * (0.85 + 0.15 * math.sin(2 * math.pi * t / self.glow_period) + 0.5 * punch)
         if self.mode == "mantra-art":
             self.om.composite(f, min(1.0, 0.9 + 0.1 * math.sin(2 * math.pi * t / self.glow_period) + 0.1 * punch))
-        self.particles.draw(f, t, boost=0.9 * punch)
+        if not live:               # live photo mein kuch aur udna nahi chahiye
+            self.particles.draw(f, t, boost=0.9 * punch)
         _bloom(f, self.bloom_amt)
         _grade(f, self.grade_amt)
         f *= self.vig[..., None]
@@ -814,7 +851,7 @@ def _render_reel_impl(out_path: str, photo: str | None, top_text: str, bottom_te
 
 
 LEGACY_THEME = {"loop": False, "grade": 0, "bloom": 0, "grain": 0, "hits": False, "sfx": False,
-                "organic": False, "depth": False, "leak": 0}
+                "organic": False, "depth": False, "leak": 0, "live": False}
 
 
 def render_reel(out_path: str, photo: str | None, top_text: str, bottom_text: str = "",
