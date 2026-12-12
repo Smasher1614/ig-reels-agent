@@ -30,6 +30,7 @@ import collections
 import datetime as dt
 import hashlib
 import json
+import shutil
 import math
 import os
 import random
@@ -1003,13 +1004,45 @@ def render_for(plan: dict, path: str, with_mp3: bool) -> dict:
     from render import render_reel
     god = plan.get("god") or god_for(plan["deity"], plan["song"])
     song = plan["song"]
-    return render_reel(
-        path, plan["photo"], plan["mantra"], plan["bottom"],
-        seconds=float(config.REEL_SECONDS), fps=config.REEL_FPS, seed=plan["seed"] % (2**31),
-        theme=god.get("theme"),
-        audio_mp3=song["mp3_path"] if with_mp3 else None,
-        audio_start=audio_start_for(song, plan["seed"]) if with_mp3 else 0.0,
-    )
+    photo = plan["photo"]
+    gen = None
+    # roz nayi AI image (Cloudflare FLUX, free). Kuch bhi galat ho to purani photo se reel banti hai.
+    if getattr(config, "AI_IMAGES", False) and \
+            random.Random(plan["seed"] ^ 0xA1).random() < float(getattr(config, "AI_IMAGES_SHARE", 1.0)):
+        try:
+            import imagegen
+            gen = imagegen.generate(plan["deity"], plan["seed"] % (2**31), os.path.join(BASE_DIR, "generated"), log=log)
+            if gen:
+                photo = gen
+                plan["ai_image"] = True
+        except Exception as e:  # noqa: BLE001
+            log(f"AI image nahi bani ({type(e).__name__}: {str(e)[:120]}) — purani photo use ho rahi hai")
+    theme = dict(god.get("theme") or {})
+    if not gen:
+        # purani photo (fallback): sirf saada dheema zoom — koi hawa/drift/parallax/light-leak nahi
+        theme.update({"live": False, "organic": False, "depth": False, "leak": 0})
+    else:
+        theme["live"] = True         # nayi AI image: sirf kapde+baal lehrate hain
+    show_text = bool(getattr(config, "SHOW_TEXT", True))
+    if gen and plan.get("keep_ai_image_to"):
+        try:
+            shutil.copyfile(gen, plan["keep_ai_image_to"])      # preview mein asli image bhi dikhe
+        except OSError:
+            pass
+    try:
+        return render_reel(
+            path, photo, plan["mantra"] if show_text else "", plan["bottom"] if show_text else "",
+            seconds=float(config.REEL_SECONDS), fps=config.REEL_FPS, seed=plan["seed"] % (2**31),
+            theme=theme,
+            audio_mp3=song["mp3_path"] if with_mp3 else None,
+            audio_start=audio_start_for(song, plan["seed"]) if with_mp3 else 0.0,
+        )
+    finally:
+        if gen and os.path.exists(gen):
+            try:
+                os.remove(gen)
+            except OSError:
+                pass
 
 
 def audio_start_for(song: dict, seed: int) -> float:
@@ -1362,9 +1395,23 @@ def cmd_preview(n: int) -> int:
         log("songs.json abhi khaali — demo gaano se preview bana raha hoon")
     os.makedirs(PREVIEW_DIR, exist_ok=True)
     sim = json.loads(json.dumps(st))
+    full_seconds = config.REEL_SECONDS
+    psec = float(getattr(config, "PREVIEW_SECONDS", 0) or 0)
+    if psec > 0:
+        config.REEL_SECONDS = min(psec, full_seconds)       # chhoti preview: jaldi bani, timeout nahi
+        log(f"preview chhoti ({config.REEL_SECONDS:.0f} sec) banegi — config.PREVIEW_SECONDS")
+    try:
+        _preview_loop(n, st, now, songs, sim)
+    finally:
+        config.REEL_SECONDS = full_seconds
+    return 0
+
+
+def _preview_loop(n: int, st: dict, now, songs: list, sim: dict) -> None:
     for i in range(n):
         key = f"preview-{now:%Y%m%d}-{i + 1}"
         plan = choose_content(sim, now, key, songs)
+        plan["keep_ai_image_to"] = os.path.join(PREVIEW_DIR, f"preview_{i + 1}_image.jpg")
         caption = make_caption(plan, sim)
         path = os.path.join(PREVIEW_DIR, f"preview_{i + 1}.mp4")
         has_mp3 = bool(plan["song"].get("mp3_path")) and not (library_on() and plan["song"].get("audio_id"))
@@ -1376,7 +1423,6 @@ def cmd_preview(n: int) -> int:
         mark_used(sim, plan)
         sim["captions"].append(caption.split("\n\n#")[0])
         log(f"preview {i + 1}: {info['mode']} | {plan['song']['title']} | {time.time() - t0:.0f}s -> {os.path.relpath(path, BASE_DIR)}")
-    return 0
 
 
 def cmd_check() -> int:

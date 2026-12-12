@@ -80,6 +80,12 @@ FESTIVALS = [
 # ---------------------------------------------------------------------
 NOTIFY_ON_ERROR = True
 NOTIFY_ON_SUCCESS = False     # 10-15 reels/din pe har baar message aayega — chaho to True karo
+
+# 🖼️ Roz nayi AI image (bhagwan ki) — Cloudflare Workers AI (free plan). Secrets: CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN
+AI_IMAGES = True              # False = sirf purani photos
+AI_IMAGES_SHARE = 1.0         # kitni reels mein AI image (1.0 = sab, 0.5 = aadhi). Image na bane to purani photo apne aap.
+SHOW_TEXT = False             # False = video par koi text nahi (mantra/line). True = pehle jaisa text
+PREVIEW_SECONDS = 8           # preview mein chhoti reels (jaldi bani, timeout nahi). 0 = poori length
 DAILY_SUMMARY_AT = "22:45"    # raat ko din ka hisaab (kitni post hui). "" = band
 
 # ---------------------------------------------------------------------
