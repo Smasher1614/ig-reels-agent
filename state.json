@@ -3011,6 +3011,18 @@
    "media_id": "18061405418804067",
    "permalink": "https://www.instagram.com/reel/Dg2V5vwzJ58/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-12#3",
+   "at": "2026-12-12T18:51:52+05:30",
+   "song": "Mandir Wali Subah",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-16.jpg",
+   "mantra": "ॐ महादेवाय नमः",
+   "audio": "mp3",
+   "media_id": "17959300392299923",
+   "permalink": "https://www.instagram.com/reel/Dg2ZhKSClEl/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3090,7 +3102,7 @@
   "song:Saanjh Ki Aarti": 196,
   "photo:photos/shiv/shiv-18.jpg": 221,
   "mantra:shiv:शिवोहम्": 251,
-  "bottom:आँखें बंद करें और बस सुनें": 242,
+  "bottom:आँखें बंद करें और बस सुनें": 252,
   "photo:photos/khatushyam/khatushyam-20.jpg": 19,
   "mantra:khatushyam:श्याम बाबा की जय": 226,
   "photo:photos/premanand/premanand-09.jpg": 20,
@@ -3103,7 +3115,7 @@
   "photo:photos/radha/radha-14.jpg": 189,
   "song:Om Uchharan": 242,
   "photo:photos/shiv/shiv-06.jpg": 234,
-  "mantra:shiv:ॐ महादेवाय नमः": 236,
+  "mantra:shiv:ॐ महादेवाय नमः": 252,
   "bottom:मन को शांति दे — अपनों को भेजें": 247,
   "song:Saawan Aaya": 251,
   "mantra:shiv:ॐ नमः शिवाय": 242,
@@ -3129,7 +3141,7 @@
   "song:Teri Yaad Mai Radhe": 233,
   "photo:photos/radha/radha-20.jpg": 239,
   "song:Shambu Ki Sawari": 234,
-  "photo:photos/shiv/shiv-16.jpg": 213,
+  "photo:photos/shiv/shiv-16.jpg": 252,
   "photo:photos/premanand/premanand-13.jpg": 37,
   "song:Badalo Mai Shambu": 236,
   "photo:photos/shiv/shiv-01.jpg": 178,
@@ -3165,7 +3177,7 @@
   "photo:photos/khatushyam/khatushyam-03.jpg": 219,
   "photo:photos/radha/radha-06.jpg": 207,
   "photo:photos/khatushyam/khatushyam-15.jpg": 246,
-  "song:Mandir Wali Subah": 208,
+  "song:Mandir Wali Subah": 252,
   "photo:photos/khatushyam/khatushyam-07.jpg": 86,
   "photo:photos/premanand/premanand-05.jpg": 90,
   "photo:photos/premanand/premanand-16.jpg": 103,
@@ -3185,9 +3197,8 @@
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 251,
+ "counter": 252,
  "captions": [
-  "मन को शांति देने वाला भजन 🎶 Radha Naam Kirtan\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nTeri Yaad Mai Radhe\nराधे राधे 🙏",
   "बम बम भोले 🔱\n🎵 Shambu Ki Sawari\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Jai Shambu\nजय भोलेनाथ 🙏",
@@ -3206,7 +3217,8 @@
   "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Ghar Jesa Lagta Hai\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Jhanda Uncha Rahe\nकमेंट में लिखें: हर हर महादेव",
   "आज शनिवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radha\nराधे राधे 🙏",
-  "शिव में ही शांति है 🌙\n🎵 Saawan Aaya\nकमेंट में लिखें: ॐ नमः शिवाय"
+  "शिव में ही शांति है 🌙\n🎵 Saawan Aaya\nकमेंट में लिखें: ॐ नमः शिवाय",
+  "शिव में ही शांति है 🌙\n🎵 Mandir Wali Subah\nकमेंट में लिखें: ॐ नमः शिवाय"
  ],
  "errors": [
   {
