@@ -3035,6 +3035,18 @@
    "media_id": "18113993171223422",
    "permalink": "https://www.instagram.com/reel/Dg3caZshpn9/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-13#1",
+   "at": "2026-12-13T05:34:58+05:30",
+   "song": "Radha Naam",
+   "deity": "radha",
+   "photo": "photos/radha/radha-14.jpg",
+   "mantra": "राधे राधे",
+   "audio": "mp3",
+   "media_id": "18652846213031377",
+   "permalink": "https://www.instagram.com/reel/Dg3jH6Uy4Ez/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3072,7 +3084,7 @@
   "song:Dil Se Tujhe Bulau Shyam Baba": 245,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 245,
-  "bottom:कमेंट में लिखें — {jaikara}": 248,
+  "bottom:कमेंट में लिखें — {jaikara}": 254,
   "song:Thodi Der Sanwariya": 227,
   "photo:photos/sanwariya/sanwariya-02.jpg": 248,
   "mantra:sanwariya:सांवरिया सेठ की जय": 238,
@@ -3109,7 +3121,7 @@
   "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 246,
   "song:Radhe Radhe Bol": 207,
   "photo:photos/radha/radha-08.jpg": 167,
-  "mantra:radha:राधे राधे": 233,
+  "mantra:radha:राधे राधे": 254,
   "song:Milne Aya Hu Sanwriya": 229,
   "song:Saanjh Ki Aarti": 196,
   "photo:photos/shiv/shiv-18.jpg": 221,
@@ -3124,7 +3136,7 @@
   "photo:photos/khatushyam/khatushyam-18.jpg": 162,
   "mantra:khatushyam:लखदातार की जय": 231,
   "song:Rom Rom Mai Radhe": 237,
-  "photo:photos/radha/radha-14.jpg": 189,
+  "photo:photos/radha/radha-14.jpg": 254,
   "song:Om Uchharan": 242,
   "photo:photos/shiv/shiv-06.jpg": 234,
   "mantra:shiv:ॐ महादेवाय नमः": 252,
@@ -3175,7 +3187,7 @@
   "photo:photos/khatushyam/khatushyam-11.jpg": 226,
   "song:Saavan Aa Gaya": 222,
   "photo:photos/shiv/shiv-04.jpg": 236,
-  "song:Radha Naam": 200,
+  "song:Radha Naam": 254,
   "photo:photos/radha/radha-09.jpg": 197,
   "photo:photos/premanand/premanand-02.jpg": 58,
   "photo:photos/radha/radha-11.jpg": 191,
@@ -3209,9 +3221,8 @@
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 253,
+ "counter": 254,
  "captions": [
-  "बम बम भोले 🔱\n🎵 Shambu Ki Sawari\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Jai Shambu\nजय भोलेनाथ 🙏",
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Badalo Mai Shambu",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRom Rom Mai Radhe\nराधे राधे 🙏",
@@ -3230,7 +3241,8 @@
   "आज शनिवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radha\nराधे राधे 🙏",
   "शिव में ही शांति है 🌙\n🎵 Saawan Aaya\nकमेंट में लिखें: ॐ नमः शिवाय",
   "शिव में ही शांति है 🌙\n🎵 Mandir Wali Subah\nकमेंट में लिखें: ॐ नमः शिवाय",
-  "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Sanwariya Muskura Dena\nअपनों के साथ ज़रूर शेयर करें 🙏"
+  "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Sanwariya Muskura Dena\nअपनों के साथ ज़रूर शेयर करें 🙏",
+  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha Naam\nअपनों के साथ ज़रूर शेयर करें 🙏"
  ],
  "errors": [
   {
