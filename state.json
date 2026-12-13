@@ -3071,6 +3071,18 @@
    "media_id": "18123969959324644",
    "permalink": "https://www.instagram.com/reel/Dg4-KVNAyP2/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-14#0",
+   "at": "2026-12-14T04:34:51+05:30",
+   "song": "Aao Radha Ko Pukare",
+   "deity": "radha",
+   "photo": "photos/radha/radha-08.jpg",
+   "mantra": "बरसाने वाली राधे",
+   "audio": "mp3",
+   "media_id": "18085284917750895",
+   "permalink": "https://www.instagram.com/reel/Dg6BCjPvQaM/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3108,7 +3120,7 @@
   "song:Dil Se Tujhe Bulau Shyam Baba": 245,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 245,
-  "bottom:कमेंट में लिखें — {jaikara}": 254,
+  "bottom:कमेंट में लिखें — {jaikara}": 257,
   "song:Thodi Der Sanwariya": 227,
   "photo:photos/sanwariya/sanwariya-02.jpg": 248,
   "mantra:sanwariya:सांवरिया सेठ की जय": 238,
@@ -3120,7 +3132,7 @@
   "mantra:premanand:जय जय श्री राधे": 216,
   "song:Radha Naam Tera": 239,
   "photo:photos/radha/radha-05.jpg": 255,
-  "mantra:radha:बरसाने वाली राधे": 239,
+  "mantra:radha:बरसाने वाली राधे": 257,
   "song:Sanwariya Mai Aa Gaya": 238,
   "photo:photos/sanwariya/sanwariya-06.jpg": 227,
   "mantra:sanwariya:मेरे सांवरिया": 248,
@@ -3144,7 +3156,7 @@
   "photo:photos/khatushyam/khatushyam-04.jpg": 168,
   "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 246,
   "song:Radhe Radhe Bol": 207,
-  "photo:photos/radha/radha-08.jpg": 167,
+  "photo:photos/radha/radha-08.jpg": 257,
   "mantra:radha:राधे राधे": 254,
   "song:Milne Aya Hu Sanwriya": 229,
   "song:Saanjh Ki Aarti": 196,
@@ -3193,7 +3205,7 @@
   "photo:photos/premanand/premanand-13.jpg": 37,
   "song:Badalo Mai Shambu": 236,
   "photo:photos/shiv/shiv-01.jpg": 178,
-  "song:Aao Radha Ko Pukare": 197,
+  "song:Aao Radha Ko Pukare": 257,
   "photo:photos/radha/radha-02.jpg": 200,
   "photo:photos/shiv/shiv-13.jpg": 224,
   "song:Radhe Radhe Gau Mai": 255,
@@ -3245,9 +3257,8 @@
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 256,
+ "counter": 257,
  "captions": [
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRom Rom Mai Radhe\nराधे राधे 🙏",
   "भक्ति में ही शक्ति है 🙏\n🎵 Sanwariya Mai Aa Gaya\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "राधे राधे 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Radha Naam Tera 🎵\nकमेंट में लिखें: राधे राधे",
   "राधा राधा 🙏\nपूज्य महाराज जी के चरणों में कोटि-कोटि प्रणाम 🌼\n🎵 Radha Naam Jap\nकमेंट में लिखें: राधा राधा",
@@ -3266,7 +3277,8 @@
   "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Sanwariya Muskura Dena\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha Naam\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "आज रविवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radhe Radhe Gau Mai\nराधे राधे 🙏",
-  "जय श्री सांवलिया सेठ 🙏\nरविवार की शुरुआत करें इस भजन के साथ — Tere Bharose Sanwariya 🎵\nकमेंट में लिखें: जय श्री सांवलिया सेठ"
+  "जय श्री सांवलिया सेठ 🙏\nरविवार की शुरुआत करें इस भजन के साथ — Tere Bharose Sanwariya 🎵\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
+  "भक्ति में ही शक्ति है 🙏\n🎵 Aao Radha Ko Pukare\nकमेंट में लिखें: राधे राधे"
  ],
  "errors": [
   {
