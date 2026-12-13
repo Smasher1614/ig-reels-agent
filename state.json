@@ -3047,6 +3047,18 @@
    "media_id": "18652846213031377",
    "permalink": "https://www.instagram.com/reel/Dg3jH6Uy4Ez/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-13#2",
+   "at": "2026-12-13T18:35:48+05:30",
+   "song": "Radhe Radhe Gau Mai",
+   "deity": "radha",
+   "photo": "photos/radha/radha-05.jpg",
+   "mantra": "राधे कृष्ण",
+   "audio": "mp3",
+   "media_id": "18024225170953792",
+   "permalink": "https://www.instagram.com/reel/Dg48fLMKdzN/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3072,10 +3084,10 @@
   "song:Radha Naam Jap": 240,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 206,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 250,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 255,
   "song:Radha": 250,
   "photo:photos/radha/radha-10.jpg": 210,
-  "mantra:radha:राधे कृष्ण": 237,
+  "mantra:radha:राधे कृष्ण": 255,
   "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 253,
   "song:Pahli Chai Shiv Ka Naam": 228,
   "photo:photos/shiv/shiv-12.jpg": 204,
@@ -3095,7 +3107,7 @@
   "photo:photos/premanand/premanand-11.jpg": 7,
   "mantra:premanand:जय जय श्री राधे": 216,
   "song:Radha Naam Tera": 239,
-  "photo:photos/radha/radha-05.jpg": 177,
+  "photo:photos/radha/radha-05.jpg": 255,
   "mantra:radha:बरसाने वाली राधे": 239,
   "song:Sanwariya Mai Aa Gaya": 238,
   "photo:photos/sanwariya/sanwariya-06.jpg": 227,
@@ -3172,7 +3184,7 @@
   "song:Aao Radha Ko Pukare": 197,
   "photo:photos/radha/radha-02.jpg": 200,
   "photo:photos/shiv/shiv-13.jpg": 224,
-  "song:Radhe Radhe Gau Mai": 210,
+  "song:Radhe Radhe Gau Mai": 255,
   "photo:photos/radha/radha-19.jpg": 237,
   "photo:photos/shiv/shiv-02.jpg": 208,
   "photo:photos/shiv/shiv-08.jpg": 249,
@@ -3221,9 +3233,8 @@
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 254,
+ "counter": 255,
  "captions": [
-  "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Jai Shambu\nजय भोलेनाथ 🙏",
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Badalo Mai Shambu",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRom Rom Mai Radhe\nराधे राधे 🙏",
   "भक्ति में ही शक्ति है 🙏\n🎵 Sanwariya Mai Aa Gaya\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
@@ -3242,7 +3253,8 @@
   "शिव में ही शांति है 🌙\n🎵 Saawan Aaya\nकमेंट में लिखें: ॐ नमः शिवाय",
   "शिव में ही शांति है 🌙\n🎵 Mandir Wali Subah\nकमेंट में लिखें: ॐ नमः शिवाय",
   "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Sanwariya Muskura Dena\nअपनों के साथ ज़रूर शेयर करें 🙏",
-  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha Naam\nअपनों के साथ ज़रूर शेयर करें 🙏"
+  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha Naam\nअपनों के साथ ज़रूर शेयर करें 🙏",
+  "आज रविवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radhe Radhe Gau Mai\nराधे राधे 🙏"
  ],
  "errors": [
   {
