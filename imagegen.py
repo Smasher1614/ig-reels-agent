@@ -45,77 +45,76 @@ WIND = [
     "billowing silk drapery and ribbons floating in the wind, long locks of hair flowing with the wind",
 ]
 COMPOSITION = (
-    "breathtaking vertical portrait composition, single divine figure centered, head and upper body fully inside the frame, "
-    "luminous soft atmospheric background of clouds and mist, loose flowing garments with clear open space around them, no clutter"
+    "breathtaking vertical chest-up portrait, single divine figure centered, head and shoulders fully inside the frame, "
+    "both arms and hands completely out of frame and not visible, "
+    "luminous soft atmospheric background of clouds and mist, loose flowing garments and long hair with clear open space around them, no clutter"
 )
-SAFETY = "respectful, divine, peaceful, no text, no letters, no watermark, no logo, anatomically correct hands and face, one figure only"
+SAFETY = "respectful, divine, peaceful, no text, no letters, no watermark, no logo, no hands, no fingers visible, symmetrical beautiful face, one figure only"
 
 PROMPTS = {
+    # NOTE: AI ke haath/ungliyan aksar galat aate hain => sabhi scenes "chest-up portrait" hain, haath frame ke bahar.
     "shiv": {
-        "who": "Lord Shiva, calm blue-grey skin, third eye on forehead, crescent moon in matted hair, serpent around neck, trident, rudraksha beads",
-        "scenes": ["meditating peacefully in lotus pose on a Himalayan peak above the clouds",
-                   "standing in serene stillness with folded hands, snow mountains far behind",
-                   "gracefully dancing the cosmic dance of Nataraja, one leg raised, arms spread",
-                   "sitting in deep meditation under a starry night sky with a glowing halo",
-                   "blessing with a raised palm, Ganga river flowing from his hair, soft mist"],
+        "who": "Lord Shiva, calm blue-grey skin, third eye on forehead, crescent moon in long matted hair, serpent resting around his neck, rudraksha beads",
+        "scenes": ["eyes gently closed in deep meditation, snow-capped Himalayan peaks and mist behind him",
+                   "serene face with a faint smile, the sacred river Ganga flowing from his matted hair",
+                   "glowing halo behind his head under a starry night sky",
+                   "gazing calmly into the golden dawn, long hair streaming in the wind"],
     },
     "hanuman": {
-        "who": "Lord Hanuman, golden-orange skin, devotional crown, gada mace, garland of flowers, strong gentle face full of devotion",
-        "scenes": ["dancing joyfully in mid-air with arms raised in devotion",
-                   "kneeling with folded hands in deep devotion, looking upward",
-                   "flying through the sky carrying a glowing mountain",
-                   "standing tall with the mace resting on his shoulder, a golden sun halo behind his head",
-                   "sitting in humble prayer with eyes closed, chanting Ram's name"],
+        "who": "Lord Hanuman, golden-orange skin, ornate devotional crown, flower garland, gentle strong face full of devotion",
+        "scenes": ["looking upward in devotion with a golden sun halo behind his head",
+                   "serene face with eyes softly closed, chanting Ram's name, saffron sky behind him",
+                   "gazing proudly into the distance above the clouds",
+                   "calm powerful presence against a pastel lavender and gold sky"],
     },
     "krishna": {
-        "who": "Lord Krishna, soft blue skin, peacock feather crown, bansuri flute, yellow pitambar dhoti, gentle smile, flower garland",
-        "scenes": ["playing the flute under a blossoming kadamba tree in Vrindavan",
-                   "standing in graceful tribhanga pose holding the flute, cows resting in the distance",
-                   "dancing on a moonlit riverbank with the flute, lotus flowers on the water",
-                   "sitting with a butter pot, playful loving smile, soft golden light",
-                   "blessing with a raised hand in a field of flowers at dawn"],
+        "who": "Lord Krishna, soft blue skin, peacock feather crown, flower garland, yellow silk garment, gentle mischievous smile",
+        "scenes": ["smiling softly under a blossoming kadamba tree in Vrindavan",
+                   "gazing dreamily with a moonlit river and lotus flowers behind him",
+                   "serene face in soft golden light, a peacock feather glowing in his crown",
+                   "calm loving expression against a pastel dawn sky"],
     },
     "radha": {
-        "who": "Goddess Radha, fair graceful beauty, lotus-pink lehenga and dupatta, gold ornaments, flowers in hair, gentle eyes",
-        "scenes": ["standing in a blossoming Vrindavan garden holding a lotus",
-                   "dancing gracefully with her long dupatta flying in the breeze",
-                   "sitting by a moonlit lotus pond with a soft glow",
-                   "walking on a flower path at dawn, long hair and veil flowing"],
+        "who": "Goddess Radha, fair graceful beauty, lotus-pink dupatta, gold ornaments, flowers in her hair, gentle eyes",
+        "scenes": ["in a blossoming Vrindavan garden, soft pink petals floating around her",
+                   "by a moonlit lotus pond with a gentle glow",
+                   "looking down shyly with a soft smile, golden light on her face",
+                   "walking on a flower path at dawn, veil and long hair flowing"],
     },
     "ram": {
-        "who": "Lord Rama, gentle blue-tinted skin, golden crown, bow and arrow, saffron and yellow dhoti, calm noble face, flower garland",
-        "scenes": ["standing nobly with bow in hand, golden sunrise over Ayodhya",
-                   "sitting peacefully in a serene forest ashram with a soft halo",
-                   "blessing with a raised palm, sacred glowing aura, soft clouds",
-                   "standing by a river at dawn with the bow lowered, calm and compassionate"],
+        "who": "Lord Rama, gentle blue-tinted skin, golden crown, flower garland, calm noble compassionate face, quiver visible over his shoulder",
+        "scenes": ["golden sunrise over Ayodhya behind him, serene noble expression",
+                   "peaceful forest ashram background with a soft glowing halo",
+                   "calm gaze with sacred glowing aura and soft clouds",
+                   "by a river at dawn, gentle and compassionate"],
     },
     "ganesh": {
-        "who": "Lord Ganesha, elephant head with gentle eyes, one tusk, red and golden dhoti, modak in hand, lotus flower, kind smile",
-        "scenes": ["sitting on a lotus throne, blessing with a raised hand, soft golden glow",
-                   "dancing joyfully with a plate of modak, flower petals floating around",
-                   "standing peacefully with folded hands, pastel sunrise sky",
-                   "sitting calmly under a flowering tree, a little mouse beside him"],
+        "who": "Lord Ganesha, elephant head with gentle kind eyes, one tusk, golden crown, red and golden cloth, lotus flowers beside him",
+        "scenes": ["soft golden glow behind him, kind smiling expression",
+                   "pastel sunrise sky, flower petals floating around him",
+                   "calm peaceful presence under a flowering tree",
+                   "glowing lotus petals drifting around his face in warm light"],
     },
     "durga": {
-        "who": "Goddess Durga, radiant divine mother, red and gold saree, many arms holding lotus, conch and trident, gold crown, gentle fearless face, a calm lion beside her",
-        "scenes": ["standing on a lotus with a calm lion, glowing golden halo",
-                   "blessing with a raised hand in a sky of rose and gold clouds",
-                   "sitting on a lotus throne surrounded by diyas and flower petals",
-                   "standing at dawn with her red saree flowing in the wind"],
+        "who": "Goddess Durga, radiant divine mother, red and gold saree, gold crown with jewels, gentle fearless face",
+        "scenes": ["glowing golden halo behind her head, calm powerful gaze",
+                   "sky of rose and gold clouds, red silk flowing in the wind",
+                   "surrounded by soft diya light and flower petals",
+                   "at dawn with her red saree and long hair flowing in the wind"],
     },
     "vishnu": {
-        "who": "Lord Vishnu, deep blue skin, four arms with conch, chakra, mace and lotus, golden crown, yellow dhoti, calm serene face",
-        "scenes": ["resting peacefully on the serpent Shesha in a calm cosmic ocean, lotus blooming",
-                   "standing on a lotus with a soft golden halo, pastel clouds",
-                   "sitting serenely on a lotus with all four hands in blessing posture",
-                   "standing at sunrise on a floating cloud, silk cloth flowing"],
+        "who": "Lord Vishnu, deep blue skin, golden crown, yellow silk cloth, lotus garland, calm serene face",
+        "scenes": ["resting under a gentle golden halo, pastel clouds behind him",
+                   "serene face with a calm cosmic ocean glowing behind him",
+                   "soft sunrise sky, lotus petals floating around",
+                   "calm presence on a floating cloud, silk cloth flowing"],
     },
     "lakshmi": {
-        "who": "Goddess Lakshmi, golden-pink glow, red and gold saree, lotus flowers, gold ornaments, serene gentle face, soft golden coins glowing",
-        "scenes": ["standing on a pink lotus with golden light pouring from her hands",
-                   "sitting on a lotus surrounded by soft elephants and floating petals",
-                   "blessing with a raised palm, her saree and dupatta flowing in the breeze",
-                   "standing in a calm pond of lotuses at dawn, warm golden mist"],
+        "who": "Goddess Lakshmi, golden-pink glow, red and gold saree, lotus flowers, gold ornaments, serene gentle face",
+        "scenes": ["surrounded by pink lotuses with golden light around her",
+                   "soft golden coins of light floating around, gentle smile",
+                   "her saree and dupatta flowing in the breeze, warm golden mist",
+                   "calm pond of lotuses at dawn behind her"],
     },
 }
 # in sab ke liye AI image kabhi nahi (zinda insaan / asli santon ki tasveer / khaas murti): purani photo hi chalegi
@@ -177,13 +176,53 @@ def _quality_ok(img: Image.Image) -> bool:
     return float(np.hypot(gx, gy).mean()) > 2.0          # kuch detail (edges) hona chahiye
 
 
-def generate(deity: str, seed: int, out_dir: str, log=print) -> str | None:
+def _vision_ok(img: Image.Image, model: str, log=print) -> bool:
+    """Claude se image check: galat/extra ungliyan, bigdi hui shakl, text/watermark, ek se zyada figure. Kuch bhi dikkat => False.
+    Claude call fail ho to image ko rok nahi dete (True)."""
+    key = os.environ.get("ANTHROPIC_API_KEY", "").strip()
+    if not key or not model:
+        return True
+    try:
+        im = img.copy()
+        im.thumbnail((896, 896))
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=82)
+        body = {
+            "model": model, "max_tokens": 200,
+            "messages": [{"role": "user", "content": [
+                {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
+                                             "data": base64.b64encode(buf.getvalue()).decode()}},
+                {"type": "text", "text": (
+                    "Quality-check this AI-generated devotional painting for a social media video. Reply ONLY JSON: "
+                    '{"hands_visible": true/false, "hand_defect": true/false, "face_defect": true/false, '
+                    '"text_or_watermark": true/false, "multiple_figures": true/false, "reason": "short"}. '
+                    "hand_defect = any visible hand with wrong finger count (not exactly 5), fused/extra/missing fingers or malformed hand. "
+                    "face_defect = badly distorted, melted or asymmetric face/eyes. If no hand is visible, hand_defect=false.")}]}],
+        }
+        r = requests.post("https://api.anthropic.com/v1/messages", json=body, timeout=45,
+                          headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+        if r.status_code != 200:
+            log(f"[imagegen] vision-check chala nahi (HTTP {r.status_code}) — image ko rok nahi raha")
+            return True
+        txt = "".join(b.get("text", "") for b in r.json().get("content", []) if b.get("type") == "text")
+        import json as _json
+        res = _json.loads(txt[txt.index("{"):txt.rindex("}") + 1])
+        bad = bool(res.get("hand_defect") or res.get("face_defect") or res.get("text_or_watermark") or res.get("multiple_figures"))
+        if bad:
+            log(f"[imagegen] vision-check ne reject kiya: {str(res.get('reason'))[:100]}")
+        return not bad
+    except Exception as e:      # noqa: BLE001
+        log(f"[imagegen] vision-check error ({str(e)[:80]}) — image ko rok nahi raha")
+        return True
+
+
+def generate(deity: str, seed: int, out_dir: str, log=print, qa_model: str | None = None) -> str | None:
     """Nayi image banao, out_dir mein JPEG save karo, path lautao. Kuch bhi galat ho to None."""
     prompt = build_prompt(deity, seed)
     if not prompt or not have_keys() or _QUOTA_HIT:
         return None
     os.makedirs(out_dir, exist_ok=True)
-    for attempt in range(2):
+    for attempt in range(3):
         s = (seed * 131 + attempt * 7919) % 2_000_000_000
         for (model, vertical) in ((MODEL_VERTICAL, True), (MODEL_SQUARE, False)):
             try:
@@ -193,6 +232,8 @@ def generate(deity: str, seed: int, out_dir: str, log=print) -> str | None:
                 if min(img.size) < 512 or not _quality_ok(img):
                     log(f"[imagegen] {model.split('/')[-1]} ki image quality-gate se reject (try {attempt + 1})")
                     continue
+                if qa_model and not _vision_ok(img, qa_model, log):
+                    break                      # doosre model se nahi, naya seed se dobara (agla attempt)
                 # 9:16 ho to 1080x1920 tak upscale (taaki reel mein soft na dikhe); square ho to jaisi hai waisi
                 if abs(img.width / img.height - 9 / 16) < 0.02:
                     img = img.resize((1080, 1920), Image.LANCZOS)

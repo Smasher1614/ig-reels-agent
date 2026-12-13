@@ -512,6 +512,9 @@ class Reel:
         self.grade_amt = float(theme.get("grade", 0.6))
         self.bloom_amt = float(theme.get("bloom", 0.28))
         self.organic = bool(theme.get("organic", True))
+        if theme.get("live", True) and _windfx is None:
+            print("[render] ⚠ windfx.py / opencv nahi mila — hawa wala motion BAND, purana halka motion chal raha hai "
+                  "(windfx.py aur requirements.txt repo mein upload karo)")
         want_live = bool(theme.get("live", True)) and _windfx is not None
         self.lw = None
         self.leak_amt = float(theme.get("leak", 0.10)) if self.organic else 0.0
@@ -549,7 +552,7 @@ class Reel:
                     try:
                         self.lw = _windfx.LiveWind(img, W, H, self.seconds, seed=seed,
                                                    strength=float(theme.get("wind", 1.0)),
-                                                   amp=float(theme.get("wind_amp", 0.016)))
+                                                   amp=float(theme.get("wind_amp", 0.034)))
                     except Exception as e:      # noqa: BLE001
                         print(f"[render] live wind fail ({type(e).__name__}: {str(e)[:120]}) — purana motion")
                         self.lw = None
@@ -571,7 +574,7 @@ class Reel:
                     try:
                         self.lw = _windfx.LiveWind(img, cw, ch, self.seconds, seed=seed,
                                                    strength=float(theme.get("wind", 1.0)),
-                                                   amp=float(theme.get("wind_amp", 0.016)))
+                                                   amp=float(theme.get("wind_amp", 0.034)))
                     except Exception as e:      # noqa: BLE001
                         print(f"[render] live wind fail ({type(e).__name__}: {str(e)[:120]}) — purana motion")
                         self.lw = None

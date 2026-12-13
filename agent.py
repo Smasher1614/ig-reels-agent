@@ -1011,7 +1011,8 @@ def render_for(plan: dict, path: str, with_mp3: bool) -> dict:
             random.Random(plan["seed"] ^ 0xA1).random() < float(getattr(config, "AI_IMAGES_SHARE", 1.0)):
         try:
             import imagegen
-            gen = imagegen.generate(plan["deity"], plan["seed"] % (2**31), os.path.join(BASE_DIR, "generated"), log=log)
+            gen = imagegen.generate(plan["deity"], plan["seed"] % (2**31), os.path.join(BASE_DIR, "generated"), log=log,
+                                    qa_model=config.CLAUDE_MODEL if getattr(config, "AI_IMAGE_QA", True) else None)
             if gen:
                 photo = gen
                 plan["ai_image"] = True
