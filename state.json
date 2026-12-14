@@ -3095,6 +3095,18 @@
    "media_id": "18096083219694127",
    "permalink": "https://www.instagram.com/reel/Dg6H-d_BxiO/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-14#2",
+   "at": "2026-12-14T18:19:52+05:30",
+   "song": "Thodi Der Sanwariya",
+   "deity": "sanwariya",
+   "photo": "photos/sanwariya/sanwariya-04.jpg",
+   "mantra": "सांवरिया सेठ की जय",
+   "audio": "mp3",
+   "media_id": "18030886574867583",
+   "permalink": "https://www.instagram.com/reel/Dg7fcDtqCBB/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3120,7 +3132,7 @@
   "song:Radha Naam Jap": 240,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 206,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 255,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 259,
   "song:Radha": 250,
   "photo:photos/radha/radha-10.jpg": 210,
   "mantra:radha:राधे कृष्ण": 255,
@@ -3133,9 +3145,9 @@
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 245,
   "bottom:कमेंट में लिखें — {jaikara}": 257,
-  "song:Thodi Der Sanwariya": 227,
+  "song:Thodi Der Sanwariya": 259,
   "photo:photos/sanwariya/sanwariya-02.jpg": 248,
-  "mantra:sanwariya:सांवरिया सेठ की जय": 238,
+  "mantra:sanwariya:सांवरिया सेठ की जय": 259,
   "song:Kon Aaya": 243,
   "photo:photos/shiv/shiv-05.jpg": 196,
   "mantra:shiv:हर हर महादेव": 249,
@@ -3156,7 +3168,7 @@
   "photo:photos/radha/radha-15.jpg": 198,
   "mantra:radha:श्री राधा रानी की जय": 244,
   "song:Sanwariya Muskura Dena": 253,
-  "photo:photos/sanwariya/sanwariya-04.jpg": 223,
+  "photo:photos/sanwariya/sanwariya-04.jpg": 259,
   "mantra:sanwariya:जय श्री कृष्ण": 253,
   "song:Radhe Tere Dar Se": 244,
   "photo:photos/radha/radha-17.jpg": 116,
@@ -3269,9 +3281,8 @@
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 258,
+ "counter": 259,
  "captions": [
-  "राधे राधे 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Radha Naam Tera 🎵\nकमेंट में लिखें: राधे राधे",
   "राधा राधा 🙏\nपूज्य महाराज जी के चरणों में कोटि-कोटि प्रणाम 🌼\n🎵 Radha Naam Jap\nकमेंट में लिखें: राधा राधा",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nMere Shyaam\nजय श्री श्याम 🙏",
   "शिव में ही शांति है 🌙\n🎵 Om Uchharan\nकमेंट में लिखें: ॐ नमः शिवाय",
@@ -3290,7 +3301,8 @@
   "आज रविवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radhe Radhe Gau Mai\nराधे राधे 🙏",
   "जय श्री सांवलिया सेठ 🙏\nरविवार की शुरुआत करें इस भजन के साथ — Tere Bharose Sanwariya 🎵\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "भक्ति में ही शक्ति है 🙏\n🎵 Aao Radha Ko Pukare\nकमेंट में लिखें: राधे राधे",
-  "बम बम भोले 🔱\n🎵 Kawad Chale\nपूरा भजन सुनें और अपनों को भेजें 🙏"
+  "बम बम भोले 🔱\n🎵 Kawad Chale\nपूरा भजन सुनें और अपनों को भेजें 🙏",
+  "जय श्री सांवलिया सेठ 🙏\nसोमवार की शुरुआत करें इस भजन के साथ — Thodi Der Sanwariya 🎵\nकमेंट में लिखें: जय श्री सांवलिया सेठ"
  ],
  "errors": [
   {
