@@ -3131,6 +3131,18 @@
    "media_id": "18476435986188014",
    "permalink": "https://www.instagram.com/reel/Dg8njkpIwtq/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-15#1",
+   "at": "2026-12-15T05:49:55+05:30",
+   "song": "Radha Naam Kirtan",
+   "deity": "radha",
+   "photo": "photos/radha/radha-11.jpg",
+   "mantra": "जय श्री राधे",
+   "audio": "mp3",
+   "media_id": "18117247349144767",
+   "permalink": "https://www.instagram.com/reel/Dg8ubdbhSGW/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3156,7 +3168,7 @@
   "song:Radha Naam Jap": 240,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 206,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 259,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 262,
   "song:Radha": 250,
   "photo:photos/radha/radha-10.jpg": 210,
   "mantra:radha:राधे कृष्ण": 255,
@@ -3196,7 +3208,7 @@
   "mantra:sanwariya:जय श्री कृष्ण": 253,
   "song:Radhe Tere Dar Se": 244,
   "photo:photos/radha/radha-17.jpg": 116,
-  "mantra:radha:जय श्री राधे": 250,
+  "mantra:radha:जय श्री राधे": 262,
   "song:Tere Bharose Sanwariya": 256,
   "photo:photos/sanwariya/sanwariya-03.jpg": 256,
   "mantra:sanwariya:जय श्री सांवलिया सेठ": 256,
@@ -3234,7 +3246,7 @@
   "song:Saavan Aaya Bhole Aaye": 169,
   "photo:photos/shiv/shiv-09.jpg": 222,
   "mantra:shiv:जय शिव शंकर": 235,
-  "song:Radha Naam Kirtan": 232,
+  "song:Radha Naam Kirtan": 262,
   "photo:photos/radha/radha-03.jpg": 250,
   "song:Kawad Chale": 258,
   "photo:photos/shiv/shiv-14.jpg": 243,
@@ -3274,7 +3286,7 @@
   "song:Radha Naam": 254,
   "photo:photos/radha/radha-09.jpg": 260,
   "photo:photos/premanand/premanand-02.jpg": 58,
-  "photo:photos/radha/radha-11.jpg": 191,
+  "photo:photos/radha/radha-11.jpg": 262,
   "photo:photos/khatushyam/khatushyam-02.jpg": 60,
   "photo:photos/khatushyam/khatushyam-06.jpg": 218,
   "photo:photos/radha/radha-18.jpg": 244,
@@ -3305,9 +3317,8 @@
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 261,
+ "counter": 262,
  "captions": [
-  "शिव में ही शांति है 🌙\n🎵 Om Uchharan\nकमेंट में लिखें: ॐ नमः शिवाय",
   "बम बम भोले 🔱\n🎵 Kon Aaya\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
@@ -3326,7 +3337,8 @@
   "बम बम भोले 🔱\n🎵 Kawad Chale\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "जय श्री सांवलिया सेठ 🙏\nसोमवार की शुरुआत करें इस भजन के साथ — Thodi Der Sanwariya 🎵\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Radhe Bol\nअपनों के साथ ज़रूर शेयर करें 🙏",
-  "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ"
+  "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
+  "राधे राधे 🙏\nमंगलवार की शुरुआत करें इस भजन के साथ — Radha Naam Kirtan 🎵\nकमेंट में लिखें: राधे राधे"
  ],
  "errors": [
   {
