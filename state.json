@@ -3167,6 +3167,18 @@
    "media_id": "18127723687981682",
    "permalink": "https://www.instagram.com/reel/Dg-HvYTBmj4/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-16#0",
+   "at": "2026-12-16T04:49:50+05:30",
+   "song": "Saavan Ka Rang",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-02.jpg",
+   "mantra": "जय भोलेनाथ",
+   "audio": "mp3",
+   "media_id": "18132942457883629",
+   "permalink": "https://www.instagram.com/reel/Dg_MWB6xesY/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3211,7 +3223,7 @@
   "song:Kon Aaya": 243,
   "photo:photos/shiv/shiv-05.jpg": 196,
   "mantra:shiv:हर हर महादेव": 249,
-  "bottom:भोले के भक्तों को भेजें": 258,
+  "bottom:भोले के भक्तों को भेजें": 265,
   "photo:photos/premanand/premanand-11.jpg": 7,
   "mantra:premanand:जय जय श्री राधे": 216,
   "song:Radha Naam Tera": 239,
@@ -3274,10 +3286,10 @@
   "photo:photos/radha/radha-03.jpg": 250,
   "song:Kawad Chale": 258,
   "photo:photos/shiv/shiv-14.jpg": 243,
-  "mantra:shiv:जय भोलेनाथ": 243,
+  "mantra:shiv:जय भोलेनाथ": 265,
   "song:Jhanda Uncha Rahe": 249,
   "photo:photos/shiv/shiv-07.jpg": 174,
-  "song:Saavan Ka Rang": 224,
+  "song:Saavan Ka Rang": 265,
   "photo:photos/shiv/shiv-17.jpg": 247,
   "photo:photos/sanwariya/sanwariya-01.jpg": 253,
   "song:Kafila Mahdev Ka": 230,
@@ -3294,7 +3306,7 @@
   "photo:photos/shiv/shiv-13.jpg": 224,
   "song:Radhe Radhe Gau Mai": 255,
   "photo:photos/radha/radha-19.jpg": 237,
-  "photo:photos/shiv/shiv-02.jpg": 208,
+  "photo:photos/shiv/shiv-02.jpg": 265,
   "photo:photos/shiv/shiv-08.jpg": 249,
   "photo:photos/radha/radha-16.jpg": 232,
   "song:Shambu Ka Naam": 171,
@@ -3341,9 +3353,8 @@
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 264,
+ "counter": 265,
  "captions": [
-  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "आज शुक्रवार है — खाटू श्याम जी को याद करें 🌼\n🎵 Mere Shyaam\nजय श्री श्याम 🙏",
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Badal Bole",
   "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Ghar Jesa Lagta Hai\nअपनों के साथ ज़रूर शेयर करें 🙏",
@@ -3362,7 +3373,8 @@
   "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "राधे राधे 🙏\nमंगलवार की शुरुआत करें इस भजन के साथ — Radha Naam Kirtan 🎵\nकमेंट में लिखें: राधे राधे",
   "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Saavan Aaya Bhole Aaye\nजय भोलेनाथ 🙏",
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nBas Radhe Radhe\nराधे राधे 🙏"
+  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nBas Radhe Radhe\nराधे राधे 🙏",
+  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Saavan Ka Rang\nकमेंट में लिखें: हर हर महादेव"
  ],
  "errors": [
   {
