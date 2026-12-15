@@ -3155,6 +3155,18 @@
    "media_id": "18402357427167336",
    "permalink": "https://www.instagram.com/reel/Dg-EIi8h3s1/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-15#3",
+   "at": "2026-12-15T18:50:27+05:30",
+   "song": "Bas Radhe Radhe",
+   "deity": "radha",
+   "photo": "photos/radha/radha-15.jpg",
+   "mantra": "राधे राधे",
+   "audio": "mp3",
+   "media_id": "18127723687981682",
+   "permalink": "https://www.instagram.com/reel/Dg-HvYTBmj4/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3184,7 +3196,7 @@
   "song:Radha": 250,
   "photo:photos/radha/radha-10.jpg": 210,
   "mantra:radha:राधे कृष्ण": 255,
-  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 260,
+  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 264,
   "song:Pahli Chai Shiv Ka Naam": 228,
   "photo:photos/shiv/shiv-12.jpg": 258,
   "mantra:shiv:शिव शम्भो": 247,
@@ -3212,8 +3224,8 @@
   "photo:photos/shiv/shiv-15.jpg": 235,
   "mantra:shiv:बम बम भोले": 258,
   "bottom:कमेंट में लिखें — हर हर महादेव": 263,
-  "song:Bas Radhe Radhe": 215,
-  "photo:photos/radha/radha-15.jpg": 198,
+  "song:Bas Radhe Radhe": 264,
+  "photo:photos/radha/radha-15.jpg": 264,
   "mantra:radha:श्री राधा रानी की जय": 260,
   "song:Sanwariya Muskura Dena": 253,
   "photo:photos/sanwariya/sanwariya-04.jpg": 259,
@@ -3229,7 +3241,7 @@
   "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 246,
   "song:Radhe Radhe Bol": 260,
   "photo:photos/radha/radha-08.jpg": 257,
-  "mantra:radha:राधे राधे": 254,
+  "mantra:radha:राधे राधे": 264,
   "song:Milne Aya Hu Sanwriya": 261,
   "song:Saanjh Ki Aarti": 196,
   "photo:photos/shiv/shiv-18.jpg": 221,
@@ -3329,9 +3341,8 @@
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 263,
+ "counter": 264,
  "captions": [
-  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "आज शुक्रवार है — खाटू श्याम जी को याद करें 🌼\n🎵 Mere Shyaam\nजय श्री श्याम 🙏",
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Badal Bole",
@@ -3350,7 +3361,8 @@
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Radhe Bol\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "राधे राधे 🙏\nमंगलवार की शुरुआत करें इस भजन के साथ — Radha Naam Kirtan 🎵\nकमेंट में लिखें: राधे राधे",
-  "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Saavan Aaya Bhole Aaye\nजय भोलेनाथ 🙏"
+  "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Saavan Aaya Bhole Aaye\nजय भोलेनाथ 🙏",
+  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nBas Radhe Radhe\nराधे राधे 🙏"
  ],
  "errors": [
   {
