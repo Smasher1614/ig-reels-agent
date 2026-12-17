@@ -3239,6 +3239,18 @@
    "media_id": "18141559375788032",
    "permalink": "https://www.instagram.com/reel/DhB2WiExXfp/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-17#2",
+   "at": "2026-12-17T18:20:25+05:30",
+   "song": "Saavan Aa Gaya",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-09.jpg",
+   "mantra": "हर हर महादेव",
+   "audio": "mp3",
+   "media_id": "18440942689151517",
+   "permalink": "https://www.instagram.com/reel/DhDN59vu00L/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3282,7 +3294,7 @@
   "mantra:sanwariya:सांवरिया सेठ की जय": 269,
   "song:Kon Aaya": 243,
   "photo:photos/shiv/shiv-05.jpg": 196,
-  "mantra:shiv:हर हर महादेव": 249,
+  "mantra:shiv:हर हर महादेव": 271,
   "bottom:भोले के भक्तों को भेजें": 265,
   "photo:photos/premanand/premanand-11.jpg": 7,
   "mantra:premanand:जय जय श्री राधे": 216,
@@ -3295,7 +3307,7 @@
   "song:Jai Shambu": 235,
   "photo:photos/shiv/shiv-15.jpg": 235,
   "mantra:shiv:बम बम भोले": 258,
-  "bottom:कमेंट में लिखें — हर हर महादेव": 263,
+  "bottom:कमेंट में लिखें — हर हर महादेव": 271,
   "song:Bas Radhe Radhe": 264,
   "photo:photos/radha/radha-15.jpg": 264,
   "mantra:radha:श्री राधा रानी की जय": 260,
@@ -3340,7 +3352,7 @@
   "song:Badal Bole": 247,
   "photo:photos/shiv/shiv-10.jpg": 251,
   "song:Saavan Aaya Bhole Aaye": 263,
-  "photo:photos/shiv/shiv-09.jpg": 222,
+  "photo:photos/shiv/shiv-09.jpg": 271,
   "mantra:shiv:जय शिव शंकर": 263,
   "song:Radha Naam Kirtan": 262,
   "photo:photos/radha/radha-03.jpg": 250,
@@ -3377,7 +3389,7 @@
   "photo:photos/khatushyam/khatushyam-09.jpg": 172,
   "photo:photos/shiv/shiv-03.jpg": 230,
   "photo:photos/khatushyam/khatushyam-11.jpg": 226,
-  "song:Saavan Aa Gaya": 222,
+  "song:Saavan Aa Gaya": 271,
   "photo:photos/shiv/shiv-04.jpg": 236,
   "song:Radha Naam": 254,
   "photo:photos/radha/radha-09.jpg": 260,
@@ -3413,9 +3425,8 @@
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240
  },
- "counter": 270,
+ "counter": 271,
  "captions": [
-  "शिव में ही शांति है 🌙\n🎵 Saawan Aaya\nकमेंट में लिखें: ॐ नमः शिवाय",
   "शिव में ही शांति है 🌙\n🎵 Mandir Wali Subah\nकमेंट में लिखें: ॐ नमः शिवाय",
   "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Sanwariya Muskura Dena\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha Naam\nअपनों के साथ ज़रूर शेयर करें 🙏",
@@ -3434,7 +3445,8 @@
   "मन को शांति देने वाला भजन 🎶 Ghar Jesa Lagta Hai\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "राधे राधे 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Teri Yaad Mai Radhe 🎵\nकमेंट में लिखें: राधे राधे",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nSanwariya Muskura Dena\nजय श्री सांवलिया सेठ 🙏",
-  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏"
+  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏",
+  "आज गुरुवार — भोलेनाथ के नाम 🔱\n🎵 Saavan Aa Gaya\nजय भोलेनाथ 🙏"
  ],
  "errors": [
   {
