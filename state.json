@@ -3251,6 +3251,18 @@
    "media_id": "18440942689151517",
    "permalink": "https://www.instagram.com/reel/DhDN59vu00L/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-17#3",
+   "at": "2026-12-17T18:49:54+05:30",
+   "song": "Radha Naam Jap",
+   "deity": "premanand",
+   "photo": "photos/premanand/premanand-06.jpg",
+   "mantra": "राधा नाम जप",
+   "audio": "mp3",
+   "media_id": "18126166916287991",
+   "permalink": "https://www.instagram.com/reel/DhDRR60JK4W/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3273,14 +3285,14 @@
   "2026-10-13#3": 2
  },
  "last_used": {
-  "song:Radha Naam Jap": 240,
+  "song:Radha Naam Jap": 272,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 206,
   "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 270,
   "song:Radha": 250,
   "photo:photos/radha/radha-10.jpg": 210,
   "mantra:radha:राधे कृष्ण": 268,
-  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 268,
+  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 272,
   "song:Pahli Chai Shiv Ka Naam": 228,
   "photo:photos/shiv/shiv-12.jpg": 258,
   "mantra:shiv:शिव शम्भो": 247,
@@ -3348,7 +3360,7 @@
   "song:Saawan Aaya": 251,
   "mantra:shiv:ॐ नमः शिवाय": 242,
   "photo:photos/premanand/premanand-08.jpg": 26,
-  "mantra:premanand:राधा नाम जप": 170,
+  "mantra:premanand:राधा नाम जप": 272,
   "song:Badal Bole": 247,
   "photo:photos/shiv/shiv-10.jpg": 251,
   "song:Saavan Aaya Bhole Aaye": 263,
@@ -3423,11 +3435,11 @@
   "photo:photos/khatushyam/khatushyam-08.jpg": 214,
   "photo:photos/premanand/premanand-17.jpg": 216,
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
-  "photo:photos/premanand/premanand-07.jpg": 240
+  "photo:photos/premanand/premanand-07.jpg": 240,
+  "photo:photos/premanand/premanand-06.jpg": 272
  },
- "counter": 271,
+ "counter": 272,
  "captions": [
-  "शिव में ही शांति है 🌙\n🎵 Mandir Wali Subah\nकमेंट में लिखें: ॐ नमः शिवाय",
   "श्री सांवलिया सेठ का नाम लो, सब काम बनेंगे ✨\n🎵 Sanwariya Muskura Dena\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha Naam\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "आज रविवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radhe Radhe Gau Mai\nराधे राधे 🙏",
@@ -3446,7 +3458,8 @@
   "राधे राधे 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Teri Yaad Mai Radhe 🎵\nकमेंट में लिखें: राधे राधे",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nSanwariya Muskura Dena\nजय श्री सांवलिया सेठ 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏",
-  "आज गुरुवार — भोलेनाथ के नाम 🔱\n🎵 Saavan Aa Gaya\nजय भोलेनाथ 🙏"
+  "आज गुरुवार — भोलेनाथ के नाम 🔱\n🎵 Saavan Aa Gaya\nजय भोलेनाथ 🙏",
+  "आज गुरुवार है — राधा नाम जप से दिन की शुरुआत करें 🌸\n🎵 Radha Naam Jap\nअपनों को भेजें 🙏"
  ],
  "errors": [
   {
