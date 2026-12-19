@@ -3323,6 +3323,18 @@
    "media_id": "17959529868036260",
    "permalink": "https://www.instagram.com/reel/DhG5AitRLss/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-19#1",
+   "at": "2026-12-19T05:35:12+05:30",
+   "song": "Pahli Chai Shiv Ka Naam",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-05.jpg",
+   "mantra": "ॐ नमः शिवाय",
+   "audio": "mp3",
+   "media_id": "18111657035254970",
+   "permalink": "https://www.instagram.com/reel/DhG_60AxrwG/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3353,7 +3365,7 @@
   "photo:photos/radha/radha-10.jpg": 210,
   "mantra:radha:राधे कृष्ण": 268,
   "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 275,
-  "song:Pahli Chai Shiv Ka Naam": 228,
+  "song:Pahli Chai Shiv Ka Naam": 278,
   "photo:photos/shiv/shiv-12.jpg": 258,
   "mantra:shiv:शिव शम्भो": 247,
   "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 251,
@@ -3365,7 +3377,7 @@
   "photo:photos/sanwariya/sanwariya-02.jpg": 269,
   "mantra:sanwariya:सांवरिया सेठ की जय": 269,
   "song:Kon Aaya": 243,
-  "photo:photos/shiv/shiv-05.jpg": 196,
+  "photo:photos/shiv/shiv-05.jpg": 278,
   "mantra:shiv:हर हर महादेव": 271,
   "bottom:भोले के भक्तों को भेजें": 276,
   "photo:photos/premanand/premanand-11.jpg": 7,
@@ -3416,9 +3428,9 @@
   "song:Om Uchharan": 242,
   "photo:photos/shiv/shiv-06.jpg": 234,
   "mantra:shiv:ॐ महादेवाय नमः": 252,
-  "bottom:मन को शांति दे — अपनों को भेजें": 247,
+  "bottom:मन को शांति दे — अपनों को भेजें": 278,
   "song:Saawan Aaya": 251,
-  "mantra:shiv:ॐ नमः शिवाय": 242,
+  "mantra:shiv:ॐ नमः शिवाय": 278,
   "photo:photos/premanand/premanand-08.jpg": 26,
   "mantra:premanand:राधा नाम जप": 272,
   "song:Badal Bole": 247,
@@ -3498,9 +3510,8 @@
   "photo:photos/premanand/premanand-07.jpg": 240,
   "photo:photos/premanand/premanand-06.jpg": 272
  },
- "counter": 277,
+ "counter": 278,
  "captions": [
-  "बम बम भोले 🔱\n🎵 Kawad Chale\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "जय श्री सांवलिया सेठ 🙏\nसोमवार की शुरुआत करें इस भजन के साथ — Thodi Der Sanwariya 🎵\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Radhe Bol\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
@@ -3519,7 +3530,8 @@
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRadha Naam Tera\nराधे राधे 🙏",
   "भक्ति में ही शक्ति है 🙏\n🎵 Mere Shyaam\nकमेंट में लिखें: जय श्री श्याम",
   "आज शुक्रवार — भोलेनाथ के नाम 🔱\n🎵 Kafila Mahdev Ka\nजय भोलेनाथ 🙏",
-  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha Naam\nअपनों के साथ ज़रूर शेयर करें 🙏"
+  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha Naam\nअपनों के साथ ज़रूर शेयर करें 🙏",
+  "आज शनिवार — कुछ पल महादेव के साथ 🕉️\n🎵 Pahli Chai Shiv Ka Naam\nमन शांत हो तो अपनों को भी भेजें 🙏"
  ],
  "errors": [
   {
