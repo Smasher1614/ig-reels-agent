@@ -3347,6 +3347,18 @@
    "media_id": "17879880201639418",
    "permalink": "https://www.instagram.com/reel/DhIXbfrBuLf/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-19#3",
+   "at": "2026-12-19T18:50:24+05:30",
+   "song": "Saanjh Ki Aarti",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-07.jpg",
+   "mantra": "शिव शम्भो",
+   "audio": "mp3",
+   "media_id": "18088678223336627",
+   "permalink": "https://www.instagram.com/reel/DhIa61lBn6A/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3379,8 +3391,8 @@
   "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 275,
   "song:Pahli Chai Shiv Ka Naam": 278,
   "photo:photos/shiv/shiv-12.jpg": 258,
-  "mantra:shiv:शिव शम्भो": 247,
-  "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 251,
+  "mantra:shiv:शिव शम्भो": 280,
+  "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 280,
   "song:Dil Se Tujhe Bulau Shyam Baba": 273,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 245,
@@ -3423,7 +3435,7 @@
   "photo:photos/radha/radha-08.jpg": 257,
   "mantra:radha:राधे राधे": 279,
   "song:Milne Aya Hu Sanwriya": 261,
-  "song:Saanjh Ki Aarti": 196,
+  "song:Saanjh Ki Aarti": 280,
   "photo:photos/shiv/shiv-18.jpg": 276,
   "mantra:shiv:शिवोहम्": 251,
   "bottom:आँखें बंद करें और बस सुनें": 252,
@@ -3456,7 +3468,7 @@
   "photo:photos/shiv/shiv-14.jpg": 243,
   "mantra:shiv:जय भोलेनाथ": 265,
   "song:Jhanda Uncha Rahe": 249,
-  "photo:photos/shiv/shiv-07.jpg": 174,
+  "photo:photos/shiv/shiv-07.jpg": 280,
   "song:Saavan Ka Rang": 265,
   "photo:photos/shiv/shiv-17.jpg": 247,
   "photo:photos/sanwariya/sanwariya-01.jpg": 253,
@@ -3522,9 +3534,8 @@
   "photo:photos/premanand/premanand-07.jpg": 240,
   "photo:photos/premanand/premanand-06.jpg": 272
  },
- "counter": 279,
+ "counter": 280,
  "captions": [
-  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Radhe Bol\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "राधे राधे 🙏\nमंगलवार की शुरुआत करें इस भजन के साथ — Radha Naam Kirtan 🎵\nकमेंट में लिखें: राधे राधे",
   "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Saavan Aaya Bhole Aaye\nजय भोलेनाथ 🙏",
@@ -3543,7 +3554,8 @@
   "आज शुक्रवार — भोलेनाथ के नाम 🔱\n🎵 Kafila Mahdev Ka\nजय भोलेनाथ 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha Naam\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "आज शनिवार — कुछ पल महादेव के साथ 🕉️\n🎵 Pahli Chai Shiv Ka Naam\nमन शांत हो तो अपनों को भी भेजें 🙏",
-  "राधे राधे 🙏\nशनिवार की शुरुआत करें इस भजन के साथ — Rom Rom Mai Radhe 🎵\nकमेंट में लिखें: राधे राधे"
+  "राधे राधे 🙏\nशनिवार की शुरुआत करें इस भजन के साथ — Rom Rom Mai Radhe 🎵\nकमेंट में लिखें: राधे राधे",
+  "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Saanjh Ki Aarti"
  ],
  "errors": [
   {
