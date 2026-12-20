@@ -3395,6 +3395,18 @@
    "media_id": "18492685702114469",
    "permalink": "https://www.instagram.com/reel/DhK8W-YhBHg/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-20#3",
+   "at": "2026-12-20T18:48:43+05:30",
+   "song": "Shambu Ki Sawari",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-04.jpg",
+   "mantra": "जय शिव शंकर",
+   "audio": "mp3",
+   "media_id": "18082134167438136",
+   "permalink": "https://www.instagram.com/reel/DhK_hzIgl5G/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3451,7 +3463,7 @@
   "song:Jai Shambu": 235,
   "photo:photos/shiv/shiv-15.jpg": 235,
   "mantra:shiv:बम बम भोले": 276,
-  "bottom:कमेंट में लिखें — हर हर महादेव": 271,
+  "bottom:कमेंट में लिखें — हर हर महादेव": 284,
   "song:Bas Radhe Radhe": 264,
   "photo:photos/radha/radha-15.jpg": 264,
   "mantra:radha:श्री राधा रानी की जय": 283,
@@ -3497,7 +3509,7 @@
   "photo:photos/shiv/shiv-10.jpg": 251,
   "song:Saavan Aaya Bhole Aaye": 263,
   "photo:photos/shiv/shiv-09.jpg": 271,
-  "mantra:shiv:जय शिव शंकर": 263,
+  "mantra:shiv:जय शिव शंकर": 284,
   "song:Radha Naam Kirtan": 262,
   "photo:photos/radha/radha-03.jpg": 250,
   "song:Kawad Chale": 258,
@@ -3512,7 +3524,7 @@
   "photo:photos/shiv/shiv-11.jpg": 228,
   "song:Teri Yaad Mai Radhe": 268,
   "photo:photos/radha/radha-20.jpg": 239,
-  "song:Shambu Ki Sawari": 234,
+  "song:Shambu Ki Sawari": 284,
   "photo:photos/shiv/shiv-16.jpg": 252,
   "photo:photos/premanand/premanand-13.jpg": 37,
   "song:Badalo Mai Shambu": 236,
@@ -3534,7 +3546,7 @@
   "photo:photos/shiv/shiv-03.jpg": 230,
   "photo:photos/khatushyam/khatushyam-11.jpg": 226,
   "song:Saavan Aa Gaya": 271,
-  "photo:photos/shiv/shiv-04.jpg": 236,
+  "photo:photos/shiv/shiv-04.jpg": 284,
   "song:Radha Naam": 277,
   "photo:photos/radha/radha-09.jpg": 260,
   "photo:photos/premanand/premanand-02.jpg": 58,
@@ -3570,9 +3582,8 @@
   "photo:photos/premanand/premanand-07.jpg": 240,
   "photo:photos/premanand/premanand-06.jpg": 272
  },
- "counter": 283,
+ "counter": 284,
  "captions": [
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nBas Radhe Radhe\nराधे राधे 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Saavan Ka Rang\nकमेंट में लिखें: हर हर महादेव",
   "मन को शांति देने वाला भजन 🎶 Sanwariya Mai Aa Gaya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "मन को शांति देने वाला भजन 🎶 Ghar Jesa Lagta Hai\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
@@ -3591,7 +3602,8 @@
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Saanjh Ki Aarti",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nAao Radha Ko Pukare\nराधे राधे 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Radhe Bol\nअपनों के साथ ज़रूर शेयर करें 🙏",
-  "राधे राधे 🙏\nरविवार की शुरुआत करें इस भजन के साथ — Radha 🎵\nकमेंट में लिखें: राधे राधे"
+  "राधे राधे 🙏\nरविवार की शुरुआत करें इस भजन के साथ — Radha 🎵\nकमेंट में लिखें: राधे राधे",
+  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Shambu Ki Sawari\nकमेंट में लिखें: हर हर महादेव"
  ],
  "errors": [
   {
