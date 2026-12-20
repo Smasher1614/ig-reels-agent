@@ -3383,6 +3383,18 @@
    "media_id": "18338081998263085",
    "permalink": "https://www.instagram.com/reel/DhJkytfBhyX/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-20#2",
+   "at": "2026-12-20T18:21:04+05:30",
+   "song": "Radha",
+   "deity": "radha",
+   "photo": "photos/radha/radha-04.jpg",
+   "mantra": "श्री राधा रानी की जय",
+   "audio": "mp3",
+   "media_id": "18492685702114469",
+   "permalink": "https://www.instagram.com/reel/DhK8W-YhBHg/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3408,8 +3420,8 @@
   "song:Radha Naam Jap": 272,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 206,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 279,
-  "song:Radha": 250,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 283,
+  "song:Radha": 283,
   "photo:photos/radha/radha-10.jpg": 279,
   "mantra:radha:राधे कृष्ण": 281,
   "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 281,
@@ -3442,7 +3454,7 @@
   "bottom:कमेंट में लिखें — हर हर महादेव": 271,
   "song:Bas Radhe Radhe": 264,
   "photo:photos/radha/radha-15.jpg": 264,
-  "mantra:radha:श्री राधा रानी की जय": 274,
+  "mantra:radha:श्री राधा रानी की जय": 283,
   "song:Sanwariya Muskura Dena": 269,
   "photo:photos/sanwariya/sanwariya-04.jpg": 259,
   "mantra:sanwariya:जय श्री कृष्ण": 266,
@@ -3532,7 +3544,7 @@
   "photo:photos/radha/radha-18.jpg": 244,
   "photo:photos/radha/radha-12.jpg": 274,
   "photo:photos/radha/radha-13.jpg": 282,
-  "photo:photos/radha/radha-04.jpg": 233,
+  "photo:photos/radha/radha-04.jpg": 283,
   "photo:photos/premanand/premanand-12.jpg": 77,
   "photo:photos/khatushyam/khatushyam-03.jpg": 219,
   "photo:photos/radha/radha-06.jpg": 270,
@@ -3558,9 +3570,8 @@
   "photo:photos/premanand/premanand-07.jpg": 240,
   "photo:photos/premanand/premanand-06.jpg": 272
  },
- "counter": 282,
+ "counter": 283,
  "captions": [
-  "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Saavan Aaya Bhole Aaye\nजय भोलेनाथ 🙏",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nBas Radhe Radhe\nराधे राधे 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Saavan Ka Rang\nकमेंट में लिखें: हर हर महादेव",
   "मन को शांति देने वाला भजन 🎶 Sanwariya Mai Aa Gaya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
@@ -3579,7 +3590,8 @@
   "राधे राधे 🙏\nशनिवार की शुरुआत करें इस भजन के साथ — Rom Rom Mai Radhe 🎵\nकमेंट में लिखें: राधे राधे",
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Saanjh Ki Aarti",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nAao Radha Ko Pukare\nराधे राधे 🙏",
-  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Radhe Bol\nअपनों के साथ ज़रूर शेयर करें 🙏"
+  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Radhe Bol\nअपनों के साथ ज़रूर शेयर करें 🙏",
+  "राधे राधे 🙏\nरविवार की शुरुआत करें इस भजन के साथ — Radha 🎵\nकमेंट में लिखें: राधे राधे"
  ],
  "errors": [
   {
