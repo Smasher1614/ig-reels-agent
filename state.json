@@ -3455,6 +3455,18 @@
    "media_id": "18108819290670356",
    "permalink": "https://www.instagram.com/reel/DhNkbYxK9Gm/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-22#0",
+   "at": "2026-12-22T04:49:59+05:30",
+   "song": "Dil Se Tujhe Bulau Shyam Baba",
+   "deity": "khatushyam",
+   "photo": "photos/khatushyam/khatushyam-19.jpg",
+   "mantra": "जय श्री श्याम",
+   "audio": "mp3",
+   "media_id": "18114867572461318",
+   "permalink": "https://www.instagram.com/reel/DhOpIX-BKJq/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3480,7 +3492,7 @@
   "song:Radha Naam Jap": 287,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 287,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 283,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 289,
   "song:Radha": 283,
   "photo:photos/radha/radha-10.jpg": 279,
   "mantra:radha:राधे कृष्ण": 281,
@@ -3489,7 +3501,7 @@
   "photo:photos/shiv/shiv-12.jpg": 258,
   "mantra:shiv:शिव शम्भो": 280,
   "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 280,
-  "song:Dil Se Tujhe Bulau Shyam Baba": 273,
+  "song:Dil Se Tujhe Bulau Shyam Baba": 289,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 245,
   "bottom:कमेंट में लिखें — {jaikara}": 287,
@@ -3588,7 +3600,7 @@
   "song:Shambu Ka Naam": 285,
   "photo:photos/radha/radha-07.jpg": 268,
   "photo:photos/khatushyam/khatushyam-01.jpg": 202,
-  "mantra:khatushyam:जय श्री श्याम": 241,
+  "mantra:khatushyam:जय श्री श्याम": 289,
   "photo:photos/sanwariya/sanwariya-07.jpg": 261,
   "photo:photos/khatushyam/khatushyam-09.jpg": 172,
   "photo:photos/shiv/shiv-03.jpg": 230,
@@ -3613,7 +3625,7 @@
   "photo:photos/khatushyam/khatushyam-07.jpg": 86,
   "photo:photos/premanand/premanand-05.jpg": 90,
   "photo:photos/premanand/premanand-16.jpg": 103,
-  "photo:photos/khatushyam/khatushyam-19.jpg": 105,
+  "photo:photos/khatushyam/khatushyam-19.jpg": 289,
   "photo:photos/khatushyam/khatushyam-14.jpg": 245,
   "photo:photos/premanand/premanand-04.jpg": 110,
   "photo:photos/khatushyam/khatushyam-05.jpg": 125,
@@ -3630,9 +3642,8 @@
   "photo:photos/premanand/premanand-07.jpg": 240,
   "photo:photos/premanand/premanand-06.jpg": 272
  },
- "counter": 288,
+ "counter": 289,
  "captions": [
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nSanwariya Muskura Dena\nजय श्री सांवलिया सेठ 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "आज गुरुवार — भोलेनाथ के नाम 🔱\n🎵 Saavan Aa Gaya\nजय भोलेनाथ 🙏",
   "आज गुरुवार है — राधा नाम जप से दिन की शुरुआत करें 🌸\n🎵 Radha Naam Jap\nअपनों को भेजें 🙏",
@@ -3651,7 +3662,8 @@
   "शिव में ही शांति है 🌙\n🎵 Shambu Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nThodi Der Sanwariya\nजय श्री सांवलिया सेठ 🙏",
   "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
-  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Jai Shambu\nकमेंट में लिखें: हर हर महादेव"
+  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Jai Shambu\nकमेंट में लिखें: हर हर महादेव",
+  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏"
  ],
  "errors": [
   {
