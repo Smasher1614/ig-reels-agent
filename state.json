@@ -3419,6 +3419,18 @@
    "media_id": "18029699114938263",
    "permalink": "https://www.instagram.com/reel/DhMEStMAROJ/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-21#1",
+   "at": "2026-12-21T05:35:16+05:30",
+   "song": "Thodi Der Sanwariya",
+   "deity": "sanwariya",
+   "photo": "photos/sanwariya/sanwariya-06.jpg",
+   "mantra": "मेरे सांवरिया",
+   "audio": "mp3",
+   "media_id": "18019941815758402",
+   "permalink": "https://www.instagram.com/reel/DhMJgNVh9eP/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3448,7 +3460,7 @@
   "song:Radha": 283,
   "photo:photos/radha/radha-10.jpg": 279,
   "mantra:radha:राधे कृष्ण": 281,
-  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 281,
+  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 286,
   "song:Pahli Chai Shiv Ka Naam": 278,
   "photo:photos/shiv/shiv-12.jpg": 258,
   "mantra:shiv:शिव शम्भो": 280,
@@ -3457,7 +3469,7 @@
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 245,
   "bottom:कमेंट में लिखें — {jaikara}": 282,
-  "song:Thodi Der Sanwariya": 259,
+  "song:Thodi Der Sanwariya": 286,
   "photo:photos/sanwariya/sanwariya-02.jpg": 269,
   "mantra:sanwariya:सांवरिया सेठ की जय": 269,
   "song:Kon Aaya": 243,
@@ -3470,8 +3482,8 @@
   "photo:photos/radha/radha-05.jpg": 255,
   "mantra:radha:बरसाने वाली राधे": 282,
   "song:Sanwariya Mai Aa Gaya": 266,
-  "photo:photos/sanwariya/sanwariya-06.jpg": 227,
-  "mantra:sanwariya:मेरे सांवरिया": 261,
+  "photo:photos/sanwariya/sanwariya-06.jpg": 286,
+  "mantra:sanwariya:मेरे सांवरिया": 286,
   "song:Jai Shambu": 235,
   "photo:photos/shiv/shiv-15.jpg": 235,
   "mantra:shiv:बम बम भोले": 276,
@@ -3594,9 +3606,8 @@
   "photo:photos/premanand/premanand-07.jpg": 240,
   "photo:photos/premanand/premanand-06.jpg": 272
  },
- "counter": 285,
+ "counter": 286,
  "captions": [
-  "मन को शांति देने वाला भजन 🎶 Sanwariya Mai Aa Gaya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "मन को शांति देने वाला भजन 🎶 Ghar Jesa Lagta Hai\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "राधे राधे 🙏\nबुधवार की शुरुआत करें इस भजन के साथ — Teri Yaad Mai Radhe 🎵\nकमेंट में लिखें: राधे राधे",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nSanwariya Muskura Dena\nजय श्री सांवलिया सेठ 🙏",
@@ -3615,7 +3626,8 @@
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Radhe Bol\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "राधे राधे 🙏\nरविवार की शुरुआत करें इस भजन के साथ — Radha 🎵\nकमेंट में लिखें: राधे राधे",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Shambu Ki Sawari\nकमेंट में लिखें: हर हर महादेव",
-  "शिव में ही शांति है 🌙\n🎵 Shambu Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय"
+  "शिव में ही शांति है 🌙\n🎵 Shambu Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय",
+  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nThodi Der Sanwariya\nजय श्री सांवलिया सेठ 🙏"
  ],
  "errors": [
   {
