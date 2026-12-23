@@ -3515,6 +3515,18 @@
    "media_id": "18393867727237534",
    "permalink": "https://www.instagram.com/reel/DhRMRVvIH5I/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-23#1",
+   "at": "2026-12-23T05:35:22+05:30",
+   "song": "Radha Naam Jap",
+   "deity": "premanand",
+   "photo": "photos/premanand/premanand-10.jpg",
+   "mantra": "जय जय श्री राधे",
+   "audio": "mp3",
+   "media_id": "18131546089922269",
+   "permalink": "https://www.instagram.com/reel/DhRTHrTNGG8/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3537,10 +3549,10 @@
   "2026-10-13#3": 2
  },
  "last_used": {
-  "song:Radha Naam Jap": 287,
+  "song:Radha Naam Jap": 294,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 287,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 289,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 294,
   "song:Radha": 283,
   "photo:photos/radha/radha-10.jpg": 279,
   "mantra:radha:राधे कृष्ण": 281,
@@ -3561,7 +3573,7 @@
   "mantra:shiv:हर हर महादेव": 293,
   "bottom:भोले के भक्तों को भेजें": 288,
   "photo:photos/premanand/premanand-11.jpg": 7,
-  "mantra:premanand:जय जय श्री राधे": 216,
+  "mantra:premanand:जय जय श्री राधे": 294,
   "song:Radha Naam Tera": 274,
   "photo:photos/radha/radha-05.jpg": 255,
   "mantra:radha:बरसाने वाली राधे": 282,
@@ -3688,11 +3700,11 @@
   "photo:photos/premanand/premanand-17.jpg": 216,
   "photo:photos/khatushyam/khatushyam-13.jpg": 231,
   "photo:photos/premanand/premanand-07.jpg": 240,
-  "photo:photos/premanand/premanand-06.jpg": 272
+  "photo:photos/premanand/premanand-06.jpg": 272,
+  "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 293,
+ "counter": 294,
  "captions": [
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRadha Naam Tera\nराधे राधे 🙏",
   "भक्ति में ही शक्ति है 🙏\n🎵 Mere Shyaam\nकमेंट में लिखें: जय श्री श्याम",
   "आज शुक्रवार — भोलेनाथ के नाम 🔱\n🎵 Kafila Mahdev Ka\nजय भोलेनाथ 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha Naam\nअपनों के साथ ज़रूर शेयर करें 🙏",
@@ -3711,7 +3723,8 @@
   "जय श्री सांवलिया सेठ 🙏\nमंगलवार की शुरुआत करें इस भजन के साथ — Tere Bharose Sanwariya 🎵\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "आज मंगलवार — कुछ पल महादेव के साथ 🕉️\n🎵 Badal Bole\nमन शांत हो तो अपनों को भी भेजें 🙏",
   "राधे राधे 🙏\nमंगलवार की शुरुआत करें इस भजन के साथ — Radha Naam Kirtan 🎵\nकमेंट में लिखें: राधे राधे",
-  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kon Aaya\nकमेंट में लिखें: हर हर महादेव"
+  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kon Aaya\nकमेंट में लिखें: हर हर महादेव",
+  "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा"
  ],
  "errors": [
   {
