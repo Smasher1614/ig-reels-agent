@@ -3599,6 +3599,18 @@
    "media_id": "18153129757596233",
    "permalink": "https://www.instagram.com/reel/DhVSweshK3A/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-25#0",
+   "at": "2026-12-25T04:33:46+05:30",
+   "song": "Dil Se Tujhe Bulau Shyam Baba",
+   "deity": "khatushyam",
+   "photo": "photos/khatushyam/khatushyam-10.jpg",
+   "mantra": "हारे का सहारा बाबा श्याम हमारा",
+   "audio": "mp3",
+   "media_id": "18143669443652811",
+   "permalink": "https://www.instagram.com/reel/DhWVqUBhBCB/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3628,13 +3640,13 @@
   "song:Radha": 283,
   "photo:photos/radha/radha-10.jpg": 279,
   "mantra:radha:राधे कृष्ण": 298,
-  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 297,
+  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 301,
   "song:Pahli Chai Shiv Ka Naam": 278,
   "photo:photos/shiv/shiv-12.jpg": 296,
   "mantra:shiv:शिव शम्भो": 300,
   "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 295,
-  "song:Dil Se Tujhe Bulau Shyam Baba": 289,
-  "photo:photos/khatushyam/khatushyam-10.jpg": 133,
+  "song:Dil Se Tujhe Bulau Shyam Baba": 301,
+  "photo:photos/khatushyam/khatushyam-10.jpg": 301,
   "mantra:khatushyam:जय खाटू श्याम": 299,
   "bottom:कमेंट में लिखें — {jaikara}": 298,
   "song:Thodi Der Sanwariya": 286,
@@ -3670,7 +3682,7 @@
   "mantra:sanwariya:जय श्री सांवलिया सेठ": 267,
   "song:Mere Shyaam": 299,
   "photo:photos/khatushyam/khatushyam-04.jpg": 168,
-  "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 246,
+  "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 301,
   "song:Radhe Radhe Bol": 282,
   "photo:photos/radha/radha-08.jpg": 257,
   "mantra:radha:राधे राधे": 297,
@@ -3775,9 +3787,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 300,
+ "counter": 301,
  "captions": [
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nAao Radha Ko Pukare\nराधे राधे 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Radhe Bol\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "राधे राधे 🙏\nरविवार की शुरुआत करें इस भजन के साथ — Radha 🎵\nकमेंट में लिखें: राधे राधे",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Shambu Ki Sawari\nकमेंट में लिखें: हर हर महादेव",
@@ -3796,7 +3807,8 @@
   "भक्ति में ही शक्ति है 🙏\n🎵 Radhe Radhe Gau Mai\nकमेंट में लिखें: राधे राधे",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "जय श्री श्याम 🙏\nगुरुवार की शुरुआत करें इस भजन के साथ — Mere Shyaam 🎵\nकमेंट में लिखें: जय श्री श्याम",
-  "शिव में ही शांति है 🌙\n🎵 Saawan Aaya\nकमेंट में लिखें: ॐ नमः शिवाय"
+  "शिव में ही शांति है 🌙\n🎵 Saawan Aaya\nकमेंट में लिखें: ॐ नमः शिवाय",
+  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏"
  ],
  "errors": [
   {
