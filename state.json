@@ -3563,6 +3563,18 @@
    "media_id": "18084706085754436",
    "permalink": "https://www.instagram.com/reel/DhTw_Cxh0nX/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-24#1",
+   "at": "2026-12-24T05:36:03+05:30",
+   "song": "Radhe Tere Dar Se",
+   "deity": "radha",
+   "photo": null,
+   "mantra": "राधे कृष्ण",
+   "audio": "mp3",
+   "media_id": "18137111188756831",
+   "permalink": "https://www.instagram.com/reel/DhT3_kNBmzf/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3591,7 +3603,7 @@
   "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 294,
   "song:Radha": 283,
   "photo:photos/radha/radha-10.jpg": 279,
-  "mantra:radha:राधे कृष्ण": 281,
+  "mantra:radha:राधे कृष्ण": 298,
   "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 297,
   "song:Pahli Chai Shiv Ka Naam": 278,
   "photo:photos/shiv/shiv-12.jpg": 296,
@@ -3600,7 +3612,7 @@
   "song:Dil Se Tujhe Bulau Shyam Baba": 289,
   "photo:photos/khatushyam/khatushyam-10.jpg": 133,
   "mantra:khatushyam:जय खाटू श्याम": 245,
-  "bottom:कमेंट में लिखें — {jaikara}": 292,
+  "bottom:कमेंट में लिखें — {jaikara}": 298,
   "song:Thodi Der Sanwariya": 286,
   "photo:photos/sanwariya/sanwariya-02.jpg": 269,
   "mantra:sanwariya:सांवरिया सेठ की जय": 269,
@@ -3626,7 +3638,7 @@
   "song:Sanwariya Muskura Dena": 269,
   "photo:photos/sanwariya/sanwariya-04.jpg": 259,
   "mantra:sanwariya:जय श्री कृष्ण": 290,
-  "song:Radhe Tere Dar Se": 270,
+  "song:Radhe Tere Dar Se": 298,
   "photo:photos/radha/radha-17.jpg": 116,
   "mantra:radha:जय श्री राधे": 292,
   "song:Tere Bharose Sanwariya": 290,
@@ -3739,9 +3751,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 297,
+ "counter": 298,
  "captions": [
-  "आज शनिवार — कुछ पल महादेव के साथ 🕉️\n🎵 Pahli Chai Shiv Ka Naam\nमन शांत हो तो अपनों को भी भेजें 🙏",
   "राधे राधे 🙏\nशनिवार की शुरुआत करें इस भजन के साथ — Rom Rom Mai Radhe 🎵\nकमेंट में लिखें: राधे राधे",
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Saanjh Ki Aarti",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nAao Radha Ko Pukare\nराधे राधे 🙏",
@@ -3760,7 +3771,8 @@
   "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Om Uchharan",
   "आज बुधवार — भोलेनाथ के नाम 🔱\n🎵 Kawad Chale\nजय भोलेनाथ 🙏",
-  "भक्ति में ही शक्ति है 🙏\n🎵 Radhe Radhe Gau Mai\nकमेंट में लिखें: राधे राधे"
+  "भक्ति में ही शक्ति है 🙏\n🎵 Radhe Radhe Gau Mai\nकमेंट में लिखें: राधे राधे",
+  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏"
  ],
  "errors": [
   {
