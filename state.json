@@ -3611,6 +3611,18 @@
    "media_id": "18143669443652811",
    "permalink": "https://www.instagram.com/reel/DhWVqUBhBCB/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-25#1",
+   "at": "2026-12-25T05:35:01+05:30",
+   "song": "Mandir Wali Subah",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-11.jpg",
+   "mantra": "शिवोहम्",
+   "audio": "mp3",
+   "media_id": "18514521046102085",
+   "permalink": "https://www.instagram.com/reel/DhWcqxIqkmV/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3689,7 +3701,7 @@
   "song:Milne Aya Hu Sanwriya": 261,
   "song:Saanjh Ki Aarti": 280,
   "photo:photos/shiv/shiv-18.jpg": 276,
-  "mantra:shiv:शिवोहम्": 285,
+  "mantra:shiv:शिवोहम्": 302,
   "bottom:आँखें बंद करें और बस सुनें": 300,
   "photo:photos/khatushyam/khatushyam-20.jpg": 275,
   "mantra:khatushyam:श्याम बाबा की जय": 273,
@@ -3704,7 +3716,7 @@
   "song:Om Uchharan": 295,
   "photo:photos/shiv/shiv-06.jpg": 291,
   "mantra:shiv:ॐ महादेवाय नमः": 291,
-  "bottom:मन को शांति दे — अपनों को भेजें": 291,
+  "bottom:मन को शांति दे — अपनों को भेजें": 302,
   "song:Saawan Aaya": 300,
   "mantra:shiv:ॐ नमः शिवाय": 295,
   "photo:photos/premanand/premanand-08.jpg": 26,
@@ -3725,7 +3737,7 @@
   "photo:photos/shiv/shiv-17.jpg": 293,
   "photo:photos/sanwariya/sanwariya-01.jpg": 253,
   "song:Kafila Mahdev Ka": 276,
-  "photo:photos/shiv/shiv-11.jpg": 228,
+  "photo:photos/shiv/shiv-11.jpg": 302,
   "song:Teri Yaad Mai Radhe": 268,
   "photo:photos/radha/radha-20.jpg": 239,
   "song:Shambu Ki Sawari": 284,
@@ -3765,7 +3777,7 @@
   "photo:photos/khatushyam/khatushyam-03.jpg": 219,
   "photo:photos/radha/radha-06.jpg": 270,
   "photo:photos/khatushyam/khatushyam-15.jpg": 246,
-  "song:Mandir Wali Subah": 252,
+  "song:Mandir Wali Subah": 302,
   "photo:photos/khatushyam/khatushyam-07.jpg": 86,
   "photo:photos/premanand/premanand-05.jpg": 90,
   "photo:photos/premanand/premanand-16.jpg": 103,
@@ -3787,9 +3799,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 301,
+ "counter": 302,
  "captions": [
-  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Radhe Bol\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "राधे राधे 🙏\nरविवार की शुरुआत करें इस भजन के साथ — Radha 🎵\nकमेंट में लिखें: राधे राधे",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Shambu Ki Sawari\nकमेंट में लिखें: हर हर महादेव",
   "शिव में ही शांति है 🌙\n🎵 Shambu Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय",
@@ -3808,7 +3819,8 @@
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "जय श्री श्याम 🙏\nगुरुवार की शुरुआत करें इस भजन के साथ — Mere Shyaam 🎵\nकमेंट में लिखें: जय श्री श्याम",
   "शिव में ही शांति है 🌙\n🎵 Saawan Aaya\nकमेंट में लिखें: ॐ नमः शिवाय",
-  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏"
+  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
+  "आज शुक्रवार — कुछ पल महादेव के साथ 🕉️\n🎵 Mandir Wali Subah\nमन शांत हो तो अपनों को भी भेजें 🙏"
  ],
  "errors": [
   {
