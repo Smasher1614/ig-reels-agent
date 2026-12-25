@@ -3647,6 +3647,18 @@
    "media_id": "18381448411242237",
    "permalink": "https://www.instagram.com/reel/DhX30fdIeD5/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-26#0",
+   "at": "2026-12-26T04:34:42+05:30",
+   "song": "Teri Yaad Mai Radhe",
+   "deity": "radha",
+   "photo": "photos/radha/radha-08.jpg",
+   "mantra": "श्री राधा रानी की जय",
+   "audio": "mp3",
+   "media_id": "18137578106498034",
+   "permalink": "https://www.instagram.com/reel/DhY6kHehsua/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3672,7 +3684,7 @@
   "song:Radha Naam Jap": 294,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 287,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 299,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 305,
   "song:Radha": 283,
   "photo:photos/radha/radha-10.jpg": 279,
   "mantra:radha:राधे कृष्ण": 298,
@@ -3706,7 +3718,7 @@
   "bottom:कमेंट में लिखें — हर हर महादेव": 293,
   "song:Bas Radhe Radhe": 303,
   "photo:photos/radha/radha-15.jpg": 264,
-  "mantra:radha:श्री राधा रानी की जय": 283,
+  "mantra:radha:श्री राधा रानी की जय": 305,
   "song:Sanwariya Muskura Dena": 269,
   "photo:photos/sanwariya/sanwariya-04.jpg": 259,
   "mantra:sanwariya:जय श्री कृष्ण": 290,
@@ -3720,7 +3732,7 @@
   "photo:photos/khatushyam/khatushyam-04.jpg": 168,
   "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 301,
   "song:Radhe Radhe Bol": 282,
-  "photo:photos/radha/radha-08.jpg": 257,
+  "photo:photos/radha/radha-08.jpg": 305,
   "mantra:radha:राधे राधे": 297,
   "song:Milne Aya Hu Sanwriya": 261,
   "song:Saanjh Ki Aarti": 280,
@@ -3762,7 +3774,7 @@
   "photo:photos/sanwariya/sanwariya-01.jpg": 253,
   "song:Kafila Mahdev Ka": 276,
   "photo:photos/shiv/shiv-11.jpg": 302,
-  "song:Teri Yaad Mai Radhe": 268,
+  "song:Teri Yaad Mai Radhe": 305,
   "photo:photos/radha/radha-20.jpg": 239,
   "song:Shambu Ki Sawari": 284,
   "photo:photos/shiv/shiv-16.jpg": 295,
@@ -3823,9 +3835,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 304,
+ "counter": 305,
  "captions": [
-  "शिव में ही शांति है 🌙\n🎵 Shambu Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nThodi Der Sanwariya\nजय श्री सांवलिया सेठ 🙏",
   "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Jai Shambu\nकमेंट में लिखें: हर हर महादेव",
@@ -3844,7 +3855,8 @@
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "आज शुक्रवार — कुछ पल महादेव के साथ 🕉️\n🎵 Mandir Wali Subah\nमन शांत हो तो अपनों को भी भेजें 🙏",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nBas Radhe Radhe\nराधे राधे 🙏",
-  "शिव में ही शांति है 🌙\n🎵 Badalo Mai Shambu\nकमेंट में लिखें: ॐ नमः शिवाय"
+  "शिव में ही शांति है 🌙\n🎵 Badalo Mai Shambu\nकमेंट में लिखें: ॐ नमः शिवाय",
+  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nTeri Yaad Mai Radhe\nराधे राधे 🙏"
  ],
  "errors": [
   {
