@@ -3635,6 +3635,18 @@
    "media_id": "18126544861947660",
    "permalink": "https://www.instagram.com/reel/DhX19mahEx4/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-25#3",
+   "at": "2026-12-25T18:51:35+05:30",
+   "song": "Badalo Mai Shambu",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-09.jpg",
+   "mantra": "ॐ महादेवाय नमः",
+   "audio": "mp3",
+   "media_id": "18381448411242237",
+   "permalink": "https://www.instagram.com/reel/DhX30fdIeD5/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3668,7 +3680,7 @@
   "song:Pahli Chai Shiv Ka Naam": 278,
   "photo:photos/shiv/shiv-12.jpg": 296,
   "mantra:shiv:शिव शम्भो": 300,
-  "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 295,
+  "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 304,
   "song:Dil Se Tujhe Bulau Shyam Baba": 301,
   "photo:photos/khatushyam/khatushyam-10.jpg": 301,
   "mantra:khatushyam:जय खाटू श्याम": 299,
@@ -3727,7 +3739,7 @@
   "photo:photos/radha/radha-14.jpg": 254,
   "song:Om Uchharan": 295,
   "photo:photos/shiv/shiv-06.jpg": 291,
-  "mantra:shiv:ॐ महादेवाय नमः": 291,
+  "mantra:shiv:ॐ महादेवाय नमः": 304,
   "bottom:मन को शांति दे — अपनों को भेजें": 302,
   "song:Saawan Aaya": 300,
   "mantra:shiv:ॐ नमः शिवाय": 295,
@@ -3736,7 +3748,7 @@
   "song:Badal Bole": 291,
   "photo:photos/shiv/shiv-10.jpg": 251,
   "song:Saavan Aaya Bhole Aaye": 263,
-  "photo:photos/shiv/shiv-09.jpg": 271,
+  "photo:photos/shiv/shiv-09.jpg": 304,
   "mantra:shiv:जय शिव शंकर": 284,
   "song:Radha Naam Kirtan": 292,
   "photo:photos/radha/radha-03.jpg": 303,
@@ -3755,7 +3767,7 @@
   "song:Shambu Ki Sawari": 284,
   "photo:photos/shiv/shiv-16.jpg": 295,
   "photo:photos/premanand/premanand-13.jpg": 37,
-  "song:Badalo Mai Shambu": 236,
+  "song:Badalo Mai Shambu": 304,
   "photo:photos/shiv/shiv-01.jpg": 263,
   "song:Aao Radha Ko Pukare": 281,
   "photo:photos/radha/radha-02.jpg": 297,
@@ -3811,9 +3823,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 303,
+ "counter": 304,
  "captions": [
-  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Shambu Ki Sawari\nकमेंट में लिखें: हर हर महादेव",
   "शिव में ही शांति है 🌙\n🎵 Shambu Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nThodi Der Sanwariya\nजय श्री सांवलिया सेठ 🙏",
   "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
@@ -3832,7 +3843,8 @@
   "शिव में ही शांति है 🌙\n🎵 Saawan Aaya\nकमेंट में लिखें: ॐ नमः शिवाय",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "आज शुक्रवार — कुछ पल महादेव के साथ 🕉️\n🎵 Mandir Wali Subah\nमन शांत हो तो अपनों को भी भेजें 🙏",
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nBas Radhe Radhe\nराधे राधे 🙏"
+  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nBas Radhe Radhe\nराधे राधे 🙏",
+  "शिव में ही शांति है 🌙\n🎵 Badalo Mai Shambu\nकमेंट में लिखें: ॐ नमः शिवाय"
  ],
  "errors": [
   {
