@@ -3683,6 +3683,18 @@
    "media_id": "18225951001356121",
    "permalink": "https://www.instagram.com/reel/DhaY_DFhec4/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-26#3",
+   "at": "2026-12-26T18:50:44+05:30",
+   "song": "Jhanda Uncha Rahe",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-08.jpg",
+   "mantra": "जय शिव शंकर",
+   "audio": "mp3",
+   "media_id": "18028865222718367",
+   "permalink": "https://www.instagram.com/reel/DhachswJW-P/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3739,7 +3751,7 @@
   "song:Jai Shambu": 288,
   "photo:photos/shiv/shiv-15.jpg": 300,
   "mantra:shiv:बम बम भोले": 296,
-  "bottom:कमेंट में लिखें — हर हर महादेव": 293,
+  "bottom:कमेंट में लिखें — हर हर महादेव": 308,
   "song:Bas Radhe Radhe": 303,
   "photo:photos/radha/radha-15.jpg": 264,
   "mantra:radha:श्री राधा रानी की जय": 305,
@@ -3785,13 +3797,13 @@
   "photo:photos/shiv/shiv-10.jpg": 251,
   "song:Saavan Aaya Bhole Aaye": 263,
   "photo:photos/shiv/shiv-09.jpg": 304,
-  "mantra:shiv:जय शिव शंकर": 284,
+  "mantra:shiv:जय शिव शंकर": 308,
   "song:Radha Naam Kirtan": 292,
   "photo:photos/radha/radha-03.jpg": 303,
   "song:Kawad Chale": 296,
   "photo:photos/shiv/shiv-14.jpg": 285,
   "mantra:shiv:जय भोलेनाथ": 288,
-  "song:Jhanda Uncha Rahe": 249,
+  "song:Jhanda Uncha Rahe": 308,
   "photo:photos/shiv/shiv-07.jpg": 280,
   "song:Saavan Ka Rang": 265,
   "photo:photos/shiv/shiv-17.jpg": 293,
@@ -3811,7 +3823,7 @@
   "song:Radhe Radhe Gau Mai": 297,
   "photo:photos/radha/radha-19.jpg": 237,
   "photo:photos/shiv/shiv-02.jpg": 265,
-  "photo:photos/shiv/shiv-08.jpg": 249,
+  "photo:photos/shiv/shiv-08.jpg": 308,
   "photo:photos/radha/radha-16.jpg": 277,
   "song:Shambu Ka Naam": 285,
   "photo:photos/radha/radha-07.jpg": 268,
@@ -3859,9 +3871,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 307,
+ "counter": 308,
  "captions": [
-  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Jai Shambu\nकमेंट में लिखें: हर हर महादेव",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "जय श्री सांवलिया सेठ 🙏\nमंगलवार की शुरुआत करें इस भजन के साथ — Tere Bharose Sanwariya 🎵\nकमेंट में लिखें: जय श्री सांवलिया सेठ",
   "आज मंगलवार — कुछ पल महादेव के साथ 🕉️\n🎵 Badal Bole\nमन शांत हो तो अपनों को भी भेजें 🙏",
@@ -3880,7 +3891,8 @@
   "शिव में ही शांति है 🌙\n🎵 Badalo Mai Shambu\nकमेंट में लिखें: ॐ नमः शिवाय",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nTeri Yaad Mai Radhe\nराधे राधे 🙏",
   "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRadha Naam Tera\nराधे राधे 🙏"
+  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRadha Naam Tera\nराधे राधे 🙏",
+  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Jhanda Uncha Rahe\nकमेंट में लिखें: हर हर महादेव"
  ],
  "errors": [
   {
