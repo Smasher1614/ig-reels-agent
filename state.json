@@ -3719,6 +3719,18 @@
    "media_id": "18133132858912194",
    "permalink": "https://www.instagram.com/reel/DhboDPjNLE0/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-27#2",
+   "at": "2026-12-27T18:19:54+05:30",
+   "song": "Rom Rom Mai Radhe",
+   "deity": "radha",
+   "photo": "photos/radha/radha-05.jpg",
+   "mantra": "राधे कृष्ण",
+   "audio": "mp3",
+   "media_id": "18112789427255961",
+   "permalink": "https://www.instagram.com/reel/Dhc9xcOqnuT/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3747,7 +3759,7 @@
   "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 309,
   "song:Radha": 283,
   "photo:photos/radha/radha-10.jpg": 279,
-  "mantra:radha:राधे कृष्ण": 298,
+  "mantra:radha:राधे कृष्ण": 311,
   "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 310,
   "song:Pahli Chai Shiv Ka Naam": 278,
   "photo:photos/shiv/shiv-12.jpg": 296,
@@ -3756,7 +3768,7 @@
   "song:Dil Se Tujhe Bulau Shyam Baba": 301,
   "photo:photos/khatushyam/khatushyam-10.jpg": 301,
   "mantra:khatushyam:जय खाटू श्याम": 299,
-  "bottom:कमेंट में लिखें — {jaikara}": 307,
+  "bottom:कमेंट में लिखें — {jaikara}": 311,
   "song:Thodi Der Sanwariya": 286,
   "photo:photos/sanwariya/sanwariya-02.jpg": 269,
   "mantra:sanwariya:सांवरिया सेठ की जय": 269,
@@ -3767,7 +3779,7 @@
   "photo:photos/premanand/premanand-11.jpg": 7,
   "mantra:premanand:जय जय श्री राधे": 294,
   "song:Radha Naam Tera": 307,
-  "photo:photos/radha/radha-05.jpg": 255,
+  "photo:photos/radha/radha-05.jpg": 311,
   "mantra:radha:बरसाने वाली राधे": 303,
   "song:Sanwariya Mai Aa Gaya": 266,
   "photo:photos/sanwariya/sanwariya-06.jpg": 286,
@@ -3807,7 +3819,7 @@
   "photo:photos/sanwariya/sanwariya-05.jpg": 266,
   "photo:photos/khatushyam/khatushyam-18.jpg": 162,
   "mantra:khatushyam:लखदातार की जय": 275,
-  "song:Rom Rom Mai Radhe": 279,
+  "song:Rom Rom Mai Radhe": 311,
   "photo:photos/radha/radha-14.jpg": 307,
   "song:Om Uchharan": 295,
   "photo:photos/shiv/shiv-06.jpg": 291,
@@ -3895,9 +3907,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 310,
+ "counter": 311,
  "captions": [
-  "आज मंगलवार — कुछ पल महादेव के साथ 🕉️\n🎵 Badal Bole\nमन शांत हो तो अपनों को भी भेजें 🙏",
   "राधे राधे 🙏\nमंगलवार की शुरुआत करें इस भजन के साथ — Radha Naam Kirtan 🎵\nकमेंट में लिखें: राधे राधे",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kon Aaya\nकमेंट में लिखें: हर हर महादेव",
   "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
@@ -3916,7 +3927,8 @@
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRadha Naam Tera\nराधे राधे 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Jhanda Uncha Rahe\nकमेंट में लिखें: हर हर महादेव",
   "मन को शांति देने वाला भजन 🎶 Aao Radha Ko Pukare\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
-  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Mere Shyaam\nअपनों के साथ ज़रूर शेयर करें 🙏"
+  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Mere Shyaam\nअपनों के साथ ज़रूर शेयर करें 🙏",
+  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Rom Rom Mai Radhe\nअपनों के साथ ज़रूर शेयर करें 🙏"
  ],
  "errors": [
   {
