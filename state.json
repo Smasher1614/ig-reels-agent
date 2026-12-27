@@ -3743,6 +3743,18 @@
    "media_id": "18142221082629423",
    "permalink": "https://www.instagram.com/reel/DhdBQ7XPksD/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-28#0",
+   "at": "2026-12-28T04:35:15+05:30",
+   "song": "Radha Naam Jap",
+   "deity": "premanand",
+   "photo": "photos/premanand/premanand-08.jpg",
+   "mantra": "श्री राधा",
+   "audio": "mp3",
+   "media_id": "18230121769337806",
+   "permalink": "https://www.instagram.com/reel/DheENlfBViK/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3765,14 +3777,14 @@
   "2026-10-13#3": 2
  },
  "last_used": {
-  "song:Radha Naam Jap": 294,
+  "song:Radha Naam Jap": 313,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 287,
   "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 312,
   "song:Radha": 283,
   "photo:photos/radha/radha-10.jpg": 279,
   "mantra:radha:राधे कृष्ण": 311,
-  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 310,
+  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 313,
   "song:Pahli Chai Shiv Ka Naam": 278,
   "photo:photos/shiv/shiv-12.jpg": 296,
   "mantra:shiv:शिव शम्भो": 300,
@@ -3826,7 +3838,7 @@
   "photo:photos/khatushyam/khatushyam-20.jpg": 275,
   "mantra:khatushyam:श्याम बाबा की जय": 310,
   "photo:photos/premanand/premanand-09.jpg": 287,
-  "mantra:premanand:श्री राधा": 240,
+  "mantra:premanand:श्री राधा": 313,
   "song:Ghar Jesa Lagta Hai": 267,
   "photo:photos/sanwariya/sanwariya-05.jpg": 266,
   "photo:photos/khatushyam/khatushyam-18.jpg": 162,
@@ -3839,7 +3851,7 @@
   "bottom:मन को शांति दे — अपनों को भेजें": 302,
   "song:Saawan Aaya": 300,
   "mantra:shiv:ॐ नमः शिवाय": 295,
-  "photo:photos/premanand/premanand-08.jpg": 26,
+  "photo:photos/premanand/premanand-08.jpg": 313,
   "mantra:premanand:राधा नाम जप": 272,
   "song:Badal Bole": 291,
   "photo:photos/shiv/shiv-10.jpg": 251,
@@ -3919,9 +3931,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 312,
+ "counter": 313,
  "captions": [
-  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kon Aaya\nकमेंट में लिखें: हर हर महादेव",
   "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Om Uchharan",
   "आज बुधवार — भोलेनाथ के नाम 🔱\n🎵 Kawad Chale\nजय भोलेनाथ 🙏",
@@ -3940,7 +3951,8 @@
   "मन को शांति देने वाला भजन 🎶 Aao Radha Ko Pukare\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Mere Shyaam\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Rom Rom Mai Radhe\nअपनों के साथ ज़रूर शेयर करें 🙏",
-  "मन को शांति देने वाला भजन 🎶 Sanwariya Mai Aa Gaya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ"
+  "मन को शांति देने वाला भजन 🎶 Sanwariya Mai Aa Gaya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
+  "आज सोमवार है — राधा नाम जप से दिन की शुरुआत करें 🌸\n🎵 Radha Naam Jap\nअपनों को भेजें 🙏"
  ],
  "errors": [
   {
