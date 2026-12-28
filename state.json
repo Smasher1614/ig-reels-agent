@@ -3779,6 +3779,18 @@
    "media_id": "18244020217324741",
    "permalink": "https://www.instagram.com/reel/Dhfii5HMFbM/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-28#3",
+   "at": "2026-12-28T18:50:03+05:30",
+   "song": "Saavan Aa Gaya",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-05.jpg",
+   "mantra": "हर हर महादेव",
+   "audio": "mp3",
+   "media_id": "17924114703496873",
+   "permalink": "https://www.instagram.com/reel/DhfmCOLO2xp/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3821,8 +3833,8 @@
   "photo:photos/sanwariya/sanwariya-02.jpg": 269,
   "mantra:sanwariya:सांवरिया सेठ की जय": 312,
   "song:Kon Aaya": 293,
-  "photo:photos/shiv/shiv-05.jpg": 278,
-  "mantra:shiv:हर हर महादेव": 293,
+  "photo:photos/shiv/shiv-05.jpg": 316,
+  "mantra:shiv:हर हर महादेव": 316,
   "bottom:भोले के भक्तों को भेजें": 315,
   "photo:photos/premanand/premanand-11.jpg": 7,
   "mantra:premanand:जय जय श्री राधे": 294,
@@ -3835,7 +3847,7 @@
   "song:Jai Shambu": 288,
   "photo:photos/shiv/shiv-15.jpg": 300,
   "mantra:shiv:बम बम भोले": 296,
-  "bottom:कमेंट में लिखें — हर हर महादेव": 308,
+  "bottom:कमेंट में लिखें — हर हर महादेव": 316,
   "song:Bas Radhe Radhe": 303,
   "photo:photos/radha/radha-15.jpg": 264,
   "mantra:radha:श्री राधा रानी की जय": 305,
@@ -3917,7 +3929,7 @@
   "photo:photos/khatushyam/khatushyam-09.jpg": 310,
   "photo:photos/shiv/shiv-03.jpg": 230,
   "photo:photos/khatushyam/khatushyam-11.jpg": 226,
-  "song:Saavan Aa Gaya": 271,
+  "song:Saavan Aa Gaya": 316,
   "photo:photos/shiv/shiv-04.jpg": 284,
   "song:Radha Naam": 277,
   "photo:photos/radha/radha-09.jpg": 260,
@@ -3955,9 +3967,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 315,
+ "counter": 316,
  "captions": [
-  "आज बुधवार — भोलेनाथ के नाम 🔱\n🎵 Kawad Chale\nजय भोलेनाथ 🙏",
   "भक्ति में ही शक्ति है 🙏\n🎵 Radhe Radhe Gau Mai\nकमेंट में लिखें: राधे राधे",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "जय श्री श्याम 🙏\nगुरुवार की शुरुआत करें इस भजन के साथ — Mere Shyaam 🎵\nकमेंट में लिखें: जय श्री श्याम",
@@ -3976,7 +3987,8 @@
   "मन को शांति देने वाला भजन 🎶 Sanwariya Mai Aa Gaya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "आज सोमवार है — राधा नाम जप से दिन की शुरुआत करें 🌸\n🎵 Radha Naam Jap\nअपनों को भेजें 🙏",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRadhe Radhe Bol\nराधे राधे 🙏",
-  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Saavan Aaya Bhole Aaye\nकमेंट में लिखें: हर हर महादेव"
+  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Saavan Aaya Bhole Aaye\nकमेंट में लिखें: हर हर महादेव",
+  "बम बम भोले 🔱\n🎵 Saavan Aa Gaya\nपूरा भजन सुनें और अपनों को भेजें 🙏"
  ],
  "errors": [
   {
