@@ -3755,6 +3755,18 @@
    "media_id": "18230121769337806",
    "permalink": "https://www.instagram.com/reel/DheENlfBViK/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-28#1",
+   "at": "2026-12-28T05:36:30+05:30",
+   "song": "Radhe Radhe Bol",
+   "deity": "radha",
+   "photo": null,
+   "mantra": "बरसाने वाली राधे",
+   "audio": "mp3",
+   "media_id": "18064741988658632",
+   "permalink": "https://www.instagram.com/reel/DheLN00xi1L/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3792,7 +3804,7 @@
   "song:Dil Se Tujhe Bulau Shyam Baba": 301,
   "photo:photos/khatushyam/khatushyam-10.jpg": 301,
   "mantra:khatushyam:जय खाटू श्याम": 299,
-  "bottom:कमेंट में लिखें — {jaikara}": 311,
+  "bottom:कमेंट में लिखें — {jaikara}": 314,
   "song:Thodi Der Sanwariya": 286,
   "photo:photos/sanwariya/sanwariya-02.jpg": 269,
   "mantra:sanwariya:सांवरिया सेठ की जय": 312,
@@ -3804,7 +3816,7 @@
   "mantra:premanand:जय जय श्री राधे": 294,
   "song:Radha Naam Tera": 307,
   "photo:photos/radha/radha-05.jpg": 311,
-  "mantra:radha:बरसाने वाली राधे": 303,
+  "mantra:radha:बरसाने वाली राधे": 314,
   "song:Sanwariya Mai Aa Gaya": 312,
   "photo:photos/sanwariya/sanwariya-06.jpg": 286,
   "mantra:sanwariya:मेरे सांवरिया": 286,
@@ -3827,7 +3839,7 @@
   "song:Mere Shyaam": 310,
   "photo:photos/khatushyam/khatushyam-04.jpg": 168,
   "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 301,
-  "song:Radhe Radhe Bol": 282,
+  "song:Radhe Radhe Bol": 314,
   "photo:photos/radha/radha-08.jpg": 305,
   "mantra:radha:राधे राधे": 309,
   "song:Milne Aya Hu Sanwriya": 306,
@@ -3931,9 +3943,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 313,
+ "counter": 314,
  "captions": [
-  "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
   "ॐ नमः शिवाय 🙏\nआँखें बंद करें, साँस धीमी करें… और बस सुनें 🎧\n🎵 Om Uchharan",
   "आज बुधवार — भोलेनाथ के नाम 🔱\n🎵 Kawad Chale\nजय भोलेनाथ 🙏",
   "भक्ति में ही शक्ति है 🙏\n🎵 Radhe Radhe Gau Mai\nकमेंट में लिखें: राधे राधे",
@@ -3952,7 +3963,8 @@
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Mere Shyaam\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Rom Rom Mai Radhe\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "मन को शांति देने वाला भजन 🎶 Sanwariya Mai Aa Gaya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
-  "आज सोमवार है — राधा नाम जप से दिन की शुरुआत करें 🌸\n🎵 Radha Naam Jap\nअपनों को भेजें 🙏"
+  "आज सोमवार है — राधा नाम जप से दिन की शुरुआत करें 🌸\n🎵 Radha Naam Jap\nअपनों को भेजें 🙏",
+  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRadhe Radhe Bol\nराधे राधे 🙏"
  ],
  "errors": [
   {
