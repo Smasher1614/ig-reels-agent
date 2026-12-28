@@ -3791,6 +3791,18 @@
    "media_id": "17924114703496873",
    "permalink": "https://www.instagram.com/reel/DhfmCOLO2xp/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-29#0",
+   "at": "2026-12-29T04:50:34+05:30",
+   "song": "Kafila Mahdev Ka",
+   "deity": "shiv",
+   "photo": null,
+   "mantra": "बम बम भोले",
+   "audio": "mp3",
+   "media_id": "18087135080593644",
+   "permalink": "https://www.instagram.com/reel/Dhgqv_lKl_X/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3820,7 +3832,7 @@
   "song:Radha": 283,
   "photo:photos/radha/radha-10.jpg": 279,
   "mantra:radha:राधे कृष्ण": 311,
-  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 313,
+  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 317,
   "song:Pahli Chai Shiv Ka Naam": 278,
   "photo:photos/shiv/shiv-12.jpg": 296,
   "mantra:shiv:शिव शम्भो": 300,
@@ -3846,7 +3858,7 @@
   "mantra:sanwariya:मेरे सांवरिया": 286,
   "song:Jai Shambu": 288,
   "photo:photos/shiv/shiv-15.jpg": 300,
-  "mantra:shiv:बम बम भोले": 296,
+  "mantra:shiv:बम बम भोले": 317,
   "bottom:कमेंट में लिखें — हर हर महादेव": 316,
   "song:Bas Radhe Radhe": 303,
   "photo:photos/radha/radha-15.jpg": 264,
@@ -3904,7 +3916,7 @@
   "song:Saavan Ka Rang": 265,
   "photo:photos/shiv/shiv-17.jpg": 293,
   "photo:photos/sanwariya/sanwariya-01.jpg": 253,
-  "song:Kafila Mahdev Ka": 276,
+  "song:Kafila Mahdev Ka": 317,
   "photo:photos/shiv/shiv-11.jpg": 302,
   "song:Teri Yaad Mai Radhe": 305,
   "photo:photos/radha/radha-20.jpg": 239,
@@ -3967,9 +3979,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 316,
+ "counter": 317,
  "captions": [
-  "भक्ति में ही शक्ति है 🙏\n🎵 Radhe Radhe Gau Mai\nकमेंट में लिखें: राधे राधे",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "जय श्री श्याम 🙏\nगुरुवार की शुरुआत करें इस भजन के साथ — Mere Shyaam 🎵\nकमेंट में लिखें: जय श्री श्याम",
   "शिव में ही शांति है 🌙\n🎵 Saawan Aaya\nकमेंट में लिखें: ॐ नमः शिवाय",
@@ -3988,7 +3999,8 @@
   "आज सोमवार है — राधा नाम जप से दिन की शुरुआत करें 🌸\n🎵 Radha Naam Jap\nअपनों को भेजें 🙏",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRadhe Radhe Bol\nराधे राधे 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Saavan Aaya Bhole Aaye\nकमेंट में लिखें: हर हर महादेव",
-  "बम बम भोले 🔱\n🎵 Saavan Aa Gaya\nपूरा भजन सुनें और अपनों को भेजें 🙏"
+  "बम बम भोले 🔱\n🎵 Saavan Aa Gaya\nपूरा भजन सुनें और अपनों को भेजें 🙏",
+  "बम बम भोले 🔱\n🎵 Kafila Mahdev Ka\nपूरा भजन सुनें और अपनों को भेजें 🙏"
  ],
  "errors": [
   {
