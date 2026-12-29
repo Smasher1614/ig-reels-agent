@@ -3815,6 +3815,18 @@
    "media_id": "18084003170749647",
    "permalink": "https://www.instagram.com/reel/Dhgvy45OCm5/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-29#2",
+   "at": "2026-12-29T18:35:56+05:30",
+   "song": "Dil Se Tujhe Bulau Shyam Baba",
+   "deity": "khatushyam",
+   "photo": "photos/khatushyam/khatushyam-04.jpg",
+   "mantra": "लखदातार की जय",
+   "audio": "mp3",
+   "media_id": "18136822945812267",
+   "permalink": "https://www.instagram.com/reel/DhiJNfMv1Px/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3849,10 +3861,10 @@
   "photo:photos/shiv/shiv-12.jpg": 296,
   "mantra:shiv:शिव शम्भो": 300,
   "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 304,
-  "song:Dil Se Tujhe Bulau Shyam Baba": 301,
+  "song:Dil Se Tujhe Bulau Shyam Baba": 319,
   "photo:photos/khatushyam/khatushyam-10.jpg": 301,
   "mantra:khatushyam:जय खाटू श्याम": 299,
-  "bottom:कमेंट में लिखें — {jaikara}": 314,
+  "bottom:कमेंट में लिखें — {jaikara}": 319,
   "song:Thodi Der Sanwariya": 286,
   "photo:photos/sanwariya/sanwariya-02.jpg": 269,
   "mantra:sanwariya:सांवरिया सेठ की जय": 312,
@@ -3885,7 +3897,7 @@
   "photo:photos/sanwariya/sanwariya-03.jpg": 290,
   "mantra:sanwariya:जय श्री सांवलिया सेठ": 306,
   "song:Mere Shyaam": 310,
-  "photo:photos/khatushyam/khatushyam-04.jpg": 168,
+  "photo:photos/khatushyam/khatushyam-04.jpg": 319,
   "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 301,
   "song:Radhe Radhe Bol": 314,
   "photo:photos/radha/radha-08.jpg": 305,
@@ -3902,7 +3914,7 @@
   "song:Ghar Jesa Lagta Hai": 267,
   "photo:photos/sanwariya/sanwariya-05.jpg": 266,
   "photo:photos/khatushyam/khatushyam-18.jpg": 162,
-  "mantra:khatushyam:लखदातार की जय": 275,
+  "mantra:khatushyam:लखदातार की जय": 319,
   "song:Rom Rom Mai Radhe": 311,
   "photo:photos/radha/radha-14.jpg": 307,
   "song:Om Uchharan": 295,
@@ -3991,9 +4003,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 318,
+ "counter": 319,
  "captions": [
-  "जय श्री श्याम 🙏\nगुरुवार की शुरुआत करें इस भजन के साथ — Mere Shyaam 🎵\nकमेंट में लिखें: जय श्री श्याम",
   "शिव में ही शांति है 🌙\n🎵 Saawan Aaya\nकमेंट में लिखें: ॐ नमः शिवाय",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "आज शुक्रवार — कुछ पल महादेव के साथ 🕉️\n🎵 Mandir Wali Subah\nमन शांत हो तो अपनों को भी भेजें 🙏",
@@ -4012,7 +4023,8 @@
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Saavan Aaya Bhole Aaye\nकमेंट में लिखें: हर हर महादेव",
   "बम बम भोले 🔱\n🎵 Saavan Aa Gaya\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "बम बम भोले 🔱\n🎵 Kafila Mahdev Ka\nपूरा भजन सुनें और अपनों को भेजें 🙏",
-  "मन को शांति देने वाला भजन 🎶 Radha Naam Kirtan\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे"
+  "मन को शांति देने वाला भजन 🎶 Radha Naam Kirtan\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
+  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏"
  ],
  "errors": [
   {
