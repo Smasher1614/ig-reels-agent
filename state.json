@@ -3803,6 +3803,18 @@
    "media_id": "18087135080593644",
    "permalink": "https://www.instagram.com/reel/Dhgqv_lKl_X/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-29#1",
+   "at": "2026-12-29T05:34:53+05:30",
+   "song": "Radha Naam Kirtan",
+   "deity": "radha",
+   "photo": "photos/radha/radha-09.jpg",
+   "mantra": "श्री राधा रानी की जय",
+   "audio": "mp3",
+   "media_id": "18084003170749647",
+   "permalink": "https://www.instagram.com/reel/Dhgvy45OCm5/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3828,7 +3840,7 @@
   "song:Radha Naam Jap": 313,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 287,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 312,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 318,
   "song:Radha": 283,
   "photo:photos/radha/radha-10.jpg": 279,
   "mantra:radha:राधे कृष्ण": 311,
@@ -3862,7 +3874,7 @@
   "bottom:कमेंट में लिखें — हर हर महादेव": 316,
   "song:Bas Radhe Radhe": 303,
   "photo:photos/radha/radha-15.jpg": 264,
-  "mantra:radha:श्री राधा रानी की जय": 305,
+  "mantra:radha:श्री राधा रानी की जय": 318,
   "song:Sanwariya Muskura Dena": 269,
   "photo:photos/sanwariya/sanwariya-04.jpg": 306,
   "mantra:sanwariya:जय श्री कृष्ण": 290,
@@ -3906,7 +3918,7 @@
   "song:Saavan Aaya Bhole Aaye": 315,
   "photo:photos/shiv/shiv-09.jpg": 304,
   "mantra:shiv:जय शिव शंकर": 308,
-  "song:Radha Naam Kirtan": 292,
+  "song:Radha Naam Kirtan": 318,
   "photo:photos/radha/radha-03.jpg": 303,
   "song:Kawad Chale": 296,
   "photo:photos/shiv/shiv-14.jpg": 285,
@@ -3944,7 +3956,7 @@
   "song:Saavan Aa Gaya": 316,
   "photo:photos/shiv/shiv-04.jpg": 284,
   "song:Radha Naam": 277,
-  "photo:photos/radha/radha-09.jpg": 260,
+  "photo:photos/radha/radha-09.jpg": 318,
   "photo:photos/premanand/premanand-02.jpg": 58,
   "photo:photos/radha/radha-11.jpg": 309,
   "photo:photos/khatushyam/khatushyam-02.jpg": 273,
@@ -3979,9 +3991,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 317,
+ "counter": 318,
  "captions": [
-  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "जय श्री श्याम 🙏\nगुरुवार की शुरुआत करें इस भजन के साथ — Mere Shyaam 🎵\nकमेंट में लिखें: जय श्री श्याम",
   "शिव में ही शांति है 🌙\n🎵 Saawan Aaya\nकमेंट में लिखें: ॐ नमः शिवाय",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
@@ -4000,7 +4011,8 @@
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRadhe Radhe Bol\nराधे राधे 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Saavan Aaya Bhole Aaye\nकमेंट में लिखें: हर हर महादेव",
   "बम बम भोले 🔱\n🎵 Saavan Aa Gaya\nपूरा भजन सुनें और अपनों को भेजें 🙏",
-  "बम बम भोले 🔱\n🎵 Kafila Mahdev Ka\nपूरा भजन सुनें और अपनों को भेजें 🙏"
+  "बम बम भोले 🔱\n🎵 Kafila Mahdev Ka\nपूरा भजन सुनें और अपनों को भेजें 🙏",
+  "मन को शांति देने वाला भजन 🎶 Radha Naam Kirtan\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे"
  ],
  "errors": [
   {
