@@ -3827,6 +3827,18 @@
    "media_id": "18136822945812267",
    "permalink": "https://www.instagram.com/reel/DhiJNfMv1Px/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-29#3",
+   "at": "2026-12-29T19:30:38+05:30",
+   "song": "Saavan Ka Rang",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-03.jpg",
+   "mantra": "जय शिव शंकर",
+   "audio": "mp3",
+   "media_id": "18585555850072790",
+   "permalink": "https://www.instagram.com/reel/DhiPcwuCpDe/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3871,7 +3883,7 @@
   "song:Kon Aaya": 293,
   "photo:photos/shiv/shiv-05.jpg": 316,
   "mantra:shiv:हर हर महादेव": 316,
-  "bottom:भोले के भक्तों को भेजें": 315,
+  "bottom:भोले के भक्तों को भेजें": 320,
   "photo:photos/premanand/premanand-11.jpg": 7,
   "mantra:premanand:जय जय श्री राधे": 294,
   "song:Radha Naam Tera": 307,
@@ -3929,7 +3941,7 @@
   "photo:photos/shiv/shiv-10.jpg": 251,
   "song:Saavan Aaya Bhole Aaye": 315,
   "photo:photos/shiv/shiv-09.jpg": 304,
-  "mantra:shiv:जय शिव शंकर": 308,
+  "mantra:shiv:जय शिव शंकर": 320,
   "song:Radha Naam Kirtan": 318,
   "photo:photos/radha/radha-03.jpg": 303,
   "song:Kawad Chale": 296,
@@ -3937,7 +3949,7 @@
   "mantra:shiv:जय भोलेनाथ": 315,
   "song:Jhanda Uncha Rahe": 308,
   "photo:photos/shiv/shiv-07.jpg": 280,
-  "song:Saavan Ka Rang": 265,
+  "song:Saavan Ka Rang": 320,
   "photo:photos/shiv/shiv-17.jpg": 293,
   "photo:photos/sanwariya/sanwariya-01.jpg": 253,
   "song:Kafila Mahdev Ka": 317,
@@ -3963,7 +3975,7 @@
   "mantra:khatushyam:जय श्री श्याम": 289,
   "photo:photos/sanwariya/sanwariya-07.jpg": 312,
   "photo:photos/khatushyam/khatushyam-09.jpg": 310,
-  "photo:photos/shiv/shiv-03.jpg": 230,
+  "photo:photos/shiv/shiv-03.jpg": 320,
   "photo:photos/khatushyam/khatushyam-11.jpg": 226,
   "song:Saavan Aa Gaya": 316,
   "photo:photos/shiv/shiv-04.jpg": 284,
@@ -4003,9 +4015,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 319,
+ "counter": 320,
  "captions": [
-  "शिव में ही शांति है 🌙\n🎵 Saawan Aaya\nकमेंट में लिखें: ॐ नमः शिवाय",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "आज शुक्रवार — कुछ पल महादेव के साथ 🕉️\n🎵 Mandir Wali Subah\nमन शांत हो तो अपनों को भी भेजें 🙏",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nBas Radhe Radhe\nराधे राधे 🙏",
@@ -4024,7 +4035,8 @@
   "बम बम भोले 🔱\n🎵 Saavan Aa Gaya\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "बम बम भोले 🔱\n🎵 Kafila Mahdev Ka\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "मन को शांति देने वाला भजन 🎶 Radha Naam Kirtan\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
-  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏"
+  "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
+  "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Saavan Ka Rang\nजय भोलेनाथ 🙏"
  ],
  "errors": [
   {
