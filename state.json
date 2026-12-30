@@ -3887,6 +3887,18 @@
    "media_id": "17974910838209540",
    "permalink": "https://www.instagram.com/reel/DhkvmkgMoE8/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-31#0",
+   "at": "2026-12-31T04:49:13+05:30",
+   "song": "Badal Bole",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-18.jpg",
+   "mantra": "शिव शम्भो",
+   "audio": "mp3",
+   "media_id": "17963319765296245",
+   "permalink": "https://www.instagram.com/reel/Dhl0L9bv4Yi/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3919,7 +3931,7 @@
   "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 321,
   "song:Pahli Chai Shiv Ka Naam": 278,
   "photo:photos/shiv/shiv-12.jpg": 296,
-  "mantra:shiv:शिव शम्भो": 300,
+  "mantra:shiv:शिव शम्भो": 325,
   "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 304,
   "song:Dil Se Tujhe Bulau Shyam Baba": 319,
   "photo:photos/khatushyam/khatushyam-10.jpg": 301,
@@ -3964,7 +3976,7 @@
   "mantra:radha:राधे राधे": 323,
   "song:Milne Aya Hu Sanwriya": 306,
   "song:Saanjh Ki Aarti": 280,
-  "photo:photos/shiv/shiv-18.jpg": 276,
+  "photo:photos/shiv/shiv-18.jpg": 325,
   "mantra:shiv:शिवोहम्": 302,
   "bottom:आँखें बंद करें और बस सुनें": 322,
   "photo:photos/khatushyam/khatushyam-20.jpg": 275,
@@ -3980,12 +3992,12 @@
   "song:Om Uchharan": 295,
   "photo:photos/shiv/shiv-06.jpg": 291,
   "mantra:shiv:ॐ महादेवाय नमः": 304,
-  "bottom:मन को शांति दे — अपनों को भेजें": 302,
+  "bottom:मन को शांति दे — अपनों को भेजें": 325,
   "song:Saawan Aaya": 300,
   "mantra:shiv:ॐ नमः शिवाय": 322,
   "photo:photos/premanand/premanand-08.jpg": 313,
   "mantra:premanand:राधा नाम जप": 324,
-  "song:Badal Bole": 291,
+  "song:Badal Bole": 325,
   "photo:photos/shiv/shiv-10.jpg": 251,
   "song:Saavan Aaya Bhole Aaye": 315,
   "photo:photos/shiv/shiv-09.jpg": 304,
@@ -4063,9 +4075,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 324,
+ "counter": 325,
  "captions": [
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nTeri Yaad Mai Radhe\nराधे राधे 🙏",
   "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRadha Naam Tera\nराधे राधे 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Jhanda Uncha Rahe\nकमेंट में लिखें: हर हर महादेव",
@@ -4084,7 +4095,8 @@
   "आज बुधवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radha Naam\nराधे राधे 🙏",
   "शिव में ही शांति है 🌙\n🎵 Shambu Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha\nअपनों के साथ ज़रूर शेयर करें 🙏",
-  "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा"
+  "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
+  "शिव में ही शांति है 🌙\n🎵 Badal Bole\nकमेंट में लिखें: ॐ नमः शिवाय"
  ],
  "errors": [
   {
