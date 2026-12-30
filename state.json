@@ -3875,6 +3875,18 @@
    "media_id": "18103245290449260",
    "permalink": "https://www.instagram.com/reel/DhksOc4PjBH/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-30#3",
+   "at": "2026-12-30T18:50:04+05:30",
+   "song": "Radha Naam Jap",
+   "deity": "premanand",
+   "photo": "photos/premanand/premanand-13.jpg",
+   "mantra": "राधा नाम जप",
+   "audio": "mp3",
+   "media_id": "17974910838209540",
+   "permalink": "https://www.instagram.com/reel/DhkvmkgMoE8/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3897,7 +3909,7 @@
   "2026-10-13#3": 2
  },
  "last_used": {
-  "song:Radha Naam Jap": 313,
+  "song:Radha Naam Jap": 324,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 287,
   "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 323,
@@ -3912,7 +3924,7 @@
   "song:Dil Se Tujhe Bulau Shyam Baba": 319,
   "photo:photos/khatushyam/khatushyam-10.jpg": 301,
   "mantra:khatushyam:जय खाटू श्याम": 299,
-  "bottom:कमेंट में लिखें — {jaikara}": 319,
+  "bottom:कमेंट में लिखें — {jaikara}": 324,
   "song:Thodi Der Sanwariya": 286,
   "photo:photos/sanwariya/sanwariya-02.jpg": 269,
   "mantra:sanwariya:सांवरिया सेठ की जय": 312,
@@ -3972,7 +3984,7 @@
   "song:Saawan Aaya": 300,
   "mantra:shiv:ॐ नमः शिवाय": 322,
   "photo:photos/premanand/premanand-08.jpg": 313,
-  "mantra:premanand:राधा नाम जप": 272,
+  "mantra:premanand:राधा नाम जप": 324,
   "song:Badal Bole": 291,
   "photo:photos/shiv/shiv-10.jpg": 251,
   "song:Saavan Aaya Bhole Aaye": 315,
@@ -3994,7 +4006,7 @@
   "photo:photos/radha/radha-20.jpg": 239,
   "song:Shambu Ki Sawari": 284,
   "photo:photos/shiv/shiv-16.jpg": 295,
-  "photo:photos/premanand/premanand-13.jpg": 37,
+  "photo:photos/premanand/premanand-13.jpg": 324,
   "song:Badalo Mai Shambu": 304,
   "photo:photos/shiv/shiv-01.jpg": 263,
   "song:Aao Radha Ko Pukare": 309,
@@ -4051,9 +4063,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 323,
+ "counter": 324,
  "captions": [
-  "शिव में ही शांति है 🌙\n🎵 Badalo Mai Shambu\nकमेंट में लिखें: ॐ नमः शिवाय",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nTeri Yaad Mai Radhe\nराधे राधे 🙏",
   "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRadha Naam Tera\nराधे राधे 🙏",
@@ -4072,7 +4083,8 @@
   "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Saavan Ka Rang\nजय भोलेनाथ 🙏",
   "आज बुधवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radha Naam\nराधे राधे 🙏",
   "शिव में ही शांति है 🌙\n🎵 Shambu Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय",
-  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha\nअपनों के साथ ज़रूर शेयर करें 🙏"
+  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha\nअपनों के साथ ज़रूर शेयर करें 🙏",
+  "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा"
  ],
  "errors": [
   {
