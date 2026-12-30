@@ -3851,6 +3851,18 @@
    "media_id": "18120649457146996",
    "permalink": "https://www.instagram.com/reel/DhjNyWDwFSv/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-30#1",
+   "at": "2026-12-30T05:36:19+05:30",
+   "song": "Shambu Ka Naam",
+   "deity": "shiv",
+   "photo": null,
+   "mantra": "ॐ नमः शिवाय",
+   "audio": "mp3",
+   "media_id": "18140374958502514",
+   "permalink": "https://www.instagram.com/reel/DhjUwLbQKHh/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3930,7 +3942,7 @@
   "song:Saanjh Ki Aarti": 280,
   "photo:photos/shiv/shiv-18.jpg": 276,
   "mantra:shiv:शिवोहम्": 302,
-  "bottom:आँखें बंद करें और बस सुनें": 300,
+  "bottom:आँखें बंद करें और बस सुनें": 322,
   "photo:photos/khatushyam/khatushyam-20.jpg": 275,
   "mantra:khatushyam:श्याम बाबा की जय": 310,
   "photo:photos/premanand/premanand-09.jpg": 287,
@@ -3946,7 +3958,7 @@
   "mantra:shiv:ॐ महादेवाय नमः": 304,
   "bottom:मन को शांति दे — अपनों को भेजें": 302,
   "song:Saawan Aaya": 300,
-  "mantra:shiv:ॐ नमः शिवाय": 295,
+  "mantra:shiv:ॐ नमः शिवाय": 322,
   "photo:photos/premanand/premanand-08.jpg": 313,
   "mantra:premanand:राधा नाम जप": 272,
   "song:Badal Bole": 291,
@@ -3981,7 +3993,7 @@
   "photo:photos/shiv/shiv-02.jpg": 315,
   "photo:photos/shiv/shiv-08.jpg": 308,
   "photo:photos/radha/radha-16.jpg": 277,
-  "song:Shambu Ka Naam": 285,
+  "song:Shambu Ka Naam": 322,
   "photo:photos/radha/radha-07.jpg": 268,
   "photo:photos/khatushyam/khatushyam-01.jpg": 202,
   "mantra:khatushyam:जय श्री श्याम": 289,
@@ -4027,9 +4039,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 321,
+ "counter": 322,
  "captions": [
-  "आज शुक्रवार — कुछ पल महादेव के साथ 🕉️\n🎵 Mandir Wali Subah\nमन शांत हो तो अपनों को भी भेजें 🙏",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nBas Radhe Radhe\nराधे राधे 🙏",
   "शिव में ही शांति है 🌙\n🎵 Badalo Mai Shambu\nकमेंट में लिखें: ॐ नमः शिवाय",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nTeri Yaad Mai Radhe\nराधे राधे 🙏",
@@ -4048,7 +4059,8 @@
   "मन को शांति देने वाला भजन 🎶 Radha Naam Kirtan\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Saavan Ka Rang\nजय भोलेनाथ 🙏",
-  "आज बुधवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radha Naam\nराधे राधे 🙏"
+  "आज बुधवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radha Naam\nराधे राधे 🙏",
+  "शिव में ही शांति है 🌙\n🎵 Shambu Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय"
  ],
  "errors": [
   {
