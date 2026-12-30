@@ -3863,6 +3863,18 @@
    "media_id": "18140374958502514",
    "permalink": "https://www.instagram.com/reel/DhjUwLbQKHh/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-30#2",
+   "at": "2026-12-30T18:20:18+05:30",
+   "song": "Radha",
+   "deity": "radha",
+   "photo": "photos/radha/radha-07.jpg",
+   "mantra": "राधे राधे",
+   "audio": "mp3",
+   "media_id": "18103245290449260",
+   "permalink": "https://www.instagram.com/reel/DhksOc4PjBH/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3888,8 +3900,8 @@
   "song:Radha Naam Jap": 313,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 287,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 318,
-  "song:Radha": 283,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 323,
+  "song:Radha": 323,
   "photo:photos/radha/radha-10.jpg": 279,
   "mantra:radha:राधे कृष्ण": 311,
   "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 321,
@@ -3937,7 +3949,7 @@
   "mantra:khatushyam:हारे का सहारा बाबा श्याम हमारा": 301,
   "song:Radhe Radhe Bol": 314,
   "photo:photos/radha/radha-08.jpg": 305,
-  "mantra:radha:राधे राधे": 309,
+  "mantra:radha:राधे राधे": 323,
   "song:Milne Aya Hu Sanwriya": 306,
   "song:Saanjh Ki Aarti": 280,
   "photo:photos/shiv/shiv-18.jpg": 276,
@@ -3994,7 +4006,7 @@
   "photo:photos/shiv/shiv-08.jpg": 308,
   "photo:photos/radha/radha-16.jpg": 277,
   "song:Shambu Ka Naam": 322,
-  "photo:photos/radha/radha-07.jpg": 268,
+  "photo:photos/radha/radha-07.jpg": 323,
   "photo:photos/khatushyam/khatushyam-01.jpg": 202,
   "mantra:khatushyam:जय श्री श्याम": 289,
   "photo:photos/sanwariya/sanwariya-07.jpg": 312,
@@ -4039,9 +4051,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 322,
+ "counter": 323,
  "captions": [
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nBas Radhe Radhe\nराधे राधे 🙏",
   "शिव में ही शांति है 🌙\n🎵 Badalo Mai Shambu\nकमेंट में लिखें: ॐ नमः शिवाय",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nTeri Yaad Mai Radhe\nराधे राधे 🙏",
   "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
@@ -4060,7 +4071,8 @@
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "आज मंगलवार — भोलेनाथ के नाम 🔱\n🎵 Saavan Ka Rang\nजय भोलेनाथ 🙏",
   "आज बुधवार है — श्री राधा रानी को याद करें 🌼\n🎵 Radha Naam\nराधे राधे 🙏",
-  "शिव में ही शांति है 🌙\n🎵 Shambu Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय"
+  "शिव में ही शांति है 🌙\n🎵 Shambu Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय",
+  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha\nअपनों के साथ ज़रूर शेयर करें 🙏"
  ],
  "errors": [
   {
