@@ -3911,6 +3911,18 @@
    "media_id": "18106333487666459",
    "permalink": "https://www.instagram.com/reel/Dhl6W2jQ38s/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-31#2",
+   "at": "2026-12-31T18:21:32+05:30",
+   "song": "Bas Radhe Radhe",
+   "deity": "radha",
+   "photo": "photos/radha/radha-15.jpg",
+   "mantra": "बरसाने वाली राधे",
+   "audio": "mp3",
+   "media_id": "18103655504674046",
+   "permalink": "https://www.instagram.com/reel/DhnQ_C-QGSc/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3936,7 +3948,7 @@
   "song:Radha Naam Jap": 324,
   "photo:photos/premanand/premanand-19.jpg": 1,
   "mantra:premanand:राधा राधा": 287,
-  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 323,
+  "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 327,
   "song:Radha": 323,
   "photo:photos/radha/radha-10.jpg": 279,
   "mantra:radha:राधे कृष्ण": 326,
@@ -3960,7 +3972,7 @@
   "mantra:premanand:जय जय श्री राधे": 294,
   "song:Radha Naam Tera": 307,
   "photo:photos/radha/radha-05.jpg": 311,
-  "mantra:radha:बरसाने वाली राधे": 314,
+  "mantra:radha:बरसाने वाली राधे": 327,
   "song:Sanwariya Mai Aa Gaya": 312,
   "photo:photos/sanwariya/sanwariya-06.jpg": 286,
   "mantra:sanwariya:मेरे सांवरिया": 286,
@@ -3968,8 +3980,8 @@
   "photo:photos/shiv/shiv-15.jpg": 300,
   "mantra:shiv:बम बम भोले": 317,
   "bottom:कमेंट में लिखें — हर हर महादेव": 316,
-  "song:Bas Radhe Radhe": 303,
-  "photo:photos/radha/radha-15.jpg": 264,
+  "song:Bas Radhe Radhe": 327,
+  "photo:photos/radha/radha-15.jpg": 327,
   "mantra:radha:श्री राधा रानी की जय": 318,
   "song:Sanwariya Muskura Dena": 269,
   "photo:photos/sanwariya/sanwariya-04.jpg": 306,
@@ -4087,9 +4099,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 326,
+ "counter": 327,
  "captions": [
-  "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRadha Naam Tera\nराधे राधे 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Jhanda Uncha Rahe\nकमेंट में लिखें: हर हर महादेव",
   "मन को शांति देने वाला भजन 🎶 Aao Radha Ko Pukare\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Mere Shyaam\nअपनों के साथ ज़रूर शेयर करें 🙏",
@@ -4108,7 +4119,8 @@
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
   "शिव में ही शांति है 🌙\n🎵 Badal Bole\nकमेंट में लिखें: ॐ नमः शिवाय",
-  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Radhe Gau Mai\nअपनों के साथ ज़रूर शेयर करें 🙏"
+  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Radhe Gau Mai\nअपनों के साथ ज़रूर शेयर करें 🙏",
+  "भक्ति में ही शक्ति है 🙏\n🎵 Bas Radhe Radhe\nकमेंट में लिखें: राधे राधे"
  ],
  "errors": [
   {
