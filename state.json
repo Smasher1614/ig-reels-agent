@@ -3935,6 +3935,18 @@
    "media_id": "18143628658637301",
    "permalink": "https://www.instagram.com/reel/DhnUYcuF_Qc/",
    "host": "release"
+  },
+  {
+   "slot": "2027-01-01#0",
+   "at": "2027-01-01T04:36:53+05:30",
+   "song": "Radha Naam Jap",
+   "deity": "premanand",
+   "photo": "photos/premanand/premanand-19.jpg",
+   "mantra": "राधा राधा",
+   "audio": "mp3",
+   "media_id": "18034299776870464",
+   "permalink": "https://www.instagram.com/reel/DhoXhKeTHCA/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3957,9 +3969,9 @@
   "2026-10-13#3": 2
  },
  "last_used": {
-  "song:Radha Naam Jap": 324,
-  "photo:photos/premanand/premanand-19.jpg": 1,
-  "mantra:premanand:राधा राधा": 287,
+  "song:Radha Naam Jap": 329,
+  "photo:photos/premanand/premanand-19.jpg": 329,
+  "mantra:premanand:राधा राधा": 329,
   "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 327,
   "song:Radha": 323,
   "photo:photos/radha/radha-10.jpg": 279,
@@ -3972,7 +3984,7 @@
   "song:Dil Se Tujhe Bulau Shyam Baba": 319,
   "photo:photos/khatushyam/khatushyam-10.jpg": 301,
   "mantra:khatushyam:जय खाटू श्याम": 299,
-  "bottom:कमेंट में लिखें — {jaikara}": 324,
+  "bottom:कमेंट में लिखें — {jaikara}": 329,
   "song:Thodi Der Sanwariya": 286,
   "photo:photos/sanwariya/sanwariya-02.jpg": 269,
   "mantra:sanwariya:सांवरिया सेठ की जय": 312,
@@ -4111,9 +4123,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 328,
+ "counter": 329,
  "captions": [
-  "मन को शांति देने वाला भजन 🎶 Aao Radha Ko Pukare\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Mere Shyaam\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Rom Rom Mai Radhe\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "मन को शांति देने वाला भजन 🎶 Sanwariya Mai Aa Gaya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
@@ -4132,7 +4143,8 @@
   "शिव में ही शांति है 🌙\n🎵 Badal Bole\nकमेंट में लिखें: ॐ नमः शिवाय",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Radhe Gau Mai\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "भक्ति में ही शक्ति है 🙏\n🎵 Bas Radhe Radhe\nकमेंट में लिखें: राधे राधे",
-  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kon Aaya\nकमेंट में लिखें: हर हर महादेव"
+  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kon Aaya\nकमेंट में लिखें: हर हर महादेव",
+  "आज शुक्रवार है — राधा नाम जप से दिन की शुरुआत करें 🌸\n🎵 Radha Naam Jap\nअपनों को भेजें 🙏"
  ],
  "errors": [
   {
