@@ -3899,6 +3899,18 @@
    "media_id": "17963319765296245",
    "permalink": "https://www.instagram.com/reel/Dhl0L9bv4Yi/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-31#1",
+   "at": "2026-12-31T05:43:33+05:30",
+   "song": "Radhe Radhe Gau Mai",
+   "deity": "radha",
+   "photo": null,
+   "mantra": "राधे कृष्ण",
+   "audio": "mp3",
+   "media_id": "18106333487666459",
+   "permalink": "https://www.instagram.com/reel/Dhl6W2jQ38s/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3927,8 +3939,8 @@
   "bottom:अपनों को भेजें, सबका दिन मंगलमय हो": 323,
   "song:Radha": 323,
   "photo:photos/radha/radha-10.jpg": 279,
-  "mantra:radha:राधे कृष्ण": 311,
-  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 321,
+  "mantra:radha:राधे कृष्ण": 326,
+  "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 326,
   "song:Pahli Chai Shiv Ka Naam": 278,
   "photo:photos/shiv/shiv-12.jpg": 296,
   "mantra:shiv:शिव शम्भो": 325,
@@ -4024,7 +4036,7 @@
   "song:Aao Radha Ko Pukare": 309,
   "photo:photos/radha/radha-02.jpg": 297,
   "photo:photos/shiv/shiv-13.jpg": 288,
-  "song:Radhe Radhe Gau Mai": 297,
+  "song:Radhe Radhe Gau Mai": 326,
   "photo:photos/radha/radha-19.jpg": 321,
   "photo:photos/shiv/shiv-02.jpg": 315,
   "photo:photos/shiv/shiv-08.jpg": 308,
@@ -4075,9 +4087,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 325,
+ "counter": 326,
  "captions": [
-  "मन को शांति देने वाला भजन 🎶 Milne Aya Hu Sanwriya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRadha Naam Tera\nराधे राधे 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Jhanda Uncha Rahe\nकमेंट में लिखें: हर हर महादेव",
   "मन को शांति देने वाला भजन 🎶 Aao Radha Ko Pukare\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
@@ -4096,7 +4107,8 @@
   "शिव में ही शांति है 🌙\n🎵 Shambu Ka Naam\nकमेंट में लिखें: ॐ नमः शिवाय",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radha\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
-  "शिव में ही शांति है 🌙\n🎵 Badal Bole\nकमेंट में लिखें: ॐ नमः शिवाय"
+  "शिव में ही शांति है 🌙\n🎵 Badal Bole\nकमेंट में लिखें: ॐ नमः शिवाय",
+  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Radhe Gau Mai\nअपनों के साथ ज़रूर शेयर करें 🙏"
  ],
  "errors": [
   {
