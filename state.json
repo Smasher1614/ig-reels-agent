@@ -3923,6 +3923,18 @@
    "media_id": "18103655504674046",
    "permalink": "https://www.instagram.com/reel/DhnQ_C-QGSc/",
    "host": "release"
+  },
+  {
+   "slot": "2026-12-31#3",
+   "at": "2026-12-31T18:49:50+05:30",
+   "song": "Kon Aaya",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-01.jpg",
+   "mantra": "जय भोलेनाथ",
+   "audio": "mp3",
+   "media_id": "18143628658637301",
+   "permalink": "https://www.instagram.com/reel/DhnUYcuF_Qc/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3964,7 +3976,7 @@
   "song:Thodi Der Sanwariya": 286,
   "photo:photos/sanwariya/sanwariya-02.jpg": 269,
   "mantra:sanwariya:सांवरिया सेठ की जय": 312,
-  "song:Kon Aaya": 293,
+  "song:Kon Aaya": 328,
   "photo:photos/shiv/shiv-05.jpg": 316,
   "mantra:shiv:हर हर महादेव": 316,
   "bottom:भोले के भक्तों को भेजें": 320,
@@ -3979,7 +3991,7 @@
   "song:Jai Shambu": 288,
   "photo:photos/shiv/shiv-15.jpg": 300,
   "mantra:shiv:बम बम भोले": 317,
-  "bottom:कमेंट में लिखें — हर हर महादेव": 316,
+  "bottom:कमेंट में लिखें — हर हर महादेव": 328,
   "song:Bas Radhe Radhe": 327,
   "photo:photos/radha/radha-15.jpg": 327,
   "mantra:radha:श्री राधा रानी की जय": 318,
@@ -4030,7 +4042,7 @@
   "photo:photos/radha/radha-03.jpg": 303,
   "song:Kawad Chale": 296,
   "photo:photos/shiv/shiv-14.jpg": 285,
-  "mantra:shiv:जय भोलेनाथ": 315,
+  "mantra:shiv:जय भोलेनाथ": 328,
   "song:Jhanda Uncha Rahe": 308,
   "photo:photos/shiv/shiv-07.jpg": 280,
   "song:Saavan Ka Rang": 320,
@@ -4044,7 +4056,7 @@
   "photo:photos/shiv/shiv-16.jpg": 295,
   "photo:photos/premanand/premanand-13.jpg": 324,
   "song:Badalo Mai Shambu": 304,
-  "photo:photos/shiv/shiv-01.jpg": 263,
+  "photo:photos/shiv/shiv-01.jpg": 328,
   "song:Aao Radha Ko Pukare": 309,
   "photo:photos/radha/radha-02.jpg": 297,
   "photo:photos/shiv/shiv-13.jpg": 288,
@@ -4099,9 +4111,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 327,
+ "counter": 328,
  "captions": [
-  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Jhanda Uncha Rahe\nकमेंट में लिखें: हर हर महादेव",
   "मन को शांति देने वाला भजन 🎶 Aao Radha Ko Pukare\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Mere Shyaam\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Rom Rom Mai Radhe\nअपनों के साथ ज़रूर शेयर करें 🙏",
@@ -4120,7 +4131,8 @@
   "हर साँस में राधा नाम 🙏\n🎵 Radha Naam Jap\nदो पल आँखें बंद करें और साथ में जपें — राधा राधा",
   "शिव में ही शांति है 🌙\n🎵 Badal Bole\nकमेंट में लिखें: ॐ नमः शिवाय",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Radhe Gau Mai\nअपनों के साथ ज़रूर शेयर करें 🙏",
-  "भक्ति में ही शक्ति है 🙏\n🎵 Bas Radhe Radhe\nकमेंट में लिखें: राधे राधे"
+  "भक्ति में ही शक्ति है 🙏\n🎵 Bas Radhe Radhe\nकमेंट में लिखें: राधे राधे",
+  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kon Aaya\nकमेंट में लिखें: हर हर महादेव"
  ],
  "errors": [
   {
