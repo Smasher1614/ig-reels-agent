@@ -3983,6 +3983,18 @@
    "media_id": "18135723277860820",
    "permalink": "https://www.instagram.com/reel/Dhp5EeOhU_I/",
    "host": "release"
+  },
+  {
+   "slot": "2027-01-02#0",
+   "at": "2027-01-02T04:29:32+05:30",
+   "song": "Om Uchharan",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-13.jpg",
+   "mantra": "हर हर महादेव",
+   "audio": "mp3",
+   "media_id": "17988332379135354",
+   "permalink": "https://www.instagram.com/reel/Dhq7hn5KRq9/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -4026,7 +4038,7 @@
   "mantra:sanwariya:सांवरिया सेठ की जय": 312,
   "song:Kon Aaya": 328,
   "photo:photos/shiv/shiv-05.jpg": 316,
-  "mantra:shiv:हर हर महादेव": 316,
+  "mantra:shiv:हर हर महादेव": 333,
   "bottom:भोले के भक्तों को भेजें": 320,
   "photo:photos/premanand/premanand-11.jpg": 7,
   "mantra:premanand:जय जय श्री राधे": 294,
@@ -4073,10 +4085,10 @@
   "mantra:khatushyam:लखदातार की जय": 319,
   "song:Rom Rom Mai Radhe": 311,
   "photo:photos/radha/radha-14.jpg": 307,
-  "song:Om Uchharan": 295,
+  "song:Om Uchharan": 333,
   "photo:photos/shiv/shiv-06.jpg": 291,
   "mantra:shiv:ॐ महादेवाय नमः": 331,
-  "bottom:मन को शांति दे — अपनों को भेजें": 325,
+  "bottom:मन को शांति दे — अपनों को भेजें": 333,
   "song:Saawan Aaya": 300,
   "mantra:shiv:ॐ नमः शिवाय": 322,
   "photo:photos/premanand/premanand-08.jpg": 313,
@@ -4107,7 +4119,7 @@
   "photo:photos/shiv/shiv-01.jpg": 328,
   "song:Aao Radha Ko Pukare": 309,
   "photo:photos/radha/radha-02.jpg": 297,
-  "photo:photos/shiv/shiv-13.jpg": 288,
+  "photo:photos/shiv/shiv-13.jpg": 333,
   "song:Radhe Radhe Gau Mai": 326,
   "photo:photos/radha/radha-19.jpg": 321,
   "photo:photos/shiv/shiv-02.jpg": 315,
@@ -4159,9 +4171,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 332,
+ "counter": 333,
  "captions": [
-  "आज सोमवार है — राधा नाम जप से दिन की शुरुआत करें 🌸\n🎵 Radha Naam Jap\nअपनों को भेजें 🙏",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRadhe Radhe Bol\nराधे राधे 🙏",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Saavan Aaya Bhole Aaye\nकमेंट में लिखें: हर हर महादेव",
   "बम बम भोले 🔱\n🎵 Saavan Aa Gaya\nपूरा भजन सुनें और अपनों को भेजें 🙏",
@@ -4180,7 +4191,8 @@
   "आज शुक्रवार है — राधा नाम जप से दिन की शुरुआत करें 🌸\n🎵 Radha Naam Jap\nअपनों को भेजें 🙏",
   "शिव में ही शांति है 🌙\n🎵 Saanjh Ki Aarti\nकमेंट में लिखें: ॐ नमः शिवाय",
   "आज शुक्रवार — कुछ पल महादेव के साथ 🕉️\n🎵 Pahli Chai Shiv Ka Naam\nमन शांत हो तो अपनों को भी भेजें 🙏",
-  "भक्ति में ही शक्ति है 🙏\n🎵 Mere Shyaam\nकमेंट में लिखें: जय श्री श्याम"
+  "भक्ति में ही शक्ति है 🙏\n🎵 Mere Shyaam\nकमेंट में लिखें: जय श्री श्याम",
+  "शिव में ही शांति है 🌙\n🎵 Om Uchharan\nकमेंट में लिखें: ॐ नमः शिवाय"
  ],
  "errors": [
   {
