@@ -3959,6 +3959,18 @@
    "media_id": "18121264706138932",
    "permalink": "https://www.instagram.com/reel/DhoeQctit9c/",
    "host": "release"
+  },
+  {
+   "slot": "2027-01-01#2",
+   "at": "2027-01-01T18:19:44+05:30",
+   "song": "Pahli Chai Shiv Ka Naam",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-04.jpg",
+   "mantra": "ॐ महादेवाय नमः",
+   "audio": "mp3",
+   "media_id": "18186161302429842",
+   "permalink": "https://www.instagram.com/reel/Dhp1tGaiq2a/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -3989,7 +4001,7 @@
   "photo:photos/radha/radha-10.jpg": 279,
   "mantra:radha:राधे कृष्ण": 326,
   "bottom:रोज़ भक्ति के लिए फ़ॉलो करें": 326,
-  "song:Pahli Chai Shiv Ka Naam": 278,
+  "song:Pahli Chai Shiv Ka Naam": 331,
   "photo:photos/shiv/shiv-12.jpg": 296,
   "mantra:shiv:शिव शम्भो": 325,
   "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 330,
@@ -4038,7 +4050,7 @@
   "song:Saanjh Ki Aarti": 330,
   "photo:photos/shiv/shiv-18.jpg": 325,
   "mantra:shiv:शिवोहम्": 330,
-  "bottom:आँखें बंद करें और बस सुनें": 322,
+  "bottom:आँखें बंद करें और बस सुनें": 331,
   "photo:photos/khatushyam/khatushyam-20.jpg": 275,
   "mantra:khatushyam:श्याम बाबा की जय": 310,
   "photo:photos/premanand/premanand-09.jpg": 287,
@@ -4051,7 +4063,7 @@
   "photo:photos/radha/radha-14.jpg": 307,
   "song:Om Uchharan": 295,
   "photo:photos/shiv/shiv-06.jpg": 291,
-  "mantra:shiv:ॐ महादेवाय नमः": 304,
+  "mantra:shiv:ॐ महादेवाय नमः": 331,
   "bottom:मन को शांति दे — अपनों को भेजें": 325,
   "song:Saawan Aaya": 300,
   "mantra:shiv:ॐ नमः शिवाय": 322,
@@ -4098,7 +4110,7 @@
   "photo:photos/shiv/shiv-03.jpg": 320,
   "photo:photos/khatushyam/khatushyam-11.jpg": 226,
   "song:Saavan Aa Gaya": 316,
-  "photo:photos/shiv/shiv-04.jpg": 284,
+  "photo:photos/shiv/shiv-04.jpg": 331,
   "song:Radha Naam": 321,
   "photo:photos/radha/radha-09.jpg": 318,
   "photo:photos/premanand/premanand-02.jpg": 58,
@@ -4135,9 +4147,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 330,
+ "counter": 331,
  "captions": [
-  "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Rom Rom Mai Radhe\nअपनों के साथ ज़रूर शेयर करें 🙏",
   "मन को शांति देने वाला भजन 🎶 Sanwariya Mai Aa Gaya\nश्री सांवलिया सेठ की कृपा आप पर सदा बनी रहे 🙏\nजय श्री सांवलिया सेठ",
   "आज सोमवार है — राधा नाम जप से दिन की शुरुआत करें 🌸\n🎵 Radha Naam Jap\nअपनों को भेजें 🙏",
   "दो पल रुकिए, आँखें बंद कीजिए और सुनिए 🎧\nRadhe Radhe Bol\nराधे राधे 🙏",
@@ -4156,7 +4167,8 @@
   "भक्ति में ही शक्ति है 🙏\n🎵 Bas Radhe Radhe\nकमेंट में लिखें: राधे राधे",
   "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kon Aaya\nकमेंट में लिखें: हर हर महादेव",
   "आज शुक्रवार है — राधा नाम जप से दिन की शुरुआत करें 🌸\n🎵 Radha Naam Jap\nअपनों को भेजें 🙏",
-  "शिव में ही शांति है 🌙\n🎵 Saanjh Ki Aarti\nकमेंट में लिखें: ॐ नमः शिवाय"
+  "शिव में ही शांति है 🌙\n🎵 Saanjh Ki Aarti\nकमेंट में लिखें: ॐ नमः शिवाय",
+  "आज शुक्रवार — कुछ पल महादेव के साथ 🕉️\n🎵 Pahli Chai Shiv Ka Naam\nमन शांत हो तो अपनों को भी भेजें 🙏"
  ],
  "errors": [
   {
