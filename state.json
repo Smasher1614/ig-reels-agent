@@ -4019,6 +4019,18 @@
    "media_id": "18001950309099686",
    "permalink": "https://www.instagram.com/reel/DhscB-0gYWZ/",
    "host": "release"
+  },
+  {
+   "slot": "2027-01-02#3",
+   "at": "2027-01-02T18:51:35+05:30",
+   "song": "Saawan Aaya",
+   "deity": "shiv",
+   "photo": "photos/shiv/shiv-17.jpg",
+   "mantra": "ॐ नमः शिवाय",
+   "audio": "mp3",
+   "media_id": "17968046888997802",
+   "permalink": "https://www.instagram.com/reel/DhseA9zy1l-/",
+   "host": "release"
   }
  ],
  "skipped": [
@@ -4052,7 +4064,7 @@
   "song:Pahli Chai Shiv Ka Naam": 331,
   "photo:photos/shiv/shiv-12.jpg": 296,
   "mantra:shiv:शिव शम्भो": 325,
-  "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 330,
+  "bottom:कमेंट में लिखें — ॐ नमः शिवाय": 336,
   "song:Dil Se Tujhe Bulau Shyam Baba": 319,
   "photo:photos/khatushyam/khatushyam-10.jpg": 301,
   "mantra:khatushyam:जय खाटू श्याम": 299,
@@ -4113,8 +4125,8 @@
   "photo:photos/shiv/shiv-06.jpg": 335,
   "mantra:shiv:ॐ महादेवाय नमः": 331,
   "bottom:मन को शांति दे — अपनों को भेजें": 333,
-  "song:Saawan Aaya": 300,
-  "mantra:shiv:ॐ नमः शिवाय": 322,
+  "song:Saawan Aaya": 336,
+  "mantra:shiv:ॐ नमः शिवाय": 336,
   "photo:photos/premanand/premanand-08.jpg": 313,
   "mantra:premanand:राधा नाम जप": 324,
   "song:Badal Bole": 325,
@@ -4130,7 +4142,7 @@
   "song:Jhanda Uncha Rahe": 308,
   "photo:photos/shiv/shiv-07.jpg": 280,
   "song:Saavan Ka Rang": 320,
-  "photo:photos/shiv/shiv-17.jpg": 293,
+  "photo:photos/shiv/shiv-17.jpg": 336,
   "photo:photos/sanwariya/sanwariya-01.jpg": 253,
   "song:Kafila Mahdev Ka": 317,
   "photo:photos/shiv/shiv-11.jpg": 302,
@@ -4195,9 +4207,8 @@
   "photo:photos/premanand/premanand-06.jpg": 272,
   "photo:photos/premanand/premanand-10.jpg": 294
  },
- "counter": 335,
+ "counter": 336,
  "captions": [
-  "बम बम भोले 🔱\n🎵 Saavan Aa Gaya\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "बम बम भोले 🔱\n🎵 Kafila Mahdev Ka\nपूरा भजन सुनें और अपनों को भेजें 🙏",
   "मन को शांति देने वाला भजन 🎶 Radha Naam Kirtan\nश्री राधा रानी की कृपा आप पर सदा बनी रहे 🙏\nराधे राधे",
   "खाटू श्याम जी का नाम लो, सब काम बनेंगे ✨\n🎵 Dil Se Tujhe Bulau Shyam Baba\nअपनों के साथ ज़रूर शेयर करें 🙏",
@@ -4216,7 +4227,8 @@
   "भक्ति में ही शक्ति है 🙏\n🎵 Mere Shyaam\nकमेंट में लिखें: जय श्री श्याम",
   "शिव में ही शांति है 🌙\n🎵 Om Uchharan\nकमेंट में लिखें: ॐ नमः शिवाय",
   "श्री राधा रानी का नाम लो, सब काम बनेंगे ✨\n🎵 Radhe Tere Dar Se\nअपनों के साथ ज़रूर शेयर करें 🙏",
-  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kawad Chale\nकमेंट में लिखें: हर हर महादेव"
+  "हर हर महादेव 🔱\nभोले के भक्तों, आवाज़ ऊँची करो! 🙌\n🎵 Kawad Chale\nकमेंट में लिखें: हर हर महादेव",
+  "शिव में ही शांति है 🌙\n🎵 Saawan Aaya\nकमेंट में लिखें: ॐ नमः शिवाय"
  ],
  "errors": [
   {
